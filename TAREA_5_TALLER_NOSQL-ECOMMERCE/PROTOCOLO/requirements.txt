@@ -3,6 +3,7 @@ scikit-learn==1.6.1
 pandas
 numpy
 joblib
+plotly
 sqlalchemy
 psycopg2-binary
 python-dotenv
