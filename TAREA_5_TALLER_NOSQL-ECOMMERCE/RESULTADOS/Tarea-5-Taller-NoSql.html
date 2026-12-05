@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entrega Tarea 5 - Talleres NoSQL & Machine Learning | UPTC</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --emerald: #059669;
+            --emerald-hover: #047857;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: #ffffff;
+            padding: 2.5rem 1.5rem;
+            border-bottom: 4px solid #f59e0b;
+        }
+
+        .header-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .uni-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 0.35rem 0.85rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        header h1 {
+            font-size: 1.85rem;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        header p {
+            color: #cbd5e1;
+            font-size: 1rem;
+        }
+
+        .header-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .btn-repo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background-color: #ffffff;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            padding: 0.75rem 1.25rem;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-repo:hover {
+            background-color: #f1f5f9;
+        }
+
+        .btn-portfolio {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background-color: rgba(255, 255, 255, 0.12);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.55rem 1.1rem;
+            border-radius: 8px;
+            font-size: 0.88rem;
+        }
+
+        .btn-portfolio:hover {
+            background-color: rgba(255, 255, 255, 0.22);
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .student-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.25rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .info-item span {
+            display: block;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .info-item strong {
+            font-size: 1.05rem;
+            color: var(--primary);
+        }
+
+        .section-title {
+            font-size: 1.35rem;
+            margin-bottom: 0.4rem;
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .workshop-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.75rem;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .tag-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+        }
+
+        .tag {
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 0.25rem 0.65rem;
+            border-radius: 6px;
+            background: #eff6ff;
+            color: #1d4ed8;
+        }
+
+        .tag.nosql {
+            background: #ecfdf5;
+            color: #047857;
+        }
+
+        .workshop-card h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+        }
+
+        .workshop-card p {
+            color: var(--text-muted);
+            font-size: 0.96rem;
+        }
+
+        .url-box {
+            background: #f1f5f9;
+            padding: 0.7rem 0.95rem;
+            border-radius: 6px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.84rem;
+            word-break: break-all;
+            border: 1px solid #cbd5e1;
+        }
+
+        .url-box a {
+            color: #1d4ed8;
+            text-decoration: underline;
+        }
+
+        .card-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+            padding-top: 0.25rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.7rem 1.2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-download {
+            background-color: var(--emerald);
+            color: #ffffff;
+        }
+
+        .btn-download:hover {
+            background-color: var(--emerald-hover);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2.5rem 1.5rem;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            border-top: 1px solid var(--border);
+            margin-top: 3rem;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+            }
+
+            header {
+                background: #0f172a !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .workshop-card {
+                break-inside: avoid;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO CON INGRESO AL REPOSITORIO DEL CÓDIGO -->
+    <header>
+        <div class="header-container">
+            <div>
+                <div class="uni-badge">🎓 Universidad Pedagógica y Tecnológica de Colombia (UPTC)</div>
+                <h1>TAREA 5: Talleres Prácticos NoSQL &amp; Machine Learning</h1>
+                <p>Especialización en Inteligencia Artificial • Módulo: Ciencia de Datos y Toma de Decisiones</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- PORTADA / INFORMACIÓN DEL ESTUDIANTE -->
+        <section class="student-card" aria-label="Información del estudiante">
+            <div class="info-item">
+                <span>Estudiante</span>
+                <strong>José Daniel Rojas Verbel</strong>
+            </div>
+            <div class="info-item">
+                <span>Código Estudiantil</span>
+                <strong>202624475</strong>
+            </div>
+            <div class="info-item">
+                <span>Semestre</span>
+                <strong>2026-2</strong>
+            </div>
+            <div class="info-item">
+                <span>Base de Datos</span>
+                <strong>ecommerce_taller (MongoDB)</strong>
+            </div>
+        </section>
+
+        <h2 class="section-title">Enlaces de Visualización Pública </h2>
+        <p class="section-subtitle">
+            Hipervínculos activos correspondientes a los 3 talleres prácticos desarrollados sobre
+            <code>ecommerce_taller</code>.
+        </p>
+
+        <div class="cards-grid">
+
+            <!-- TALLER 1 -->
+            <article class="workshop-card">
+                <h3>Taller 1 - Exploración base de datos no estructurada</h3>
+                <p>
+                    Conexión sobre base de datos en MongoDB y exploración de la base de datos.
+                </p>
+                <div class="card-actions">
+                    <a href="https://joserojas07-bit.github.io/IA-CienciaDatos2026-2/TAREA_5_TALLER_NOSQL-ECOMMERCE/PROTOCOLO/taller_consultas.mongodb.js"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        Ver Código de exploración base de datos
+                    </a>
+                </div>
+            </article>
+
+            <!-- TALLER 2 -->
+            <article class="workshop-card">
+                <div class="tag-group">
+                </div>
+                <h3>Taller 2 - Modelo supervisado con base de datos no estructurada</h3>
+                <p>
+                    Conexión sobre base de datos en MongoDB, limpieza de datos, exploración y entrenamiento de modelos
+                    de aprendizaje supervisado.
+                </p>
+
+                <div class="card-actions">
+                    <a href="https://joserojas07-bit.github.io/IA-CienciaDatos2026-2/TAREA_5_TALLER_NOSQL-ECOMMERCE/PROTOCOLO/informe_taller_nosql.html"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        Ver informe de Taller Modelo Supervisado con base de datos en MongoDB
+                    </a>
+                </div>
+            </article>
+
+            <!-- TALLER 3 -->
+            <article class="workshop-card">
+                <div class="tag-group">
+                </div>
+                <h3>Taller 3 - Modelo no supervisado con base de datos no estructurada</h3>
+                <p>
+                    Conexión sobre base de datos en MongoDB, limpieza de datos, exploración y entrenamiento de
+                    modelos
+                    de aprendizaje no supervisado.
+                </p>
+
+                <div class="card-actions">
+                    <a href="https://joserojas07-bit.github.io/IA-CienciaDatos2026-2/TAREA_5_TALLER_NOSQL-ECOMMERCE/PROTOCOLO/informe_taller_no_supervisado.html"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        Ver informe de Taller Modelo No Supervisado con base de datos en MongoDB
+                    </a>
+                </div>
+            </article>
