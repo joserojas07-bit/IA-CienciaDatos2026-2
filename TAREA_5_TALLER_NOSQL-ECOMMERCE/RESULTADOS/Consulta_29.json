@@ -1,0 +1,22 @@
+[
+  {
+    "categoria": "Hogar",
+    "peso_total_kg": 14316.12,
+    "tiempo_promedio_entrega": 43.07
+  },
+  {
+    "categoria": "Ropa",
+    "peso_total_kg": 12922.97,
+    "tiempo_promedio_entrega": 44.97
+  },
+  {
+    "categoria": "Electrónica",
+    "peso_total_kg": 10158.35,
+    "tiempo_promedio_entrega": 47.44
+  },
+  {
+    "categoria": "Deportes",
+    "peso_total_kg": 7993.57,
+    "tiempo_promedio_entrega": 41.58
+  }
+]

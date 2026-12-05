@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "Tarjeta",
+    "tiempo_min": -5,
+    "tiempo_promedio": 39.32432432432432,
+    "tiempo_max": 120
+  },
+  {
+    "_id": "TC",
+    "tiempo_min": -5,
+    "tiempo_promedio": 42.823170731707314,
+    "tiempo_max": 120
+  },
+  {
+    "_id": "pse",
+    "tiempo_min": -5,
+    "tiempo_promedio": 44.11801242236025,
+    "tiempo_max": 120
+  },
+  {
+    "_id": "tarjeta_credito",
+    "tiempo_min": -4,
+    "tiempo_promedio": 44.537974683544306,
+    "tiempo_max": 118
+  },
+  {
+    "_id": "PSE",
+    "tiempo_min": -5,
+    "tiempo_promedio": 45.887573964497044,
+    "tiempo_max": 120
+  },
+  {
+    "_id": "Efectivo",
+    "tiempo_min": -5,
+    "tiempo_promedio": 47.39204545454545,
+    "tiempo_max": 119
+  }
+]

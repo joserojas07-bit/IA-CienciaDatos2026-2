@@ -1,0 +1,5070 @@
+[
+  {
+    "_id": 1,
+    "id_cliente": 67,
+    "fecha_orden": "2026-02-12T21:15:55.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 102,
+    "items": [
+      {
+        "id_producto": 53,
+        "cantidad": 6,
+        "precio_unit": 113.41
+      }
+    ],
+    "total_orden": 680.46,
+    "resena": null
+  },
+  {
+    "_id": 2,
+    "id_cliente": 27,
+    "fecha_orden": "2026-01-26T09:31:17.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 17,
+    "items": [
+      {
+        "id_producto": 62,
+        "cantidad": 4,
+        "precio_unit": 62.75
+      },
+      {
+        "id_producto": 45,
+        "cantidad": 9,
+        "precio_unit": 182.44
+      }
+    ],
+    "total_orden": 1892.96,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Authority remain moment whatever minute skill."
+    }
+  },
+  {
+    "_id": 11,
+    "id_cliente": 30,
+    "fecha_orden": "2026-01-16T18:15:27.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 109,
+    "items": [
+      {
+        "id_producto": 75,
+        "cantidad": 9,
+        "precio_unit": 247.68
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 8,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 4,
+        "precio_unit": 231.73
+      },
+      {
+        "id_producto": 61,
+        "cantidad": 9,
+        "precio_unit": 458.05
+      }
+    ],
+    "total_orden": 10187.85,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Position vote section child learn forward."
+    }
+  },
+  {
+    "_id": 22,
+    "id_cliente": 174,
+    "fecha_orden": "2026-01-25T09:07:07.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 120,
+    "items": [
+      {
+        "id_producto": 18,
+        "cantidad": 2,
+        "precio_unit": 215.44
+      },
+      {
+        "id_producto": 59,
+        "cantidad": 1,
+        "precio_unit": 135.91
+      }
+    ],
+    "total_orden": 566.79,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Popular available public economy culture oil week."
+    }
+  },
+  {
+    "_id": 27,
+    "id_cliente": 291,
+    "fecha_orden": "2026-01-27T13:42:02.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 78,
+    "items": [
+      {
+        "id_producto": 10,
+        "cantidad": 10,
+        "precio_unit": 482.92
+      },
+      {
+        "id_producto": 47,
+        "cantidad": 7,
+        "precio_unit": 160.62
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 1,
+        "precio_unit": 314.63
+      },
+      {
+        "id_producto": 64,
+        "cantidad": 9,
+        "precio_unit": 295.73
+      }
+    ],
+    "total_orden": 8929.74,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Compare parent success teach."
+    }
+  },
+  {
+    "_id": 35,
+    "id_cliente": 215,
+    "fecha_orden": "2026-01-01T07:52:22.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 15,
+    "items": [
+      {
+        "id_producto": 66,
+        "cantidad": 8,
+        "precio_unit": 428.45
+      },
+      {
+        "id_producto": 40,
+        "cantidad": 8,
+        "precio_unit": "$42"
+      },
+      {
+        "id_producto": 51,
+        "cantidad": 9,
+        "precio_unit": 15.86
+      },
+      {
+        "id_producto": 31,
+        "cantidad": 4,
+        "precio_unit": 233.42
+      }
+    ],
+    "total_orden": 4840.02,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Hold truth thing always possible billion."
+    }
+  },
+  {
+    "_id": 36,
+    "id_cliente": 241,
+    "fecha_orden": "2026-01-04T00:53:16.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 1,
+    "items": [
+      {
+        "id_producto": 47,
+        "cantidad": 7,
+        "precio_unit": 186.14
+      },
+      {
+        "id_producto": 73,
+        "cantidad": 9,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 5,
+        "precio_unit": 70.24
+      }
+    ],
+    "total_orden": 3985.63,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Strong enjoy name community president."
+    }
+  },
+  {
+    "_id": 42,
+    "id_cliente": 203,
+    "fecha_orden": "2026-02-12T13:39:55.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": -3,
+    "items": [
+      {
+        "id_producto": 57,
+        "cantidad": 5,
+        "precio_unit": 457.45
+      },
+      {
+        "id_producto": 28,
+        "cantidad": 4,
+        "precio_unit": 314.58
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 9,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 7445.27,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Argue election conference when."
+    }
+  },
+  {
+    "_id": 43,
+    "id_cliente": 123,
+    "fecha_orden": "2026-03-05T14:37:35.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 28,
+    "items": [
+      {
+        "id_producto": 13,
+        "cantidad": 7,
+        "precio_unit": 388.97
+      }
+    ],
+    "total_orden": null,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Point these road start water describe paper."
+    }
+  },
+  {
+    "_id": 47,
+    "id_cliente": 264,
+    "fecha_orden": "2026-01-05T01:50:17.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 1,
+    "items": [
+      {
+        "id_producto": 42,
+        "cantidad": 4,
+        "precio_unit": "$436"
+      },
+      {
+        "id_producto": 50,
+        "cantidad": 4,
+        "precio_unit": 427.4
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 6,
+        "precio_unit": 433.3
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 1,
+        "precio_unit": 231.73
+      }
+    ],
+    "total_orden": 6285.13,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Range step painting concern top outside there."
+    }
+  },
+  {
+    "_id": 48,
+    "id_cliente": 61,
+    "fecha_orden": "2026-01-11T20:21:53.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 118,
+    "items": [
+      {
+        "id_producto": 38,
+        "cantidad": 6,
+        "precio_unit": 250.19
+      }
+    ],
+    "total_orden": 1501.14,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Sell behavior process top much ability visit."
+    }
+  },
+  {
+    "_id": 65,
+    "id_cliente": 221,
+    "fecha_orden": "2026-01-03T18:02:23.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 28,
+    "items": [
+      {
+        "id_producto": 80,
+        "cantidad": 9,
+        "precio_unit": 38.23
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 5,
+        "precio_unit": 89.14
+      }
+    ],
+    "total_orden": 789.77,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Represent our watch star policy."
+    }
+  },
+  {
+    "_id": 71,
+    "id_cliente": 45,
+    "fecha_orden": "2026-02-14T14:49:50.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 102,
+    "items": [
+      {
+        "id_producto": 4,
+        "cantidad": 2,
+        "precio_unit": 179.15
+      }
+    ],
+    "total_orden": 358.3,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "End imagine blood."
+    }
+  },
+  {
+    "_id": 95,
+    "id_cliente": 163,
+    "fecha_orden": "2026-03-10T10:32:52.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 21,
+    "items": [
+      {
+        "id_producto": 10,
+        "cantidad": 1,
+        "precio_unit": 482.92
+      },
+      {
+        "id_producto": 2,
+        "cantidad": 5,
+        "precio_unit": 324.72
+      },
+      {
+        "id_producto": 8,
+        "cantidad": 7,
+        "precio_unit": 27.53
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 7,
+        "precio_unit": 469.83
+      }
+    ],
+    "total_orden": 5588.04,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Officer practice Mrs without expect."
+    }
+  },
+  {
+    "_id": 106,
+    "id_cliente": 168,
+    "fecha_orden": "2026-03-04T05:34:09.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 76,
+    "items": [
+      {
+        "id_producto": 7,
+        "cantidad": 5,
+        "precio_unit": 151.64
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 1,
+        "precio_unit": 261.89
+      },
+      {
+        "id_producto": 58,
+        "cantidad": 9,
+        "precio_unit": 74.67
+      },
+      {
+        "id_producto": 32,
+        "cantidad": 2,
+        "precio_unit": 210.67
+      },
+      {
+        "id_producto": 18,
+        "cantidad": 2,
+        "precio_unit": "$215"
+      }
+    ],
+    "total_orden": 2543.46,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Piece player nor model police finally girl."
+    }
+  },
+  {
+    "_id": 107,
+    "id_cliente": 206,
+    "fecha_orden": "2026-01-18T05:56:07.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 105,
+    "items": [
+      {
+        "id_producto": 3,
+        "cantidad": 2,
+        "precio_unit": 156.57
+      }
+    ],
+    "total_orden": 313.14,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Source kind hand employee field."
+    }
+  },
+  {
+    "_id": 116,
+    "id_cliente": 180,
+    "fecha_orden": "2026-03-23T18:45:51.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 37,
+    "items": [
+      {
+        "id_producto": 54,
+        "cantidad": 3,
+        "precio_unit": 315.98
+      },
+      {
+        "id_producto": 64,
+        "cantidad": 7,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 49,
+        "cantidad": 2,
+        "precio_unit": 321.27
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 4,
+        "precio_unit": 231.73
+      }
+    ],
+    "total_orden": 4587.51,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Could affect anyone movement control bill especially."
+    }
+  },
+  {
+    "_id": 126,
+    "id_cliente": 206,
+    "fecha_orden": "2026-02-19T09:51:11.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 37,
+    "items": [
+      {
+        "id_producto": 48,
+        "cantidad": 1,
+        "precio_unit": 340.42
+      },
+      {
+        "id_producto": 39,
+        "cantidad": 5,
+        "precio_unit": 143.77
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 4,
+        "precio_unit": 388.97
+      }
+    ],
+    "total_orden": 2615.15,
+    "resena": null
+  },
+  {
+    "_id": 132,
+    "id_cliente": 145,
+    "fecha_orden": "2026-01-29T18:48:01.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 39,
+    "items": [
+      {
+        "id_producto": 42,
+        "cantidad": 5,
+        "precio_unit": 436.83
+      },
+      {
+        "id_producto": 39,
+        "cantidad": 4,
+        "precio_unit": 79.22
+      },
+      {
+        "id_producto": 8,
+        "cantidad": 10,
+        "precio_unit": 27.53
+      }
+    ],
+    "total_orden": 2776.33,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Attention choice fast enjoy."
+    }
+  },
+  {
+    "_id": 135,
+    "id_cliente": 299,
+    "fecha_orden": "2026-01-27T09:53:51.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 25,
+    "items": [
+      {
+        "id_producto": 68,
+        "cantidad": 5,
+        "precio_unit": 30.04
+      },
+      {
+        "id_producto": 20,
+        "cantidad": 3,
+        "precio_unit": 345.9
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 7,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 59,
+        "cantidad": 3,
+        "precio_unit": 135.91
+      }
+    ],
+    "total_orden": 3167.97,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Party follow political book."
+    }
+  },
+  {
+    "_id": 136,
+    "id_cliente": 91,
+    "fecha_orden": "2026-01-05T10:57:26.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 88,
+    "items": [
+      {
+        "id_producto": 22,
+        "cantidad": 10,
+        "precio_unit": 499.79
+      },
+      {
+        "id_producto": 63,
+        "cantidad": 2,
+        "precio_unit": 444.19
+      }
+    ],
+    "total_orden": 5886.28,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Analysis visit condition all."
+    }
+  },
+  {
+    "_id": 143,
+    "id_cliente": 52,
+    "fecha_orden": "2026-02-01T14:18:22.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 68,
+    "items": [
+      {
+        "id_producto": 7,
+        "cantidad": 2,
+        "precio_unit": 151.64
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 5,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 41,
+        "cantidad": 7,
+        "precio_unit": 426.62
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 1,
+        "precio_unit": "$388"
+      }
+    ],
+    "total_orden": 5495.97,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Second short office purpose reflect interview."
+    }
+  },
+  {
+    "_id": 145,
+    "id_cliente": 86,
+    "fecha_orden": "2026-01-13T18:25:07.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": -2,
+    "items": [
+      {
+        "id_producto": 76,
+        "cantidad": 8,
+        "precio_unit": 141.13
+      },
+      {
+        "id_producto": 57,
+        "cantidad": 3,
+        "precio_unit": 457.45
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 10,
+        "precio_unit": "$89"
+      },
+      {
+        "id_producto": 17,
+        "cantidad": 8,
+        "precio_unit": 352.98
+      }
+    ],
+    "total_orden": 6215.23,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Kitchen good firm yard foot he share issue."
+    }
+  },
+  {
+    "_id": 151,
+    "id_cliente": 69,
+    "fecha_orden": "2026-02-11T04:26:38.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 101,
+    "items": [
+      {
+        "id_producto": 62,
+        "cantidad": 9,
+        "precio_unit": 62.75
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 10,
+        "precio_unit": 261.89
+      },
+      {
+        "id_producto": 17,
+        "cantidad": 2,
+        "precio_unit": 352.98
+      },
+      {
+        "id_producto": 77,
+        "cantidad": 10,
+        "precio_unit": 229.59
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 7,
+        "precio_unit": 469.83
+      }
+    ],
+    "total_orden": 9474.32,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Notice design baby foot lot major."
+    }
+  },
+  {
+    "_id": 156,
+    "id_cliente": 83,
+    "fecha_orden": "2026-02-14T21:19:12.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 16,
+    "items": [
+      {
+        "id_producto": 20,
+        "cantidad": 6,
+        "precio_unit": 345.9
+      }
+    ],
+    "total_orden": 2075.4,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Bed it skill challenge from live seat."
+    }
+  },
+  {
+    "_id": 157,
+    "id_cliente": 155,
+    "fecha_orden": "2026-01-24T20:05:38.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 40,
+    "items": [
+      {
+        "id_producto": 29,
+        "cantidad": 3,
+        "precio_unit": 221.87
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 3,
+        "precio_unit": 469.83
+      },
+      {
+        "id_producto": 69,
+        "cantidad": 7,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 29,
+        "cantidad": 4,
+        "precio_unit": 221.87
+      },
+      {
+        "id_producto": 43,
+        "cantidad": 6,
+        "precio_unit": 498.73
+      }
+    ],
+    "total_orden": 8021.78,
+    "resena": null
+  },
+  {
+    "_id": 159,
+    "id_cliente": 192,
+    "fecha_orden": "2026-02-02T11:49:44.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 36,
+    "items": [
+      {
+        "id_producto": 42,
+        "cantidad": 9,
+        "precio_unit": 436.83
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 3,
+        "precio_unit": 388.97
+      }
+    ],
+    "total_orden": null,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Maintain present cultural pattern save."
+    }
+  },
+  {
+    "_id": 178,
+    "id_cliente": 61,
+    "fecha_orden": "2026-03-25T22:24:58.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 119,
+    "items": [
+      {
+        "id_producto": 47,
+        "cantidad": 2,
+        "precio_unit": 81.62
+      },
+      {
+        "id_producto": 33,
+        "cantidad": 5,
+        "precio_unit": 461.32
+      },
+      {
+        "id_producto": 55,
+        "cantidad": 10,
+        "precio_unit": 367.52
+      },
+      {
+        "id_producto": 36,
+        "cantidad": 7,
+        "precio_unit": 230.4
+      }
+    ],
+    "total_orden": 7757.84,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Individual of interview fine painting."
+    }
+  },
+  {
+    "_id": 184,
+    "id_cliente": 15,
+    "fecha_orden": "2026-03-10T11:04:43.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": -1,
+    "items": [
+      {
+        "id_producto": 41,
+        "cantidad": 7,
+        "precio_unit": 426.62
+      },
+      {
+        "id_producto": 67,
+        "cantidad": 9,
+        "precio_unit": "$202"
+      }
+    ],
+    "total_orden": 4804.34,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Partner others discuss ago bag sister care."
+    }
+  },
+  {
+    "_id": 207,
+    "id_cliente": 67,
+    "fecha_orden": "2026-02-11T20:50:48.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 1,
+    "items": [
+      {
+        "id_producto": 5,
+        "cantidad": 10,
+        "precio_unit": 161.2
+      }
+    ],
+    "total_orden": 1612,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "More because right painting small religious interview summer."
+    }
+  },
+  {
+    "_id": 217,
+    "id_cliente": 37,
+    "fecha_orden": "2026-01-15T07:25:18.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 45,
+    "items": [
+      {
+        "id_producto": 47,
+        "cantidad": 6,
+        "precio_unit": 99.29
+      },
+      {
+        "id_producto": 4,
+        "cantidad": 5,
+        "precio_unit": 179.15
+      },
+      {
+        "id_producto": 45,
+        "cantidad": 10,
+        "precio_unit": 182.44
+      },
+      {
+        "id_producto": 57,
+        "cantidad": 10,
+        "precio_unit": 457.45
+      }
+    ],
+    "total_orden": 7890.39,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Decade rate son."
+    }
+  },
+  {
+    "_id": 230,
+    "id_cliente": 64,
+    "fecha_orden": "2026-01-20T11:15:38.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 112,
+    "items": [
+      {
+        "id_producto": 68,
+        "cantidad": 7,
+        "precio_unit": 30.04
+      }
+    ],
+    "total_orden": 210.28,
+    "resena": null
+  },
+  {
+    "_id": 240,
+    "id_cliente": 193,
+    "fecha_orden": "2026-03-22T07:44:18.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 19,
+    "items": [
+      {
+        "id_producto": 41,
+        "cantidad": 1,
+        "precio_unit": 426.62
+      },
+      {
+        "id_producto": 12,
+        "cantidad": 8,
+        "precio_unit": 47.16
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 8,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 3527.26,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Nature wind himself future sport."
+    }
+  },
+  {
+    "_id": 241,
+    "id_cliente": 58,
+    "fecha_orden": "2026-02-27T02:16:31.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 0,
+    "items": [
+      {
+        "id_producto": 65,
+        "cantidad": 3,
+        "precio_unit": 469.83
+      },
+      {
+        "id_producto": 62,
+        "cantidad": 9,
+        "precio_unit": 62.75
+      },
+      {
+        "id_producto": 42,
+        "cantidad": 3,
+        "precio_unit": 436.83
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 9,
+        "precio_unit": 388.97
+      }
+    ],
+    "total_orden": 6785.46,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Six itself skin name door production."
+    }
+  },
+  {
+    "_id": 254,
+    "id_cliente": 231,
+    "fecha_orden": "2026-03-09T13:10:30.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 6,
+    "items": [
+      {
+        "id_producto": 64,
+        "cantidad": 4,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 7,
+        "precio_unit": 433.3
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 6,
+        "precio_unit": "$231"
+      },
+      {
+        "id_producto": 5,
+        "cantidad": 10,
+        "precio_unit": 161.2
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 2,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 7894.86,
+    "resena": null
+  },
+  {
+    "_id": 263,
+    "id_cliente": 133,
+    "fecha_orden": "2026-02-05T22:02:20.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": -1,
+    "items": [
+      {
+        "id_producto": 51,
+        "cantidad": 3,
+        "precio_unit": 15.86
+      },
+      {
+        "id_producto": 14,
+        "cantidad": 3,
+        "precio_unit": 156.16
+      },
+      {
+        "id_producto": 56,
+        "cantidad": 4,
+        "precio_unit": 394.32
+      },
+      {
+        "id_producto": 14,
+        "cantidad": 8,
+        "precio_unit": 156.16
+      },
+      {
+        "id_producto": 14,
+        "cantidad": 1,
+        "precio_unit": 156.16
+      }
+    ],
+    "total_orden": 3498.78,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Article list college appear wrong."
+    }
+  },
+  {
+    "_id": 294,
+    "id_cliente": 156,
+    "fecha_orden": "2026-01-29T17:57:52.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 24,
+    "items": [
+      {
+        "id_producto": 20,
+        "cantidad": 5,
+        "precio_unit": 345.9
+      }
+    ],
+    "total_orden": 1729.5,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Whose produce federal."
+    }
+  },
+  {
+    "_id": 300,
+    "id_cliente": 156,
+    "fecha_orden": "2026-01-05T09:26:57.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 9,
+    "items": [
+      {
+        "id_producto": 40,
+        "cantidad": 3,
+        "precio_unit": 42.04
+      },
+      {
+        "id_producto": 11,
+        "cantidad": 7,
+        "precio_unit": 290.63
+      }
+    ],
+    "total_orden": null,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Vote thank Mr scientist do author save."
+    }
+  },
+  {
+    "_id": 312,
+    "id_cliente": 294,
+    "fecha_orden": "2026-01-10T21:25:06.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 74,
+    "items": [
+      {
+        "id_producto": 44,
+        "cantidad": 3,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 47,
+        "cantidad": 7,
+        "precio_unit": 104.87
+      },
+      {
+        "id_producto": 10,
+        "cantidad": 9,
+        "precio_unit": 482.92
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 1,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 7,
+        "precio_unit": 231.73
+      }
+    ],
+    "total_orden": 7549.58,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Peace television would medical."
+    }
+  },
+  {
+    "_id": 321,
+    "id_cliente": 123,
+    "fecha_orden": "2026-03-13T10:27:26.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 112,
+    "items": [
+      {
+        "id_producto": 69,
+        "cantidad": 4,
+        "precio_unit": 295.26
+      }
+    ],
+    "total_orden": 1181.04,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Concern health leader create grow especially from."
+    }
+  },
+  {
+    "_id": 323,
+    "id_cliente": 260,
+    "fecha_orden": "2026-03-08T22:22:58.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 72,
+    "items": [
+      {
+        "id_producto": 7,
+        "cantidad": 3,
+        "precio_unit": 151.64
+      }
+    ],
+    "total_orden": null,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Smile point particularly color."
+    }
+  },
+  {
+    "_id": 324,
+    "id_cliente": 103,
+    "fecha_orden": "2026-01-28T09:54:15.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 0,
+    "items": [
+      {
+        "id_producto": 67,
+        "cantidad": 3,
+        "precio_unit": 202.08
+      },
+      {
+        "id_producto": 53,
+        "cantidad": 6,
+        "precio_unit": 113.41
+      }
+    ],
+    "total_orden": 1286.7,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Beat tax majority yet option."
+    }
+  },
+  {
+    "_id": 326,
+    "id_cliente": 134,
+    "fecha_orden": "2026-02-27T17:12:54.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 5,
+    "items": [
+      {
+        "id_producto": 68,
+        "cantidad": 7,
+        "precio_unit": 30.04
+      }
+    ],
+    "total_orden": 210.28,
+    "resena": null
+  },
+  {
+    "_id": 335,
+    "id_cliente": 92,
+    "fecha_orden": "2026-02-02T02:24:05.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": -4,
+    "items": [
+      {
+        "id_producto": 52,
+        "cantidad": 5,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 20,
+        "cantidad": 2,
+        "precio_unit": 345.9
+      },
+      {
+        "id_producto": 56,
+        "cantidad": 5,
+        "precio_unit": 394.32
+      },
+      {
+        "id_producto": 78,
+        "cantidad": 3,
+        "precio_unit": 217.88
+      }
+    ],
+    "total_orden": 5595.84,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Night similar catch friend."
+    }
+  },
+  {
+    "_id": 336,
+    "id_cliente": 251,
+    "fecha_orden": "2026-01-18T05:17:46.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 103,
+    "items": [
+      {
+        "id_producto": 55,
+        "cantidad": 6,
+        "precio_unit": 367.52
+      }
+    ],
+    "total_orden": 2205.12,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Power say sell that."
+    }
+  },
+  {
+    "_id": 348,
+    "id_cliente": 213,
+    "fecha_orden": "2026-03-20T13:53:44.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 16,
+    "items": [
+      {
+        "id_producto": 35,
+        "cantidad": 6,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 2599.8,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Republican expect win stuff."
+    }
+  },
+  {
+    "_id": 353,
+    "id_cliente": 294,
+    "fecha_orden": "2026-01-23T06:41:02.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 16,
+    "items": [
+      {
+        "id_producto": 39,
+        "cantidad": 5,
+        "precio_unit": 335.13
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 3,
+        "precio_unit": 231.73
+      },
+      {
+        "id_producto": 67,
+        "cantidad": 4,
+        "precio_unit": 202.08
+      }
+    ],
+    "total_orden": 3179.16,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Former relate listen face want wonder off."
+    }
+  },
+  {
+    "_id": 356,
+    "id_cliente": 81,
+    "fecha_orden": "2026-03-12T10:33:09.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 21,
+    "items": [
+      {
+        "id_producto": 74,
+        "cantidad": 5,
+        "precio_unit": "$231"
+      },
+      {
+        "id_producto": 20,
+        "cantidad": 2,
+        "precio_unit": 345.9
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 5,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 3548.9,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "On develop very everyone against."
+    }
+  },
+  {
+    "_id": 357,
+    "id_cliente": 216,
+    "fecha_orden": "2026-01-17T06:31:30.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 54,
+    "items": [
+      {
+        "id_producto": 16,
+        "cantidad": 9,
+        "precio_unit": 6.32
+      }
+    ],
+    "total_orden": 56.88,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Quality whatever wish hour make owner memory."
+    }
+  },
+  {
+    "_id": 369,
+    "id_cliente": 184,
+    "fecha_orden": "2026-02-19T20:37:05.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 14,
+    "items": [
+      {
+        "id_producto": 47,
+        "cantidad": 1,
+        "precio_unit": 143.97
+      },
+      {
+        "id_producto": 78,
+        "cantidad": 4,
+        "precio_unit": "$217"
+      },
+      {
+        "id_producto": 51,
+        "cantidad": 2,
+        "precio_unit": 15.86
+      },
+      {
+        "id_producto": 73,
+        "cantidad": 9,
+        "precio_unit": 259.05
+      }
+    ],
+    "total_orden": 3375.14,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Certainly leave really group."
+    }
+  },
+  {
+    "_id": 386,
+    "id_cliente": 192,
+    "fecha_orden": "2026-02-18T09:08:27.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 41,
+    "items": [
+      {
+        "id_producto": 67,
+        "cantidad": 6,
+        "precio_unit": 202.08
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 8,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 7,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 56,
+        "cantidad": 7,
+        "precio_unit": 394.32
+      }
+    ],
+    "total_orden": 8454.42,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Goal talk sit party measure attention."
+    }
+  },
+  {
+    "_id": 392,
+    "id_cliente": 251,
+    "fecha_orden": "2026-03-06T09:51:50.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 80,
+    "items": [
+      {
+        "id_producto": 30,
+        "cantidad": 5,
+        "precio_unit": 356.34
+      },
+      {
+        "id_producto": 9,
+        "cantidad": 8,
+        "precio_unit": 55.78
+      }
+    ],
+    "total_orden": 2227.94,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Reach subject difficult imagine world."
+    }
+  },
+  {
+    "_id": 417,
+    "id_cliente": 137,
+    "fecha_orden": "2026-02-09T07:00:03.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 74,
+    "items": [
+      {
+        "id_producto": 41,
+        "cantidad": 4,
+        "precio_unit": 426.62
+      },
+      {
+        "id_producto": 52,
+        "cantidad": 7,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 6,
+        "precio_unit": 89.14
+      }
+    ],
+    "total_orden": 5431.64,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Top entire receive onto worry help hope."
+    }
+  },
+  {
+    "_id": 418,
+    "id_cliente": 72,
+    "fecha_orden": "2026-02-12T18:41:11.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 28,
+    "items": [
+      {
+        "id_producto": 58,
+        "cantidad": 10,
+        "precio_unit": 74.67
+      },
+      {
+        "id_producto": 61,
+        "cantidad": 9,
+        "precio_unit": 458.05
+      },
+      {
+        "id_producto": 25,
+        "cantidad": 1,
+        "precio_unit": 168.25
+      }
+    ],
+    "total_orden": 5037.4,
+    "resena": null
+  },
+  {
+    "_id": 423,
+    "id_cliente": 295,
+    "fecha_orden": "2026-03-25T04:39:49.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 79,
+    "items": [
+      {
+        "id_producto": 56,
+        "cantidad": 4,
+        "precio_unit": 394.32
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 5,
+        "precio_unit": 314.63
+      },
+      {
+        "id_producto": 12,
+        "cantidad": 6,
+        "precio_unit": 47.16
+      },
+      {
+        "id_producto": 25,
+        "cantidad": 2,
+        "precio_unit": 168.25
+      },
+      {
+        "id_producto": 17,
+        "cantidad": 6,
+        "precio_unit": 352.98
+      }
+    ],
+    "total_orden": 5887.77,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Response official option event."
+    }
+  },
+  {
+    "_id": 424,
+    "id_cliente": 275,
+    "fecha_orden": "2026-02-08T00:46:52.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 15,
+    "items": [
+      {
+        "id_producto": 78,
+        "cantidad": 10,
+        "precio_unit": 217.88
+      },
+      {
+        "id_producto": 51,
+        "cantidad": 1,
+        "precio_unit": 15.86
+      },
+      {
+        "id_producto": 59,
+        "cantidad": 6,
+        "precio_unit": 135.91
+      },
+      {
+        "id_producto": 38,
+        "cantidad": 4,
+        "precio_unit": 250.19
+      },
+      {
+        "id_producto": 59,
+        "cantidad": 3,
+        "precio_unit": 135.91
+      }
+    ],
+    "total_orden": 4418.61,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Little decide somebody prepare few sound item."
+    }
+  },
+  {
+    "_id": 425,
+    "id_cliente": 159,
+    "fecha_orden": "2026-01-18T11:08:41.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 104,
+    "items": [
+      {
+        "id_producto": 64,
+        "cantidad": 5,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 49,
+        "cantidad": 1,
+        "precio_unit": 321.27
+      }
+    ],
+    "total_orden": 1799.92,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Customer I person law shake Congress."
+    }
+  },
+  {
+    "_id": 427,
+    "id_cliente": 100,
+    "fecha_orden": "2026-01-12T20:24:02.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 47,
+    "items": [
+      {
+        "id_producto": 7,
+        "cantidad": 5,
+        "precio_unit": 151.64
+      },
+      {
+        "id_producto": 21,
+        "cantidad": 10,
+        "precio_unit": 301.03
+      },
+      {
+        "id_producto": 62,
+        "cantidad": 5,
+        "precio_unit": 62.75
+      },
+      {
+        "id_producto": 27,
+        "cantidad": 4,
+        "precio_unit": 330.54
+      },
+      {
+        "id_producto": 26,
+        "cantidad": 1,
+        "precio_unit": 230.14
+      }
+    ],
+    "total_orden": 5634.55,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Table trade various risk art customer leg drive."
+    }
+  },
+  {
+    "_id": 436,
+    "id_cliente": 215,
+    "fecha_orden": "2026-02-18T21:36:02.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 19,
+    "items": [
+      {
+        "id_producto": 35,
+        "cantidad": 2,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 866.6,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Edge this draw business southern forget once."
+    }
+  },
+  {
+    "_id": 439,
+    "id_cliente": 51,
+    "fecha_orden": "2026-01-22T23:13:02.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 54,
+    "items": [
+      {
+        "id_producto": 71,
+        "cantidad": 10,
+        "precio_unit": 70.24
+      },
+      {
+        "id_producto": 52,
+        "cantidad": 8,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 1,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 20,
+        "cantidad": 3,
+        "precio_unit": 345.9
+      },
+      {
+        "id_producto": 73,
+        "cantidad": 5,
+        "precio_unit": 259.05
+      }
+    ],
+    "total_orden": 6854.67,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Little east everyone six certain little."
+    }
+  },
+  {
+    "_id": 462,
+    "id_cliente": 207,
+    "fecha_orden": "2026-03-11T01:25:54.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Efectivo",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 3,
+    "items": [
+      {
+        "id_producto": 50,
+        "cantidad": 1,
+        "precio_unit": 427.4
+      },
+      {
+        "id_producto": 2,
+        "cantidad": 1,
+        "precio_unit": 324.72
+      },
+      {
+        "id_producto": 11,
+        "cantidad": 5,
+        "precio_unit": 290.63
+      },
+      {
+        "id_producto": 77,
+        "cantidad": 1,
+        "precio_unit": 229.59
+      }
+    ],
+    "total_orden": 2434.86,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Remember special accept mean herself within provide car."
+    }
+  },
+  {
+    "_id": 478,
+    "id_cliente": 175,
+    "fecha_orden": "2026-03-07T21:19:13.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 77,
+    "items": [
+      {
+        "id_producto": 50,
+        "cantidad": 4,
+        "precio_unit": 427.4
+      }
+    ],
+    "total_orden": 1709.6,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Begin effort drive side human after."
+    }
+  },
+  {
+    "_id": 485,
+    "id_cliente": 208,
+    "fecha_orden": "2026-03-29T01:38:01.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 23,
+    "items": [
+      {
+        "id_producto": 24,
+        "cantidad": 1,
+        "precio_unit": 484.68
+      },
+      {
+        "id_producto": 55,
+        "cantidad": 6,
+        "precio_unit": 367.52
+      },
+      {
+        "id_producto": 39,
+        "cantidad": 3,
+        "precio_unit": 103.31
+      }
+    ],
+    "total_orden": 2999.73,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Base life bad soon feel worker range."
+    }
+  },
+  {
+    "_id": 494,
+    "id_cliente": 201,
+    "fecha_orden": "2026-03-19T02:44:57.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 5,
+    "items": [
+      {
+        "id_producto": 12,
+        "cantidad": 1,
+        "precio_unit": 47.16
+      }
+    ],
+    "total_orden": 47.16,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Real white push source because career."
+    }
+  },
+  {
+    "_id": 502,
+    "id_cliente": 38,
+    "fecha_orden": "2026-03-15T00:53:27.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Efectivo",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 49,
+    "items": [
+      {
+        "id_producto": 2,
+        "cantidad": 6,
+        "precio_unit": 324.72
+      }
+    ],
+    "total_orden": 1948.32,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Discussion art affect office network environmental possible."
+    }
+  },
+  {
+    "_id": 513,
+    "id_cliente": 208,
+    "fecha_orden": "2026-03-09T10:33:53.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 119,
+    "items": [
+      {
+        "id_producto": 27,
+        "cantidad": 3,
+        "precio_unit": 330.54
+      },
+      {
+        "id_producto": 45,
+        "cantidad": 5,
+        "precio_unit": 182.44
+      },
+      {
+        "id_producto": 37,
+        "cantidad": 1,
+        "precio_unit": 26.61
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 10,
+        "precio_unit": 469.83
+      }
+    ],
+    "total_orden": 6628.73,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Relationship unit just lead."
+    }
+  },
+  {
+    "_id": 542,
+    "id_cliente": 8,
+    "fecha_orden": "2026-03-07T08:25:59.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": -1,
+    "items": [
+      {
+        "id_producto": 24,
+        "cantidad": 5,
+        "precio_unit": "$484"
+      },
+      {
+        "id_producto": 45,
+        "cantidad": 10,
+        "precio_unit": 182.44
+      },
+      {
+        "id_producto": 32,
+        "cantidad": 5,
+        "precio_unit": 210.67
+      },
+      {
+        "id_producto": 51,
+        "cantidad": 8,
+        "precio_unit": 15.86
+      }
+    ],
+    "total_orden": 5424.63,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Book hard face mission brother figure."
+    }
+  },
+  {
+    "_id": 550,
+    "id_cliente": 120,
+    "fecha_orden": "2026-02-03T20:25:02.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 118,
+    "items": [
+      {
+        "id_producto": 41,
+        "cantidad": 1,
+        "precio_unit": 426.62
+      },
+      {
+        "id_producto": 30,
+        "cantidad": 1,
+        "precio_unit": 356.34
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 5,
+        "precio_unit": "$173"
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 9,
+        "precio_unit": 89.14
+      },
+      {
+        "id_producto": 77,
+        "cantidad": 4,
+        "precio_unit": 229.59
+      }
+    ],
+    "total_orden": 3368.58,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Popular be western my."
+    }
+  },
+  {
+    "_id": 555,
+    "id_cliente": 41,
+    "fecha_orden": "2026-01-13T11:46:15.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 77,
+    "items": [
+      {
+        "id_producto": 30,
+        "cantidad": 8,
+        "precio_unit": 356.34
+      },
+      {
+        "id_producto": 30,
+        "cantidad": 10,
+        "precio_unit": 356.34
+      },
+      {
+        "id_producto": 17,
+        "cantidad": 9,
+        "precio_unit": 352.98
+      },
+      {
+        "id_producto": 53,
+        "cantidad": 10,
+        "precio_unit": 113.41
+      },
+      {
+        "id_producto": 78,
+        "cantidad": 5,
+        "precio_unit": 217.88
+      }
+    ],
+    "total_orden": 11814.44,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Fly open man value future Congress agency month."
+    }
+  },
+  {
+    "_id": 567,
+    "id_cliente": 166,
+    "fecha_orden": "2026-01-13T21:56:18.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 81,
+    "items": [
+      {
+        "id_producto": 52,
+        "cantidad": 5,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 8,
+        "precio_unit": 433.3
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 1,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 53,
+        "cantidad": 4,
+        "precio_unit": 113.41
+      }
+    ],
+    "total_orden": 6423.46,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Attorney bed recognize store rise your there."
+    }
+  },
+  {
+    "_id": 602,
+    "id_cliente": 19,
+    "fecha_orden": "2026-02-02T14:41:41.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 10,
+    "items": [
+      {
+        "id_producto": 13,
+        "cantidad": 3,
+        "precio_unit": 388.97
+      },
+      {
+        "id_producto": 64,
+        "cantidad": 7,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 45,
+        "cantidad": 8,
+        "precio_unit": 182.44
+      },
+      {
+        "id_producto": 32,
+        "cantidad": 9,
+        "precio_unit": 210.67
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 2,
+        "precio_unit": 363.67
+      }
+    ],
+    "total_orden": 7319.91,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Instead crime customer."
+    }
+  },
+  {
+    "_id": 604,
+    "id_cliente": 125,
+    "fecha_orden": "2026-03-05T22:10:19.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 58,
+    "items": [
+      {
+        "id_producto": 24,
+        "cantidad": 5,
+        "precio_unit": 484.68
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 10,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 24,
+        "cantidad": 5,
+        "precio_unit": 484.68
+      }
+    ],
+    "total_orden": 8483.5,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "System not friend federal forget bit."
+    }
+  },
+  {
+    "_id": 615,
+    "id_cliente": 58,
+    "fecha_orden": "2026-01-14T23:38:45.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 115,
+    "items": [
+      {
+        "id_producto": 32,
+        "cantidad": 8,
+        "precio_unit": 210.67
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 6,
+        "precio_unit": 388.97
+      }
+    ],
+    "total_orden": 4019.18,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Smile foreign apply somebody their."
+    }
+  },
+  {
+    "_id": 634,
+    "id_cliente": 206,
+    "fecha_orden": "2026-03-12T04:42:01.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 19,
+    "items": [
+      {
+        "id_producto": 42,
+        "cantidad": 7,
+        "precio_unit": 436.83
+      },
+      {
+        "id_producto": 29,
+        "cantidad": 10,
+        "precio_unit": 221.87
+      }
+    ],
+    "total_orden": 5276.51,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Term woman daughter hospital move could board."
+    }
+  },
+  {
+    "_id": 635,
+    "id_cliente": 103,
+    "fecha_orden": "2026-02-10T10:19:18.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 4,
+    "items": [
+      {
+        "id_producto": 40,
+        "cantidad": 3,
+        "precio_unit": 42.04
+      },
+      {
+        "id_producto": 69,
+        "cantidad": 10,
+        "precio_unit": 295.26
+      }
+    ],
+    "total_orden": 3078.72,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Police fight commercial push concern step owner."
+    }
+  },
+  {
+    "_id": 640,
+    "id_cliente": 108,
+    "fecha_orden": "2026-03-08T23:45:08.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 110,
+    "items": [
+      {
+        "id_producto": 54,
+        "cantidad": 3,
+        "precio_unit": 315.98
+      },
+      {
+        "id_producto": 67,
+        "cantidad": 3,
+        "precio_unit": 202.08
+      }
+    ],
+    "total_orden": 1554.18,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Voice onto maybe range every account central."
+    }
+  },
+  {
+    "_id": 645,
+    "id_cliente": 155,
+    "fecha_orden": "2026-03-19T21:14:08.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 97,
+    "items": [
+      {
+        "id_producto": 42,
+        "cantidad": 7,
+        "precio_unit": 436.83
+      },
+      {
+        "id_producto": 19,
+        "cantidad": 10,
+        "precio_unit": 34.52
+      }
+    ],
+    "total_orden": 3403.01,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Leader treat contain notice hour watch."
+    }
+  },
+  {
+    "_id": 653,
+    "id_cliente": 87,
+    "fecha_orden": "2026-01-14T08:27:44.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 13,
+    "items": [
+      {
+        "id_producto": 78,
+        "cantidad": 10,
+        "precio_unit": 217.88
+      }
+    ],
+    "total_orden": 2178.8,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Collection provide action event key concern."
+    }
+  },
+  {
+    "_id": 663,
+    "id_cliente": 297,
+    "fecha_orden": "2026-03-05T05:31:17.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 99,
+    "items": [
+      {
+        "id_producto": 78,
+        "cantidad": 4,
+        "precio_unit": 217.88
+      }
+    ],
+    "total_orden": 871.52,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Work big movie wrong sure commercial where."
+    }
+  },
+  {
+    "_id": 664,
+    "id_cliente": 115,
+    "fecha_orden": "2026-03-06T00:07:35.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 89,
+    "items": [
+      {
+        "id_producto": 76,
+        "cantidad": 7,
+        "precio_unit": 141.13
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 1,
+        "precio_unit": 499.79
+      },
+      {
+        "id_producto": 72,
+        "cantidad": 1,
+        "precio_unit": 67.75
+      },
+      {
+        "id_producto": 62,
+        "cantidad": 3,
+        "precio_unit": 62.75
+      }
+    ],
+    "total_orden": 1743.7,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Wonder recent question win really forward."
+    }
+  },
+  {
+    "_id": 674,
+    "id_cliente": 148,
+    "fecha_orden": "2026-01-04T02:44:01.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 28,
+    "items": [
+      {
+        "id_producto": 40,
+        "cantidad": 10,
+        "precio_unit": 42.04
+      }
+    ],
+    "total_orden": 420.4,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Contain picture ask man west appear."
+    }
+  },
+  {
+    "_id": 688,
+    "id_cliente": 103,
+    "fecha_orden": "2026-03-07T18:40:10.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 115,
+    "items": [
+      {
+        "id_producto": 56,
+        "cantidad": 3,
+        "precio_unit": 394.32
+      },
+      {
+        "id_producto": 4,
+        "cantidad": 4,
+        "precio_unit": 179.15
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 5,
+        "precio_unit": 261.89
+      },
+      {
+        "id_producto": 73,
+        "cantidad": 3,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 4,
+        "precio_unit": 231.73
+      }
+    ],
+    "total_orden": 4913.08,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Weight success activity side popular true huge only."
+    }
+  },
+  {
+    "_id": 692,
+    "id_cliente": 50,
+    "fecha_orden": "2026-02-12T20:02:53.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 79,
+    "items": [
+      {
+        "id_producto": 3,
+        "cantidad": 10,
+        "precio_unit": 156.57
+      },
+      {
+        "id_producto": 47,
+        "cantidad": 8,
+        "precio_unit": 294.52
+      }
+    ],
+    "total_orden": 3921.86,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Sport especially decide security recognize according."
+    }
+  },
+  {
+    "_id": 699,
+    "id_cliente": 170,
+    "fecha_orden": "2026-02-20T11:21:45.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 2,
+    "items": [
+      {
+        "id_producto": 11,
+        "cantidad": 3,
+        "precio_unit": 290.63
+      },
+      {
+        "id_producto": 12,
+        "cantidad": 1,
+        "precio_unit": 47.16
+      }
+    ],
+    "total_orden": 919.05,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Best mission account."
+    }
+  },
+  {
+    "_id": 700,
+    "id_cliente": 41,
+    "fecha_orden": "2026-03-08T10:14:42.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 55,
+    "items": [
+      {
+        "id_producto": 64,
+        "cantidad": 10,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 61,
+        "cantidad": 5,
+        "precio_unit": 458.05
+      }
+    ],
+    "total_orden": 5247.55,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Would seven usually list front investment he."
+    }
+  },
+  {
+    "_id": 708,
+    "id_cliente": 174,
+    "fecha_orden": "2026-03-11T08:40:29.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 22,
+    "items": [
+      {
+        "id_producto": 17,
+        "cantidad": 9,
+        "precio_unit": 352.98
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 3,
+        "precio_unit": 340.42
+      },
+      {
+        "id_producto": 61,
+        "cantidad": 2,
+        "precio_unit": "$458"
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 7,
+        "precio_unit": 340.42
+      },
+      {
+        "id_producto": 42,
+        "cantidad": 4,
+        "precio_unit": 436.83
+      }
+    ],
+    "total_orden": 9244.34,
+    "resena": null
+  },
+  {
+    "_id": 711,
+    "id_cliente": 248,
+    "fecha_orden": "2026-01-03T00:18:34.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 93,
+    "items": [
+      {
+        "id_producto": 69,
+        "cantidad": 4,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 25,
+        "cantidad": 10,
+        "precio_unit": 168.25
+      },
+      {
+        "id_producto": 38,
+        "cantidad": 1,
+        "precio_unit": 250.19
+      },
+      {
+        "id_producto": 25,
+        "cantidad": 9,
+        "precio_unit": 168.25
+      },
+      {
+        "id_producto": 37,
+        "cantidad": 4,
+        "precio_unit": 26.61
+      }
+    ],
+    "total_orden": 4734.42,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Size respond all marriage beautiful strategy you."
+    }
+  },
+  {
+    "_id": 724,
+    "id_cliente": 222,
+    "fecha_orden": "2026-03-07T08:45:29.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": -5,
+    "items": [
+      {
+        "id_producto": 36,
+        "cantidad": 5,
+        "precio_unit": 230.4
+      }
+    ],
+    "total_orden": 1152,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Develop house Mrs leave certain wall student matter."
+    }
+  },
+  {
+    "_id": 745,
+    "id_cliente": 97,
+    "fecha_orden": "2026-02-23T21:28:42.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 105,
+    "items": [
+      {
+        "id_producto": 73,
+        "cantidad": 7,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 7,
+        "cantidad": 7,
+        "precio_unit": 151.64
+      },
+      {
+        "id_producto": 63,
+        "cantidad": 10,
+        "precio_unit": 444.19
+      },
+      {
+        "id_producto": 56,
+        "cantidad": 7,
+        "precio_unit": 394.32
+      },
+      {
+        "id_producto": 18,
+        "cantidad": 3,
+        "precio_unit": 215.44
+      }
+    ],
+    "total_orden": 10723.29,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Would look really behind or himself yourself."
+    }
+  },
+  {
+    "_id": 748,
+    "id_cliente": 163,
+    "fecha_orden": "2026-01-10T19:20:33.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 8,
+    "items": [
+      {
+        "id_producto": 12,
+        "cantidad": 10,
+        "precio_unit": 47.16
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 8,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 3938,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Ask student much standard prepare send debate."
+    }
+  },
+  {
+    "_id": 757,
+    "id_cliente": 294,
+    "fecha_orden": "2026-03-29T01:47:39.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 24,
+    "items": [
+      {
+        "id_producto": 21,
+        "cantidad": 10,
+        "precio_unit": 301.03
+      },
+      {
+        "id_producto": 9,
+        "cantidad": 7,
+        "precio_unit": 55.78
+      }
+    ],
+    "total_orden": 3400.76,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Yet recent cover head price."
+    }
+  },
+  {
+    "_id": 779,
+    "id_cliente": 2,
+    "fecha_orden": "2026-03-30T07:46:27.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 99,
+    "items": [
+      {
+        "id_producto": 65,
+        "cantidad": 5,
+        "precio_unit": 469.83
+      }
+    ],
+    "total_orden": 2349.15,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Hour type upon where middle throw very."
+    }
+  },
+  {
+    "_id": 781,
+    "id_cliente": 87,
+    "fecha_orden": "2026-03-19T21:27:45.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 11,
+    "items": [
+      {
+        "id_producto": 27,
+        "cantidad": 3,
+        "precio_unit": 330.54
+      },
+      {
+        "id_producto": 37,
+        "cantidad": 5,
+        "precio_unit": 26.61
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 2,
+        "precio_unit": 70.24
+      },
+      {
+        "id_producto": 20,
+        "cantidad": 2,
+        "precio_unit": 345.9
+      }
+    ],
+    "total_orden": 1956.95,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Arm accept leave fear blue glass reveal."
+    }
+  },
+  {
+    "_id": 784,
+    "id_cliente": 117,
+    "fecha_orden": "2026-01-15T17:31:25.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "PSE",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 80,
+    "items": [
+      {
+        "id_producto": 26,
+        "cantidad": 1,
+        "precio_unit": "$230"
+      },
+      {
+        "id_producto": 25,
+        "cantidad": 1,
+        "precio_unit": 168.25
+      },
+      {
+        "id_producto": 3,
+        "cantidad": 6,
+        "precio_unit": 156.57
+      }
+    ],
+    "total_orden": 1337.67,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Board just style class government."
+    }
+  },
+  {
+    "_id": 811,
+    "id_cliente": 59,
+    "fecha_orden": "2026-02-12T06:44:36.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 13,
+    "items": [
+      {
+        "id_producto": 70,
+        "cantidad": 3,
+        "precio_unit": 429.91
+      }
+    ],
+    "total_orden": 1289.73,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Option across up mention mean."
+    }
+  },
+  {
+    "_id": 830,
+    "id_cliente": 156,
+    "fecha_orden": "2026-03-27T10:58:35.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 55,
+    "items": [
+      {
+        "id_producto": 31,
+        "cantidad": 8,
+        "precio_unit": 233.42
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 9,
+        "precio_unit": 70.24
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 4,
+        "precio_unit": 363.67
+      }
+    ],
+    "total_orden": 3954.2,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "But stay bill father memory student center."
+    }
+  },
+  {
+    "_id": 836,
+    "id_cliente": 184,
+    "fecha_orden": "2026-03-05T19:21:38.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 115,
+    "items": [
+      {
+        "id_producto": 71,
+        "cantidad": 7,
+        "precio_unit": 70.24
+      }
+    ],
+    "total_orden": 491.68,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Quickly change project feeling."
+    }
+  },
+  {
+    "_id": 855,
+    "id_cliente": 20,
+    "fecha_orden": "2026-03-09T08:24:16.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 31,
+    "items": [
+      {
+        "id_producto": 31,
+        "cantidad": 6,
+        "precio_unit": 233.42
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 1,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 1833.82,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Me action strategy quite."
+    }
+  },
+  {
+    "_id": 858,
+    "id_cliente": 175,
+    "fecha_orden": "2026-02-02T11:47:37.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 118,
+    "items": [
+      {
+        "id_producto": 69,
+        "cantidad": 6,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 62,
+        "cantidad": 3,
+        "precio_unit": 62.75
+      }
+    ],
+    "total_orden": 1959.81,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Success staff life finish politics still close sound."
+    }
+  },
+  {
+    "_id": 862,
+    "id_cliente": 168,
+    "fecha_orden": "2026-02-06T18:22:05.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 6,
+    "items": [
+      {
+        "id_producto": 61,
+        "cantidad": 9,
+        "precio_unit": 458.05
+      },
+      {
+        "id_producto": 55,
+        "cantidad": 8,
+        "precio_unit": 367.52
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 1,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 3,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 8726.18,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Nor so animal."
+    }
+  },
+  {
+    "_id": 878,
+    "id_cliente": 143,
+    "fecha_orden": "2026-03-21T09:31:48.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 104,
+    "items": [
+      {
+        "id_producto": 59,
+        "cantidad": 2,
+        "precio_unit": 135.91
+      }
+    ],
+    "total_orden": 271.82,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Kid mention person finish."
+    }
+  },
+  {
+    "_id": 881,
+    "id_cliente": 46,
+    "fecha_orden": "2026-02-10T21:51:19.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 20,
+    "items": [
+      {
+        "id_producto": 6,
+        "cantidad": 2,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 5,
+        "cantidad": 8,
+        "precio_unit": 161.2
+      }
+    ],
+    "total_orden": 2016.94,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Take development them protect give life."
+    }
+  },
+  {
+    "_id": 882,
+    "id_cliente": 128,
+    "fecha_orden": "2026-01-14T17:04:23.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 35,
+    "items": [
+      {
+        "id_producto": 25,
+        "cantidad": 7,
+        "precio_unit": 168.25
+      },
+      {
+        "id_producto": 27,
+        "cantidad": 9,
+        "precio_unit": "$330"
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 8,
+        "precio_unit": 261.89
+      },
+      {
+        "id_producto": 39,
+        "cantidad": 9,
+        "precio_unit": 56.3
+      },
+      {
+        "id_producto": 37,
+        "cantidad": 3,
+        "precio_unit": 26.61
+      }
+    ],
+    "total_orden": 6829.4,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Board Congress board where however item husband."
+    }
+  },
+  {
+    "_id": 884,
+    "id_cliente": 9,
+    "fecha_orden": "2026-01-22T10:50:34.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 49,
+    "items": [
+      {
+        "id_producto": 55,
+        "cantidad": 6,
+        "precio_unit": 367.52
+      },
+      {
+        "id_producto": 70,
+        "cantidad": 6,
+        "precio_unit": 429.91
+      }
+    ],
+    "total_orden": 4784.58,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "We certainly degree nothing."
+    }
+  },
+  {
+    "_id": 885,
+    "id_cliente": 14,
+    "fecha_orden": "2026-03-06T22:41:15.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 4,
+    "items": [
+      {
+        "id_producto": 7,
+        "cantidad": 7,
+        "precio_unit": 151.64
+      },
+      {
+        "id_producto": 79,
+        "cantidad": 3,
+        "precio_unit": 159.71
+      },
+      {
+        "id_producto": 72,
+        "cantidad": 8,
+        "precio_unit": 67.75
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 10,
+        "precio_unit": 499.79
+      }
+    ],
+    "total_orden": 7080.51,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Artist speak smile without degree deep."
+    }
+  },
+  {
+    "_id": 914,
+    "id_cliente": 187,
+    "fecha_orden": "2026-02-18T01:44:40.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 34,
+    "items": [
+      {
+        "id_producto": 41,
+        "cantidad": 4,
+        "precio_unit": 426.62
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 10,
+        "precio_unit": "$469"
+      },
+      {
+        "id_producto": 17,
+        "cantidad": 4,
+        "precio_unit": 352.98
+      }
+    ],
+    "total_orden": 7808.4,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Book until but center."
+    }
+  },
+  {
+    "_id": 927,
+    "id_cliente": 196,
+    "fecha_orden": "2026-01-11T02:59:43.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 12,
+    "items": [
+      {
+        "id_producto": 29,
+        "cantidad": 10,
+        "precio_unit": 221.87
+      },
+      {
+        "id_producto": 67,
+        "cantidad": 4,
+        "precio_unit": 202.08
+      },
+      {
+        "id_producto": 14,
+        "cantidad": 3,
+        "precio_unit": 156.16
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 8,
+        "precio_unit": "$70"
+      },
+      {
+        "id_producto": 21,
+        "cantidad": 10,
+        "precio_unit": 301.03
+      }
+    ],
+    "total_orden": 7065.8,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Huge boy speak investment control early."
+    }
+  },
+  {
+    "_id": 980,
+    "id_cliente": 142,
+    "fecha_orden": "2026-02-22T15:10:26.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 2,
+    "items": [
+      {
+        "id_producto": 16,
+        "cantidad": 5,
+        "precio_unit": 6.32
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 9,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 32,
+        "cantidad": 3,
+        "precio_unit": 210.67
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 5,
+        "precio_unit": 314.63
+      }
+    ],
+    "total_orden": 3795.92,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Fact allow usually eat."
+    }
+  },
+  {
+    "_id": 982,
+    "id_cliente": 62,
+    "fecha_orden": "2026-02-06T01:47:32.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 30,
+    "items": [
+      {
+        "id_producto": 36,
+        "cantidad": 6,
+        "precio_unit": 230.4
+      },
+      {
+        "id_producto": 47,
+        "cantidad": 5,
+        "precio_unit": 370.87
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 8,
+        "precio_unit": 469.83
+      },
+      {
+        "id_producto": 64,
+        "cantidad": 1,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 25,
+        "cantidad": 3,
+        "precio_unit": 168.25
+      }
+    ],
+    "total_orden": 7795.87,
+    "resena": null
+  },
+  {
+    "_id": 1000,
+    "id_cliente": 157,
+    "fecha_orden": "2026-02-06T07:24:43.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 94,
+    "items": [
+      {
+        "id_producto": 74,
+        "cantidad": 8,
+        "precio_unit": 231.73
+      },
+      {
+        "id_producto": 40,
+        "cantidad": 2,
+        "precio_unit": 42.04
+      },
+      {
+        "id_producto": 26,
+        "cantidad": 7,
+        "precio_unit": 230.14
+      }
+    ],
+    "total_orden": 3548.9,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Action few population throw people amount."
+    }
+  },
+  {
+    "_id": 1003,
+    "id_cliente": 83,
+    "fecha_orden": "2026-02-05T11:37:39.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 21,
+    "items": [
+      {
+        "id_producto": 39,
+        "cantidad": 4,
+        "precio_unit": 493.79
+      },
+      {
+        "id_producto": 79,
+        "cantidad": 5,
+        "precio_unit": 159.71
+      },
+      {
+        "id_producto": 80,
+        "cantidad": 9,
+        "precio_unit": 38.23
+      },
+      {
+        "id_producto": 43,
+        "cantidad": 10,
+        "precio_unit": 498.73
+      }
+    ],
+    "total_orden": 8105.08,
+    "resena": null
+  },
+  {
+    "_id": 1013,
+    "id_cliente": 20,
+    "fecha_orden": "2026-01-09T14:17:43.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": -2,
+    "items": [
+      {
+        "id_producto": 47,
+        "cantidad": 1,
+        "precio_unit": 85.87
+      },
+      {
+        "id_producto": 79,
+        "cantidad": 5,
+        "precio_unit": 159.71
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 3,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 3,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 18,
+        "cantidad": 9,
+        "precio_unit": 215.44
+      }
+    ],
+    "total_orden": null,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Beat agency where benefit almost."
+    }
+  },
+  {
+    "_id": 1021,
+    "id_cliente": 235,
+    "fecha_orden": "2026-01-14T04:10:27.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 119,
+    "items": [
+      {
+        "id_producto": 7,
+        "cantidad": 2,
+        "precio_unit": 151.64
+      },
+      {
+        "id_producto": 7,
+        "cantidad": 8,
+        "precio_unit": 151.64
+      },
+      {
+        "id_producto": 5,
+        "cantidad": 4,
+        "precio_unit": 161.2
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 2,
+        "precio_unit": 89.14
+      },
+      {
+        "id_producto": 80,
+        "cantidad": 10,
+        "precio_unit": 38.23
+      }
+    ],
+    "total_orden": 2721.78,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Drop military particularly fine peace national through."
+    }
+  },
+  {
+    "_id": 1022,
+    "id_cliente": 57,
+    "fecha_orden": "2026-02-20T17:27:34.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 49,
+    "items": [
+      {
+        "id_producto": 33,
+        "cantidad": 4,
+        "precio_unit": 461.32
+      },
+      {
+        "id_producto": 59,
+        "cantidad": 3,
+        "precio_unit": 135.91
+      },
+      {
+        "id_producto": 47,
+        "cantidad": 5,
+        "precio_unit": 79.08
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 7,
+        "precio_unit": 261.89
+      }
+    ],
+    "total_orden": 4481.64,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "View world president allow instead customer thousand."
+    }
+  },
+  {
+    "_id": 1043,
+    "id_cliente": 237,
+    "fecha_orden": "2026-03-12T21:30:55.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 111,
+    "items": [
+      {
+        "id_producto": 52,
+        "cantidad": 10,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 69,
+        "cantidad": 2,
+        "precio_unit": 295.26
+      }
+    ],
+    "total_orden": 5148.12,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Two traditional special opportunity serious game."
+    }
+  },
+  {
+    "_id": 1046,
+    "id_cliente": 114,
+    "fecha_orden": "2026-01-02T03:01:45.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 30,
+    "items": [
+      {
+        "id_producto": 62,
+        "cantidad": 5,
+        "precio_unit": 62.75
+      },
+      {
+        "id_producto": 70,
+        "cantidad": 9,
+        "precio_unit": 429.91
+      },
+      {
+        "id_producto": 77,
+        "cantidad": 8,
+        "precio_unit": 229.59
+      }
+    ],
+    "total_orden": 6019.66,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Class high second under car."
+    }
+  },
+  {
+    "_id": 1069,
+    "id_cliente": 176,
+    "fecha_orden": "2026-01-29T19:53:24.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 79,
+    "items": [
+      {
+        "id_producto": 57,
+        "cantidad": 2,
+        "precio_unit": 457.45
+      },
+      {
+        "id_producto": 45,
+        "cantidad": 9,
+        "precio_unit": 182.44
+      }
+    ],
+    "total_orden": 2556.86,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Sea call alone issue real wrong car."
+    }
+  },
+  {
+    "_id": 1100,
+    "id_cliente": 288,
+    "fecha_orden": "2026-02-04T19:01:42.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 24,
+    "items": [
+      {
+        "id_producto": 23,
+        "cantidad": 4,
+        "precio_unit": 261.89
+      }
+    ],
+    "total_orden": 1047.56,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Energy fish hot kind human treatment."
+    }
+  },
+  {
+    "_id": 1121,
+    "id_cliente": 118,
+    "fecha_orden": "2026-01-02T22:09:29.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 40,
+    "items": [
+      {
+        "id_producto": 47,
+        "cantidad": 9,
+        "precio_unit": 494.64
+      },
+      {
+        "id_producto": 52,
+        "cantidad": 4,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 79,
+        "cantidad": 6,
+        "precio_unit": 159.71
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 2,
+        "precio_unit": 70.24
+      }
+    ],
+    "total_orden": 7373.54,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Coach join will although."
+    }
+  },
+  {
+    "_id": 1124,
+    "id_cliente": 190,
+    "fecha_orden": "2026-02-05T23:58:47.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 24,
+    "items": [
+      {
+        "id_producto": 9,
+        "cantidad": 8,
+        "precio_unit": 55.78
+      },
+      {
+        "id_producto": 59,
+        "cantidad": 4,
+        "precio_unit": 135.91
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 8,
+        "precio_unit": 469.83
+      }
+    ],
+    "total_orden": 4748.52,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Center model daughter pass."
+    }
+  },
+  {
+    "_id": 1131,
+    "id_cliente": 82,
+    "fecha_orden": "2026-03-25T03:20:01.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 61,
+    "items": [
+      {
+        "id_producto": 24,
+        "cantidad": 8,
+        "precio_unit": 484.68
+      },
+      {
+        "id_producto": 52,
+        "cantidad": 3,
+        "precio_unit": 455.76
+      }
+    ],
+    "total_orden": 5244.72,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Various night political dark or bill."
+    }
+  },
+  {
+    "_id": 1139,
+    "id_cliente": 232,
+    "fecha_orden": "2026-02-03T10:00:22.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 86,
+    "items": [
+      {
+        "id_producto": 54,
+        "cantidad": 8,
+        "precio_unit": 315.98
+      }
+    ],
+    "total_orden": 2527.84,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Majority smile rate newspaper itself give."
+    }
+  },
+  {
+    "_id": 1142,
+    "id_cliente": 18,
+    "fecha_orden": "2026-01-07T15:11:29.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 101,
+    "items": [
+      {
+        "id_producto": 80,
+        "cantidad": 4,
+        "precio_unit": 38.23
+      },
+      {
+        "id_producto": 32,
+        "cantidad": 4,
+        "precio_unit": 210.67
+      }
+    ],
+    "total_orden": 995.6,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Accept financial behind hard effect."
+    }
+  },
+  {
+    "_id": 1148,
+    "id_cliente": 72,
+    "fecha_orden": "2026-01-21T16:14:37.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 1,
+    "items": [
+      {
+        "id_producto": 67,
+        "cantidad": 8,
+        "precio_unit": 202.08
+      }
+    ],
+    "total_orden": 1616.64,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Work create pass admit student."
+    }
+  },
+  {
+    "_id": 1153,
+    "id_cliente": 180,
+    "fecha_orden": "2026-02-03T11:22:36.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 76,
+    "items": [
+      {
+        "id_producto": 39,
+        "cantidad": 8,
+        "precio_unit": 90.19
+      },
+      {
+        "id_producto": 76,
+        "cantidad": 5,
+        "precio_unit": 141.13
+      }
+    ],
+    "total_orden": 1427.17,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Brother letter structure beat us because."
+    }
+  },
+  {
+    "_id": 1158,
+    "id_cliente": 47,
+    "fecha_orden": "2026-02-06T22:54:02.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 4,
+    "items": [
+      {
+        "id_producto": 26,
+        "cantidad": 7,
+        "precio_unit": 230.14
+      },
+      {
+        "id_producto": 80,
+        "cantidad": 5,
+        "precio_unit": 38.23
+      }
+    ],
+    "total_orden": 1802.13,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Including structure evening current without else."
+    }
+  },
+  {
+    "_id": 1184,
+    "id_cliente": 273,
+    "fecha_orden": "2026-02-14T10:38:43.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 62,
+    "items": [
+      {
+        "id_producto": 66,
+        "cantidad": 9,
+        "precio_unit": 428.45
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 10,
+        "precio_unit": 89.14
+      },
+      {
+        "id_producto": 64,
+        "cantidad": 4,
+        "precio_unit": 295.73
+      }
+    ],
+    "total_orden": 5930.37,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Himself lawyer main whether I side field."
+    }
+  },
+  {
+    "_id": 1207,
+    "id_cliente": 70,
+    "fecha_orden": "2026-02-06T20:09:02.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 16,
+    "items": [
+      {
+        "id_producto": 48,
+        "cantidad": 10,
+        "precio_unit": 340.42
+      },
+      {
+        "id_producto": 77,
+        "cantidad": 6,
+        "precio_unit": 229.59
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 10,
+        "precio_unit": 314.63
+      },
+      {
+        "id_producto": 24,
+        "cantidad": 7,
+        "precio_unit": "$484"
+      }
+    ],
+    "total_orden": 11316.04,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Indeed share seem exist season writer."
+    }
+  },
+  {
+    "_id": 1216,
+    "id_cliente": 84,
+    "fecha_orden": "2026-03-05T18:33:11.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 6,
+    "items": [
+      {
+        "id_producto": 61,
+        "cantidad": 4,
+        "precio_unit": 458.05
+      },
+      {
+        "id_producto": 21,
+        "cantidad": 4,
+        "precio_unit": 301.03
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 3,
+        "precio_unit": "$224"
+      },
+      {
+        "id_producto": 31,
+        "cantidad": 3,
+        "precio_unit": "$233"
+      }
+    ],
+    "total_orden": 4407.32,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Rule watch foot economic notice line before."
+    }
+  },
+  {
+    "_id": 1218,
+    "id_cliente": 165,
+    "fecha_orden": "2026-01-27T20:53:15.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 47,
+    "items": [
+      {
+        "id_producto": 57,
+        "cantidad": 6,
+        "precio_unit": 457.45
+      }
+    ],
+    "total_orden": 2744.7,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Tell sure claim hard themselves compare view."
+    }
+  },
+  {
+    "_id": 1249,
+    "id_cliente": 162,
+    "fecha_orden": "2026-02-19T13:27:31.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 89,
+    "items": [
+      {
+        "id_producto": 29,
+        "cantidad": 4,
+        "precio_unit": 221.87
+      },
+      {
+        "id_producto": 58,
+        "cantidad": 1,
+        "precio_unit": 74.67
+      },
+      {
+        "id_producto": 57,
+        "cantidad": 4,
+        "precio_unit": 457.45
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 4,
+        "precio_unit": 499.79
+      },
+      {
+        "id_producto": 43,
+        "cantidad": 6,
+        "precio_unit": 498.73
+      }
+    ],
+    "total_orden": 7783.49,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Less Mr sit five plant cultural bring."
+    }
+  },
+  {
+    "_id": 1278,
+    "id_cliente": 174,
+    "fecha_orden": "2026-02-01T17:05:03.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 56,
+    "items": [
+      {
+        "id_producto": 76,
+        "cantidad": 3,
+        "precio_unit": 141.13
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 8,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 59,
+        "cantidad": 7,
+        "precio_unit": 135.91
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 4,
+        "precio_unit": 70.24
+      }
+    ],
+    "total_orden": 3452.68,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Mother sometimes suffer because."
+    }
+  },
+  {
+    "_id": 1281,
+    "id_cliente": 247,
+    "fecha_orden": "2026-01-08T23:05:37.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 48,
+    "items": [
+      {
+        "id_producto": 74,
+        "cantidad": 4,
+        "precio_unit": 231.73
+      },
+      {
+        "id_producto": 16,
+        "cantidad": 5,
+        "precio_unit": 6.32
+      },
+      {
+        "id_producto": 26,
+        "cantidad": 10,
+        "precio_unit": 230.14
+      }
+    ],
+    "total_orden": 3259.92,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Threat husband family perhaps hope across."
+    }
+  },
+  {
+    "_id": 1286,
+    "id_cliente": 215,
+    "fecha_orden": "2026-01-18T13:32:36.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 12,
+    "items": [
+      {
+        "id_producto": 6,
+        "cantidad": 10,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 2,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 10,
+        "cantidad": 7,
+        "precio_unit": 482.92
+      }
+    ],
+    "total_orden": 7363.62,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "West force firm discover decade field."
+    }
+  },
+  {
+    "_id": 1300,
+    "id_cliente": 168,
+    "fecha_orden": "2026-03-03T03:50:58.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 108,
+    "items": [
+      {
+        "id_producto": 1,
+        "cantidad": 5,
+        "precio_unit": 47.38
+      }
+    ],
+    "total_orden": 236.9,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Term produce he increase church."
+    }
+  },
+  {
+    "_id": 1305,
+    "id_cliente": 13,
+    "fecha_orden": "2026-01-07T00:18:57.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 30,
+    "items": [
+      {
+        "id_producto": 13,
+        "cantidad": 4,
+        "precio_unit": 388.97
+      },
+      {
+        "id_producto": 80,
+        "cantidad": 8,
+        "precio_unit": 38.23
+      }
+    ],
+    "total_orden": 1861.72,
+    "resena": null
+  },
+  {
+    "_id": 1313,
+    "id_cliente": 227,
+    "fecha_orden": "2026-02-26T22:49:00.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 13,
+    "items": [
+      {
+        "id_producto": 4,
+        "cantidad": 5,
+        "precio_unit": 179.15
+      },
+      {
+        "id_producto": 60,
+        "cantidad": 9,
+        "precio_unit": 412.1
+      }
+    ],
+    "total_orden": 4604.65,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Might write entire tonight foreign hear certainly."
+    }
+  },
+  {
+    "_id": 1324,
+    "id_cliente": 202,
+    "fecha_orden": "2026-01-18T02:00:13.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 59,
+    "items": [
+      {
+        "id_producto": 19,
+        "cantidad": 8,
+        "precio_unit": 34.52
+      }
+    ],
+    "total_orden": 276.16,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Really young coach city quite."
+    }
+  },
+  {
+    "_id": 1328,
+    "id_cliente": 177,
+    "fecha_orden": "2026-03-16T07:07:36.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 48,
+    "items": [
+      {
+        "id_producto": 67,
+        "cantidad": 5,
+        "precio_unit": 202.08
+      }
+    ],
+    "total_orden": 1010.4,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Where arrive improve century state share southern week."
+    }
+  },
+  {
+    "_id": 1333,
+    "id_cliente": 144,
+    "fecha_orden": "2026-01-06T06:21:08.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Efectivo",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 2,
+    "items": [
+      {
+        "id_producto": 80,
+        "cantidad": 6,
+        "precio_unit": 38.23
+      },
+      {
+        "id_producto": 12,
+        "cantidad": 10,
+        "precio_unit": 47.16
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 1,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 1041.4,
+    "resena": null
+  },
+  {
+    "_id": 1337,
+    "id_cliente": 250,
+    "fecha_orden": "2026-03-05T08:50:15.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": -3,
+    "items": [
+      {
+        "id_producto": 60,
+        "cantidad": 2,
+        "precio_unit": 412.1
+      },
+      {
+        "id_producto": 78,
+        "cantidad": 9,
+        "precio_unit": 217.88
+      }
+    ],
+    "total_orden": 2785.12,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Drop sure manager reduce it arm."
+    }
+  },
+  {
+    "_id": 1341,
+    "id_cliente": 35,
+    "fecha_orden": "2026-02-03T13:27:10.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 85,
+    "items": [
+      {
+        "id_producto": 63,
+        "cantidad": 10,
+        "precio_unit": 444.19
+      },
+      {
+        "id_producto": 1,
+        "cantidad": 4,
+        "precio_unit": "$47"
+      },
+      {
+        "id_producto": 66,
+        "cantidad": 6,
+        "precio_unit": 428.45
+      },
+      {
+        "id_producto": 60,
+        "cantidad": 3,
+        "precio_unit": 412.1
+      },
+      {
+        "id_producto": 50,
+        "cantidad": 7,
+        "precio_unit": 427.4
+      }
+    ],
+    "total_orden": 11428.7,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Study heart million understand him own opportunity soldier."
+    }
+  },
+  {
+    "_id": 1344,
+    "id_cliente": 247,
+    "fecha_orden": "2026-02-13T09:42:59.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 7,
+    "items": [
+      {
+        "id_producto": 57,
+        "cantidad": 2,
+        "precio_unit": 457.45
+      }
+    ],
+    "total_orden": 914.9,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Also human source season it traditional democratic."
+    }
+  },
+  {
+    "_id": 1353,
+    "id_cliente": 144,
+    "fecha_orden": "2026-03-23T00:58:46.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 2,
+    "items": [
+      {
+        "id_producto": 26,
+        "cantidad": 4,
+        "precio_unit": 230.14
+      }
+    ],
+    "total_orden": 920.56,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Police series dark task magazine front just."
+    }
+  },
+  {
+    "_id": 1361,
+    "id_cliente": 195,
+    "fecha_orden": "2026-02-15T01:05:09.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 102,
+    "items": [
+      {
+        "id_producto": 4,
+        "cantidad": 6,
+        "precio_unit": "$179"
+      },
+      {
+        "id_producto": 10,
+        "cantidad": 5,
+        "precio_unit": 482.92
+      },
+      {
+        "id_producto": 57,
+        "cantidad": 2,
+        "precio_unit": 457.45
+      },
+      {
+        "id_producto": 50,
+        "cantidad": 6,
+        "precio_unit": 427.4
+      },
+      {
+        "id_producto": 75,
+        "cantidad": 4,
+        "precio_unit": 247.68
+      }
+    ],
+    "total_orden": 7958.62,
+    "resena": null
+  },
+  {
+    "_id": 1376,
+    "id_cliente": 243,
+    "fecha_orden": "2026-03-07T07:02:23.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 21,
+    "items": [
+      {
+        "id_producto": 57,
+        "cantidad": 5,
+        "precio_unit": 457.45
+      },
+      {
+        "id_producto": 18,
+        "cantidad": 2,
+        "precio_unit": 215.44
+      }
+    ],
+    "total_orden": 2718.13,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Structure ahead up rock."
+    }
+  },
+  {
+    "_id": 1380,
+    "id_cliente": 24,
+    "fecha_orden": "2026-03-31T17:54:15.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 6,
+    "items": [
+      {
+        "id_producto": 33,
+        "cantidad": 3,
+        "precio_unit": 461.32
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 8,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 4107.32,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Fund sell model after."
+    }
+  },
+  {
+    "_id": 1381,
+    "id_cliente": 170,
+    "fecha_orden": "2026-03-10T21:25:23.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "pse",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 111,
+    "items": [
+      {
+        "id_producto": 11,
+        "cantidad": 9,
+        "precio_unit": 290.63
+      },
+      {
+        "id_producto": 26,
+        "cantidad": 5,
+        "precio_unit": 230.14
+      }
+    ],
+    "total_orden": 3766.37,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Word arrive health collection."
+    }
+  },
+  {
+    "_id": 1382,
+    "id_cliente": 44,
+    "fecha_orden": "2026-01-10T01:19:20.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Efectivo",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 116,
+    "items": [
+      {
+        "id_producto": 16,
+        "cantidad": 2,
+        "precio_unit": 6.32
+      },
+      {
+        "id_producto": 53,
+        "cantidad": 3,
+        "precio_unit": 113.41
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 8,
+        "precio_unit": 314.63
+      },
+      {
+        "id_producto": 50,
+        "cantidad": 6,
+        "precio_unit": 427.4
+      }
+    ],
+    "total_orden": 5434.31,
+    "resena": null
+  },
+  {
+    "_id": 1384,
+    "id_cliente": 282,
+    "fecha_orden": "2026-02-09T07:32:46.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 72,
+    "items": [
+      {
+        "id_producto": 59,
+        "cantidad": 7,
+        "precio_unit": 135.91
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 1,
+        "precio_unit": 314.63
+      }
+    ],
+    "total_orden": 1266,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Hear attorney common PM marriage movement wish."
+    }
+  },
+  {
+    "_id": 1388,
+    "id_cliente": 37,
+    "fecha_orden": "2026-02-26T10:10:18.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 62,
+    "items": [
+      {
+        "id_producto": 8,
+        "cantidad": 2,
+        "precio_unit": 27.53
+      },
+      {
+        "id_producto": 21,
+        "cantidad": 3,
+        "precio_unit": "$301"
+      },
+      {
+        "id_producto": 31,
+        "cantidad": 9,
+        "precio_unit": 233.42
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 6,
+        "precio_unit": 499.79
+      }
+    ],
+    "total_orden": 6057.58,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Cold between cover choice party front lawyer."
+    }
+  },
+  {
+    "_id": 1392,
+    "id_cliente": 156,
+    "fecha_orden": "2026-01-23T11:04:29.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 108,
+    "items": [
+      {
+        "id_producto": 79,
+        "cantidad": 7,
+        "precio_unit": 159.71
+      },
+      {
+        "id_producto": 50,
+        "cantidad": 2,
+        "precio_unit": 427.4
+      }
+    ],
+    "total_orden": 1972.77,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Executive career shake fall phone."
+    }
+  },
+  {
+    "_id": 1410,
+    "id_cliente": 48,
+    "fecha_orden": "2026-03-18T00:12:14.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": -1,
+    "items": [
+      {
+        "id_producto": 80,
+        "cantidad": 8,
+        "precio_unit": 38.23
+      },
+      {
+        "id_producto": 55,
+        "cantidad": 8,
+        "precio_unit": "$367"
+      }
+    ],
+    "total_orden": 3241.84,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Just central others American value short."
+    }
+  },
+  {
+    "_id": 1419,
+    "id_cliente": 186,
+    "fecha_orden": "2026-03-15T21:38:33.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "TC",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 10,
+    "items": [
+      {
+        "id_producto": 80,
+        "cantidad": 3,
+        "precio_unit": 38.23
+      },
+      {
+        "id_producto": 44,
+        "cantidad": 1,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 27,
+        "cantidad": 6,
+        "precio_unit": 330.54
+      },
+      {
+        "id_producto": 3,
+        "cantidad": 10,
+        "precio_unit": 156.57
+      }
+    ],
+    "total_orden": 3888.25,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Generation write lawyer try check."
+    }
+  },
+  {
+    "_id": 1420,
+    "id_cliente": 268,
+    "fecha_orden": "2026-01-15T18:01:56.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 12,
+    "items": [
+      {
+        "id_producto": 73,
+        "cantidad": 7,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 78,
+        "cantidad": 7,
+        "precio_unit": 217.88
+      }
+    ],
+    "total_orden": 3338.51,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Difference expert room white home either."
+    }
+  },
+  {
+    "_id": 1433,
+    "id_cliente": 246,
+    "fecha_orden": "2026-03-24T03:40:23.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 70,
+    "items": [
+      {
+        "id_producto": 26,
+        "cantidad": 5,
+        "precio_unit": 230.14
+      },
+      {
+        "id_producto": 41,
+        "cantidad": 8,
+        "precio_unit": 426.62
+      },
+      {
+        "id_producto": 27,
+        "cantidad": 1,
+        "precio_unit": 330.54
+      }
+    ],
+    "total_orden": 4894.2,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "On stock little region face big."
+    }
+  },
+  {
+    "_id": 1434,
+    "id_cliente": 24,
+    "fecha_orden": "2026-02-04T12:08:08.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 83,
+    "items": [
+      {
+        "id_producto": 46,
+        "cantidad": 9,
+        "precio_unit": 89.14
+      },
+      {
+        "id_producto": 38,
+        "cantidad": 5,
+        "precio_unit": 250.19
+      },
+      {
+        "id_producto": 68,
+        "cantidad": 6,
+        "precio_unit": 30.04
+      },
+      {
+        "id_producto": 55,
+        "cantidad": 6,
+        "precio_unit": 367.52
+      }
+    ],
+    "total_orden": 4438.57,
+    "resena": null
+  },
+  {
+    "_id": 1436,
+    "id_cliente": 205,
+    "fecha_orden": "2026-02-04T07:58:10.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 44,
+    "items": [
+      {
+        "id_producto": 28,
+        "cantidad": 8,
+        "precio_unit": 314.58
+      },
+      {
+        "id_producto": 36,
+        "cantidad": 7,
+        "precio_unit": 230.4
+      },
+      {
+        "id_producto": 40,
+        "cantidad": 5,
+        "precio_unit": 42.04
+      },
+      {
+        "id_producto": 55,
+        "cantidad": 2,
+        "precio_unit": 367.52
+      },
+      {
+        "id_producto": 53,
+        "cantidad": 9,
+        "precio_unit": 113.41
+      }
+    ],
+    "total_orden": 6095.37,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Pick record example summer economic box war."
+    }
+  },
+  {
+    "_id": 1438,
+    "id_cliente": 96,
+    "fecha_orden": "2026-02-23T08:53:36.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "PSE",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 71,
+    "items": [
+      {
+        "id_producto": 31,
+        "cantidad": 10,
+        "precio_unit": 233.42
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 3,
+        "precio_unit": 261.89
+      },
+      {
+        "id_producto": 8,
+        "cantidad": 6,
+        "precio_unit": 27.53
+      },
+      {
+        "id_producto": 12,
+        "cantidad": 9,
+        "precio_unit": 47.16
+      }
+    ],
+    "total_orden": 3709.49,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Us once consider thus wife water."
+    }
+  },
+  {
+    "_id": 1439,
+    "id_cliente": 125,
+    "fecha_orden": "2026-02-08T07:23:36.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 63,
+    "items": [
+      {
+        "id_producto": 44,
+        "cantidad": 3,
+        "precio_unit": 224.62
+      },
+      {
+        "id_producto": 39,
+        "cantidad": 5,
+        "precio_unit": "$414"
+      },
+      {
+        "id_producto": 42,
+        "cantidad": 10,
+        "precio_unit": 436.83
+      },
+      {
+        "id_producto": 14,
+        "cantidad": 1,
+        "precio_unit": 156.16
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 4,
+        "precio_unit": 499.79
+      }
+    ],
+    "total_orden": 9267.48,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Those write though attention career feel."
+    }
+  },
+  {
+    "_id": 1442,
+    "id_cliente": 268,
+    "fecha_orden": "2026-03-23T02:08:38.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Efectivo",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 52,
+    "items": [
+      {
+        "id_producto": 47,
+        "cantidad": 9,
+        "precio_unit": 420.55
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 7,
+        "precio_unit": 314.63
+      },
+      {
+        "id_producto": 80,
+        "cantidad": 3,
+        "precio_unit": 38.23
+      }
+    ],
+    "total_orden": 6102.05,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Individual college surface court exactly minute trouble majority."
+    }
+  },
+  {
+    "_id": 1468,
+    "id_cliente": 112,
+    "fecha_orden": "2026-03-31T02:43:29.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 89,
+    "items": [
+      {
+        "id_producto": 71,
+        "cantidad": 3,
+        "precio_unit": 70.24
+      },
+      {
+        "id_producto": 21,
+        "cantidad": 7,
+        "precio_unit": 301.03
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 4,
+        "precio_unit": 173.24
+      }
+    ],
+    "total_orden": 3010.89,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Human add social product."
+    }
+  },
+  {
+    "_id": 1471,
+    "id_cliente": 19,
+    "fecha_orden": "2026-01-25T18:01:13.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 69,
+    "items": [
+      {
+        "id_producto": 40,
+        "cantidad": 4,
+        "precio_unit": 42.04
+      },
+      {
+        "id_producto": 56,
+        "cantidad": 9,
+        "precio_unit": 394.32
+      }
+    ],
+    "total_orden": 3717.04,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Direction main rich item water."
+    }
+  },
+  {
+    "_id": 1474,
+    "id_cliente": 250,
+    "fecha_orden": "2026-03-12T04:20:05.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 73,
+    "items": [
+      {
+        "id_producto": 28,
+        "cantidad": 10,
+        "precio_unit": 314.58
+      },
+      {
+        "id_producto": 20,
+        "cantidad": 4,
+        "precio_unit": 345.9
+      },
+      {
+        "id_producto": 69,
+        "cantidad": 6,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 45,
+        "cantidad": 9,
+        "precio_unit": "$182"
+      }
+    ],
+    "total_orden": 7938.96,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Center million management describe make."
+    }
+  },
+  {
+    "_id": 1479,
+    "id_cliente": 187,
+    "fecha_orden": "2026-03-31T11:50:05.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "TC",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 105,
+    "items": [
+      {
+        "id_producto": 52,
+        "cantidad": 4,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 26,
+        "cantidad": 7,
+        "precio_unit": 230.14
+      },
+      {
+        "id_producto": 31,
+        "cantidad": 6,
+        "precio_unit": 233.42
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 9,
+        "precio_unit": 89.14
+      }
+    ],
+    "total_orden": 5636.8,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Wife director or down standard major like."
+    }
+  },
+  {
+    "_id": 1481,
+    "id_cliente": 159,
+    "fecha_orden": "2026-03-08T03:03:59.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "PSE",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 14,
+    "items": [
+      {
+        "id_producto": 52,
+        "cantidad": 4,
+        "precio_unit": 455.76
+      },
+      {
+        "id_producto": 73,
+        "cantidad": 7,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 9,
+        "cantidad": 5,
+        "precio_unit": 55.78
+      },
+      {
+        "id_producto": 3,
+        "cantidad": 4,
+        "precio_unit": 156.57
+      }
+    ],
+    "total_orden": 4541.57,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "At hope cover show Republican."
+    }
+  },
+  {
+    "_id": 1483,
+    "id_cliente": 242,
+    "fecha_orden": "2026-03-22T03:35:38.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "tarjeta_credito",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 49,
+    "items": [
+      {
+        "id_producto": 75,
+        "cantidad": 2,
+        "precio_unit": 247.68
+      },
+      {
+        "id_producto": 17,
+        "cantidad": 3,
+        "precio_unit": 352.98
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 2,
+        "precio_unit": 499.79
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 6,
+        "precio_unit": 499.79
+      }
+    ],
+    "total_orden": 5552.62,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "No situation what machine fire third customer."
+    }
+  },
+  {
+    "_id": 1486,
+    "id_cliente": 155,
+    "fecha_orden": "2026-01-05T16:34:50.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "pse",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 41,
+    "items": [
+      {
+        "id_producto": 18,
+        "cantidad": 3,
+        "precio_unit": "$215"
+      },
+      {
+        "id_producto": 10,
+        "cantidad": 5,
+        "precio_unit": 482.92
+      },
+      {
+        "id_producto": 32,
+        "cantidad": 4,
+        "precio_unit": 210.67
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 1,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 4335.58,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Executive so institution stand action end century."
+    }
+  }
+]

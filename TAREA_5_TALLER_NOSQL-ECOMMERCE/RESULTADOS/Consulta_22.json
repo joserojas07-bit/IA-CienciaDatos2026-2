@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "Retail",
+    "gasto_total": 1108170.51,
+    "cantidad_ordenes": 262
+  },
+  {
+    "_id": "Wholesale",
+    "gasto_total": 1082361.12,
+    "cantidad_ordenes": 255
+  },
+  {
+    "_id": "VIP",
+    "gasto_total": 981591.64,
+    "cantidad_ordenes": 255
+  },
+  {
+    "_id": "Online",
+    "gasto_total": 964434.8,
+    "cantidad_ordenes": 241
+  }
+]

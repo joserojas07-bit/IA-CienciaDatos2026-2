@@ -1,0 +1,140 @@
+[
+  {
+    "sku": "SKU-1000",
+    "nombre": "State",
+    "marca": "Jones, Cummings and Conway",
+    "stock": 184
+  },
+  {
+    "sku": "SKU-1002",
+    "nombre": "Everything",
+    "marca": "Williams-Li",
+    "stock": 148
+  },
+  {
+    "sku": "SKU-1004",
+    "nombre": "Suddenly",
+    "marca": "Edwards, Rodgers and Davis",
+    "stock": 190
+  },
+  {
+    "sku": "SKU-1006",
+    "nombre": "Record",
+    "marca": "Jackson, Howard and Kim",
+    "stock": 92
+  },
+  {
+    "sku": "SKU-1009",
+    "nombre": "Loss",
+    "marca": "Houston-Vaughn",
+    "stock": 64
+  },
+  {
+    "sku": "SKU-1012",
+    "nombre": "Yes",
+    "marca": "Garcia PLC",
+    "stock": 97
+  },
+  {
+    "sku": "SKU-1014",
+    "nombre": "Her",
+    "marca": "Johnson, Cohen and Roberson",
+    "stock": 67
+  },
+  {
+    "sku": "SKU-1015",
+    "nombre": "Wait",
+    "marca": "Webb Group",
+    "stock": 115
+  },
+  {
+    "sku": "SKU-1017",
+    "nombre": "Real",
+    "marca": "Smith-Oneill",
+    "stock": 139
+  },
+  {
+    "sku": "SKU-1024",
+    "nombre": "Time",
+    "marca": "Christian-Booth",
+    "stock": 177
+  },
+  {
+    "sku": "SKU-1029",
+    "nombre": "Tough",
+    "marca": "West-Wilson",
+    "stock": 79
+  },
+  {
+    "sku": "SKU-1032",
+    "nombre": "Present",
+    "marca": "Torres, Romero and Clark",
+    "stock": 130
+  },
+  {
+    "sku": "SKU-1037",
+    "nombre": "Doctor",
+    "marca": "Peterson Ltd",
+    "stock": 9
+  },
+  {
+    "sku": "SKU-1039",
+    "nombre": "Born",
+    "marca": "Prince Group",
+    "stock": 200
+  },
+  {
+    "sku": "SKU-1045",
+    "nombre": "Little",
+    "marca": "Barrett-Blanchard",
+    "stock": 20
+  },
+  {
+    "sku": "SKU-1046",
+    "nombre": "Center",
+    "marca": "Smith-Fitzgerald",
+    "stock": 163
+  },
+  {
+    "sku": "SKU-1053",
+    "nombre": "Play",
+    "marca": "Tanner, Hunt and Cameron",
+    "stock": 160
+  },
+  {
+    "sku": "SKU-1055",
+    "nombre": "Project",
+    "marca": "Harris PLC",
+    "stock": 93
+  },
+  {
+    "sku": "SKU-1062",
+    "nombre": "Argue",
+    "marca": "Brown, Adams and Floyd",
+    "stock": 34
+  },
+  {
+    "sku": "SKU-1065",
+    "nombre": "Her",
+    "marca": "Garcia-Parrish",
+    "stock": 25
+  },
+  {
+    "sku": "SKU-1068",
+    "nombre": "Red",
+    "marca": "House Group",
+    "stock": 59
+  },
+  {
+    "sku": "SKU-1075",
+    "nombre": "Simple",
+    "marca": "Wilson, Williams and Ramirez",
+    "stock": 162
+  },
+  {
+    "sku": "SKU-1077",
+    "nombre": "Accept",
+    "marca": "Owens-Pineda",
+    "stock": 58
+  }
+]

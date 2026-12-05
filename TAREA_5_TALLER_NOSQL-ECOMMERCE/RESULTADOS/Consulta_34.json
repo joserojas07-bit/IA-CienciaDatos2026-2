@@ -1,0 +1,422 @@
+[
+  {
+    "cohorte": 1997,
+    "anio_compra": 2024,
+    "clientes_activos": 3
+  },
+  {
+    "cohorte": 1997,
+    "anio_compra": 2025,
+    "clientes_activos": 10
+  },
+  {
+    "cohorte": 1997,
+    "anio_compra": 2026,
+    "clientes_activos": 8
+  },
+  {
+    "cohorte": 1998,
+    "anio_compra": 2025,
+    "clientes_activos": 5
+  },
+  {
+    "cohorte": 1998,
+    "anio_compra": 2026,
+    "clientes_activos": 5
+  },
+  {
+    "cohorte": 1999,
+    "anio_compra": 2024,
+    "clientes_activos": 5
+  },
+  {
+    "cohorte": 1999,
+    "anio_compra": 2025,
+    "clientes_activos": 10
+  },
+  {
+    "cohorte": 1999,
+    "anio_compra": 2026,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2000,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2000,
+    "anio_compra": 2025,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2000,
+    "anio_compra": 2026,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2001,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2001,
+    "anio_compra": 2025,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2001,
+    "anio_compra": 2026,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2002,
+    "anio_compra": 2025,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2002,
+    "anio_compra": 2026,
+    "clientes_activos": 5
+  },
+  {
+    "cohorte": 2003,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2003,
+    "anio_compra": 2025,
+    "clientes_activos": 4
+  },
+  {
+    "cohorte": 2003,
+    "anio_compra": 2026,
+    "clientes_activos": 4
+  },
+  {
+    "cohorte": 2004,
+    "anio_compra": 2025,
+    "clientes_activos": 5
+  },
+  {
+    "cohorte": 2004,
+    "anio_compra": 2026,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2005,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2005,
+    "anio_compra": 2025,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2005,
+    "anio_compra": 2026,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2006,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2006,
+    "anio_compra": 2025,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2006,
+    "anio_compra": 2026,
+    "clientes_activos": 10
+  },
+  {
+    "cohorte": 2007,
+    "anio_compra": 2025,
+    "clientes_activos": 5
+  },
+  {
+    "cohorte": 2007,
+    "anio_compra": 2026,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2008,
+    "anio_compra": 2024,
+    "clientes_activos": 3
+  },
+  {
+    "cohorte": 2008,
+    "anio_compra": 2025,
+    "clientes_activos": 12
+  },
+  {
+    "cohorte": 2008,
+    "anio_compra": 2026,
+    "clientes_activos": 8
+  },
+  {
+    "cohorte": 2009,
+    "anio_compra": 2025,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2009,
+    "anio_compra": 2026,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2010,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2010,
+    "anio_compra": 2025,
+    "clientes_activos": 9
+  },
+  {
+    "cohorte": 2010,
+    "anio_compra": 2026,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2011,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2011,
+    "anio_compra": 2025,
+    "clientes_activos": 12
+  },
+  {
+    "cohorte": 2011,
+    "anio_compra": 2026,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2012,
+    "anio_compra": 2024,
+    "clientes_activos": 3
+  },
+  {
+    "cohorte": 2012,
+    "anio_compra": 2025,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2012,
+    "anio_compra": 2026,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2013,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2013,
+    "anio_compra": 2025,
+    "clientes_activos": 9
+  },
+  {
+    "cohorte": 2013,
+    "anio_compra": 2026,
+    "clientes_activos": 8
+  },
+  {
+    "cohorte": 2014,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2014,
+    "anio_compra": 2025,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2014,
+    "anio_compra": 2026,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2015,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2015,
+    "anio_compra": 2025,
+    "clientes_activos": 8
+  },
+  {
+    "cohorte": 2015,
+    "anio_compra": 2026,
+    "clientes_activos": 10
+  },
+  {
+    "cohorte": 2016,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2016,
+    "anio_compra": 2025,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2016,
+    "anio_compra": 2026,
+    "clientes_activos": 9
+  },
+  {
+    "cohorte": 2017,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2017,
+    "anio_compra": 2025,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2017,
+    "anio_compra": 2026,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2018,
+    "anio_compra": 2025,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2018,
+    "anio_compra": 2026,
+    "clientes_activos": 4
+  },
+  {
+    "cohorte": 2019,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2019,
+    "anio_compra": 2025,
+    "clientes_activos": 8
+  },
+  {
+    "cohorte": 2019,
+    "anio_compra": 2026,
+    "clientes_activos": 3
+  },
+  {
+    "cohorte": 2020,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2020,
+    "anio_compra": 2025,
+    "clientes_activos": 9
+  },
+  {
+    "cohorte": 2020,
+    "anio_compra": 2026,
+    "clientes_activos": 9
+  },
+  {
+    "cohorte": 2021,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2021,
+    "anio_compra": 2025,
+    "clientes_activos": 7
+  },
+  {
+    "cohorte": 2021,
+    "anio_compra": 2026,
+    "clientes_activos": 8
+  },
+  {
+    "cohorte": 2022,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2022,
+    "anio_compra": 2025,
+    "clientes_activos": 6
+  },
+  {
+    "cohorte": 2022,
+    "anio_compra": 2026,
+    "clientes_activos": 3
+  },
+  {
+    "cohorte": 2023,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2023,
+    "anio_compra": 2025,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2023,
+    "anio_compra": 2026,
+    "clientes_activos": 9
+  },
+  {
+    "cohorte": 2024,
+    "anio_compra": 2024,
+    "clientes_activos": 2
+  },
+  {
+    "cohorte": 2024,
+    "anio_compra": 2025,
+    "clientes_activos": 12
+  },
+  {
+    "cohorte": 2024,
+    "anio_compra": 2026,
+    "clientes_activos": 10
+  },
+  {
+    "cohorte": 2025,
+    "anio_compra": 2024,
+    "clientes_activos": 4
+  },
+  {
+    "cohorte": 2025,
+    "anio_compra": 2025,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2025,
+    "anio_compra": 2026,
+    "clientes_activos": 11
+  },
+  {
+    "cohorte": 2026,
+    "anio_compra": 2024,
+    "clientes_activos": 1
+  },
+  {
+    "cohorte": 2026,
+    "anio_compra": 2025,
+    "clientes_activos": 8
+  },
+  {
+    "cohorte": 2026,
+    "anio_compra": 2026,
+    "clientes_activos": 7
+  }
+]

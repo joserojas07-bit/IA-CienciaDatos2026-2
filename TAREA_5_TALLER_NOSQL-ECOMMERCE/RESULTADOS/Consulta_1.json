@@ -1,0 +1,14 @@
+{
+  "_id": 1,
+  "sku": "SKU-1000",
+  "nombre": "State",
+  "categoria": "Hogar",
+  "marca": "Jones, Cummings and Conway",
+  "precio_base": "$47.38",
+  "stock": 184,
+  "atributos": {
+    "color": "Negro",
+    "talla": "XL",
+    "peso_kg": 2.82
+  }
+}

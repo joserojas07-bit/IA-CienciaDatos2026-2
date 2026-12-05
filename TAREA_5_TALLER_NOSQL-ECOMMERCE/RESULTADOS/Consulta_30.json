@@ -1,0 +1,49 @@
+[
+  {
+    "top_metodos_pago": [
+      {
+        "_id": "Tarjeta",
+        "ingreso_total": 1084814.84
+      },
+      {
+        "_id": "PSE",
+        "ingreso_total": 1076217.74
+      },
+      {
+        "_id": "tarjeta_credito",
+        "ingreso_total": 1018951.29
+      },
+      {
+        "_id": "Efectivo",
+        "ingreso_total": 1015086.35
+      },
+      {
+        "_id": "pse",
+        "ingreso_total": 988515.8
+      }
+    ],
+    "distribucion_estado": [
+      {
+        "_id": "Devuelta",
+        "cantidad": 508
+      },
+      {
+        "_id": "Entregada",
+        "cantidad": 505
+      },
+      {
+        "_id": "Cancelada",
+        "cantidad": 487
+      }
+    ],
+    "estadisticas_generales": [
+      {
+        "_id": null,
+        "minimo": 6.32,
+        "promedio": 4199.8492234332425,
+        "maximo": 15456.96,
+        "desv_estandar": 2799.778902652484
+      }
+    ]
+  }
+]

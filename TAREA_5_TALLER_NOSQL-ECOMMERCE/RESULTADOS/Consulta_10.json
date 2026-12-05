@@ -1,0 +1,62 @@
+[
+  {
+    "_id": 49,
+    "canal_venta": "Store",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 915,
+    "canal_venta": "Store",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 1210,
+    "canal_venta": "Store",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 111,
+    "canal_venta": "Web",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 22,
+    "canal_venta": "Store",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 998,
+    "canal_venta": "Store",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 911,
+    "canal_venta": "Store",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 413,
+    "canal_venta": "Store",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 120
+  },
+  {
+    "_id": 212,
+    "canal_venta": "Web",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 119
+  },
+  {
+    "_id": 459,
+    "canal_venta": "Store",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 119
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "_id": 1,
+    "sku": "SKU-1000",
+    "nombre": "State",
+    "categoria": "Hogar",
+    "marca": "Jones, Cummings and Conway",
+    "precio_base": "$47.38",
+    "stock": 184,
+    "atributos": {
+      "color": "Negro",
+      "talla": "XL",
+      "peso_kg": 2.82
+    }
+  },
+  {
+    "_id": 37,
+    "sku": "SKU-1036",
+    "nombre": "Local",
+    "categoria": "Deportes",
+    "marca": "Davis Ltd",
+    "precio_base": "$26.61",
+    "stock": 190,
+    "atributos": {
+      "color": "Negro",
+      "talla": "XL",
+      "peso_kg": 1.99
+    }
+  },
+  {
+    "_id": 63,
+    "sku": "SKU-1062",
+    "nombre": "Argue",
+    "categoria": "Hogar",
+    "marca": "Brown, Adams and Floyd",
+    "precio_base": "$444.19",
+    "stock": 34,
+    "atributos": {
+      "color": "Negro",
+      "talla": "XL",
+      "peso_kg": 1.92
+    }
+  },
+  {
+    "_id": 13,
+    "sku": "SKU-1012",
+    "nombre": "Yes",
+    "categoria": "Hogar",
+    "marca": "Garcia PLC",
+    "precio_base": "$388.97",
+    "stock": 97,
+    "atributos": {
+      "color": "Negro",
+      "talla": "XL",
+      "peso_kg": 1.56
+    }
+  },
+  {
+    "_id": 27,
+    "sku": "SKU-1026",
+    "nombre": "Fall",
+    "categoria": "Electrónica",
+    "marca": "Hunter PLC",
+    "precio_base": "$330.54",
+    "stock": 138,
+    "atributos": {
+      "color": "Negro",
+      "talla": "XL",
+      "peso_kg": 0.37
+    }
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "_id": 9,
+    "sku": "SKU-1008",
+    "nombre": "Teacher",
+    "categoria": "Deportes",
+    "marca": "White-Morales",
+    "precio_base": "$55.78",
+    "stock": 3,
+    "atributos": {
+      "color": "Blanco",
+      "talla": "L",
+      "peso_kg": 2.4
+    }
+  },
+  {
+    "_id": 74,
+    "sku": "SKU-1073",
+    "nombre": "Debate",
+    "categoria": "Ropa",
+    "marca": "Brandt, Phillips and Thompson",
+    "precio_base": "$231.73",
+    "stock": 7,
+    "atributos": {
+      "color": "Rojo",
+      "talla": "XL",
+      "peso_kg": 4.25
+    }
+  },
+  {
+    "_id": 38,
+    "sku": "SKU-1037",
+    "nombre": "Doctor",
+    "categoria": "Hogar",
+    "marca": "Peterson Ltd",
+    "precio_base": "$250.19",
+    "stock": 9,
+    "atributos": {
+      "color": "Azul",
+      "talla": "XXL",
+      "peso_kg": 4.83
+    }
+  },
+  {
+    "_id": 42,
+    "sku": "SKU-1041",
+    "nombre": "Deal",
+    "categoria": "Deportes",
+    "marca": "Martinez Group",
+    "precio_base": "$436.83",
+    "stock": 9,
+    "atributos": {
+      "color": "Blanco",
+      "talla": "S",
+      "peso_kg": 1.25
+    }
+  },
+  {
+    "_id": 62,
+    "sku": "SKU-1061",
+    "nombre": "Necessary",
+    "categoria": "Deportes",
+    "marca": "Johnson and Sons",
+    "precio_base": "$62.75",
+    "stock": 11,
+    "atributos": {
+      "color": "Rojo",
+      "talla": "L",
+      "peso_kg": 4.98
+    }
+  },
+  {
+    "_id": 8,
+    "sku": "SKU-1007",
+    "nombre": "Pretty",
+    "categoria": "Ropa",
+    "marca": "Johns-Davis",
+    "precio_base": "$27.53",
+    "stock": 13,
+    "atributos": {
+      "color": "Blanco",
+      "talla": "L",
+      "peso_kg": 3.52
+    }
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "mes": "2024-11",
+    "ingresos_mes": 28463.55,
+    "acumulado_historico": 28463.55,
+    "promedio_movil_3m": 28463.55
+  },
+  {
+    "mes": "2024-12",
+    "ingresos_mes": 155537.26,
+    "acumulado_historico": 184000.81,
+    "promedio_movil_3m": 92000.4
+  },
+  {
+    "mes": "2025-01",
+    "ingresos_mes": 207091.51,
+    "acumulado_historico": 391092.32,
+    "promedio_movil_3m": 130364.11
+  },
+  {
+    "mes": "2025-02",
+    "ingresos_mes": 168084.39,
+    "acumulado_historico": 559176.71,
+    "promedio_movil_3m": 176904.39
+  },
+  {
+    "mes": "2025-03",
+    "ingresos_mes": 183535.77,
+    "acumulado_historico": 742712.48,
+    "promedio_movil_3m": 186237.22
+  },
+  {
+    "mes": "2025-04",
+    "ingresos_mes": 185428.45,
+    "acumulado_historico": 928140.93,
+    "promedio_movil_3m": 179016.2
+  },
+  {
+    "mes": "2025-05",
+    "ingresos_mes": 126873.66,
+    "acumulado_historico": 1055014.59,
+    "promedio_movil_3m": 165279.29
+  },
+  {
+    "mes": "2025-06",
+    "ingresos_mes": 201118.15,
+    "acumulado_historico": 1256132.74,
+    "promedio_movil_3m": 171140.09
+  },
+  {
+    "mes": "2025-07",
+    "ingresos_mes": 171506.14,
+    "acumulado_historico": 1427638.88,
+    "promedio_movil_3m": 166499.32
+  },
+  {
+    "mes": "2025-08",
+    "ingresos_mes": 168034.28,
+    "acumulado_historico": 1595673.16,
+    "promedio_movil_3m": 180219.52
+  },
+  {
+    "mes": "2025-09",
+    "ingresos_mes": 177145.97,
+    "acumulado_historico": 1772819.13,
+    "promedio_movil_3m": 172228.8
+  },
+  {
+    "mes": "2025-10",
+    "ingresos_mes": 177010.12,
+    "acumulado_historico": 1949829.25,
+    "promedio_movil_3m": 174063.46
+  },
+  {
+    "mes": "2025-11",
+    "ingresos_mes": 215710.2,
+    "acumulado_historico": 2165539.45,
+    "promedio_movil_3m": 189955.43
+  },
+  {
+    "mes": "2025-12",
+    "ingresos_mes": 130301.32,
+    "acumulado_historico": 2295840.77,
+    "promedio_movil_3m": 174340.55
+  },
+  {
+    "mes": "2026-01",
+    "ingresos_mes": 159489.52,
+    "acumulado_historico": 2455330.29,
+    "promedio_movil_3m": 168500.35
+  },
+  {
+    "mes": "2026-02",
+    "ingresos_mes": 179079.11,
+    "acumulado_historico": 2634409.4,
+    "promedio_movil_3m": 156289.98
+  },
+  {
+    "mes": "2026-03",
+    "ingresos_mes": 117184.51,
+    "acumulado_historico": 2751593.91,
+    "promedio_movil_3m": 151917.71
+  },
+  {
+    "mes": "2026-04",
+    "ingresos_mes": 143959.3,
+    "acumulado_historico": 2895553.21,
+    "promedio_movil_3m": 146740.97
+  },
+  {
+    "mes": "2026-05",
+    "ingresos_mes": 168968.32,
+    "acumulado_historico": 3064521.53,
+    "promedio_movil_3m": 143370.71
+  },
+  {
+    "mes": "2026-06",
+    "ingresos_mes": 171621.9,
+    "acumulado_historico": 3236143.43,
+    "promedio_movil_3m": 161516.51
+  },
+  {
+    "mes": "2026-07",
+    "ingresos_mes": 152132.57,
+    "acumulado_historico": 3388276,
+    "promedio_movil_3m": 164240.93
+  },
+  {
+    "mes": "2026-08",
+    "ingresos_mes": 253231.02,
+    "acumulado_historico": 3641507.02,
+    "promedio_movil_3m": 192328.5
+  },
+  {
+    "mes": "2026-09",
+    "ingresos_mes": 141109.97,
+    "acumulado_historico": 3782616.99,
+    "promedio_movil_3m": 182157.85
+  },
+  {
+    "mes": "2026-10",
+    "ingresos_mes": 207807.59,
+    "acumulado_historico": 3990424.58,
+    "promedio_movil_3m": 200716.19
+  },
+  {
+    "mes": "2026-11",
+    "ingresos_mes": 146133.49,
+    "acumulado_historico": 4136558.07,
+    "promedio_movil_3m": 165017.02
+  }
+]

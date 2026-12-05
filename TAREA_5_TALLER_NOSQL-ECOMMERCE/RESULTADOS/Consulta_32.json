@@ -1,0 +1,642 @@
+[
+  {
+    "ranking_categoria": 1,
+    "categoria": "Deportes",
+    "id_producto": 42,
+    "nombre": "Deal",
+    "ingreso_producto": 103965.54,
+    "pct_sobre_categoria": 11.58
+  },
+  {
+    "ranking_categoria": 2,
+    "categoria": "Deportes",
+    "id_producto": 65,
+    "nombre": "Find",
+    "ingreso_producto": 93966,
+    "pct_sobre_categoria": 10.46
+  },
+  {
+    "ranking_categoria": 3,
+    "categoria": "Deportes",
+    "id_producto": 20,
+    "nombre": "Relationship",
+    "ingreso_producto": 85783.2,
+    "pct_sobre_categoria": 9.55
+  },
+  {
+    "ranking_categoria": 4,
+    "categoria": "Deportes",
+    "id_producto": 50,
+    "nombre": "Side",
+    "ingreso_producto": 85052.6,
+    "pct_sobre_categoria": 9.47
+  },
+  {
+    "ranking_categoria": 5,
+    "categoria": "Deportes",
+    "id_producto": 35,
+    "nombre": "Arm",
+    "ingreso_producto": 84060.2,
+    "pct_sobre_categoria": 9.36
+  },
+  {
+    "ranking_categoria": 6,
+    "categoria": "Deportes",
+    "id_producto": 64,
+    "nombre": "Few",
+    "ingreso_producto": 64173.41,
+    "pct_sobre_categoria": 7.15
+  },
+  {
+    "ranking_categoria": 7,
+    "categoria": "Deportes",
+    "id_producto": 60,
+    "nombre": "Media",
+    "ingreso_producto": 63463.4,
+    "pct_sobre_categoria": 7.07
+  },
+  {
+    "ranking_categoria": 8,
+    "categoria": "Deportes",
+    "id_producto": 28,
+    "nombre": "Question",
+    "ingreso_producto": 57882.72,
+    "pct_sobre_categoria": 6.45
+  },
+  {
+    "ranking_categoria": 9,
+    "categoria": "Deportes",
+    "id_producto": 24,
+    "nombre": "Wait",
+    "ingreso_producto": 48952.68,
+    "pct_sobre_categoria": 5.45
+  },
+  {
+    "ranking_categoria": 10,
+    "categoria": "Deportes",
+    "id_producto": 2,
+    "nombre": "Quickly",
+    "ingreso_producto": 46110.24,
+    "pct_sobre_categoria": 5.13
+  },
+  {
+    "ranking_categoria": 11,
+    "categoria": "Deportes",
+    "id_producto": 36,
+    "nombre": "Opportunity",
+    "ingreso_producto": 44006.4,
+    "pct_sobre_categoria": 4.9
+  },
+  {
+    "ranking_categoria": 12,
+    "categoria": "Deportes",
+    "id_producto": 34,
+    "nombre": "Remain",
+    "ingreso_producto": 35687.44,
+    "pct_sobre_categoria": 3.97
+  },
+  {
+    "ranking_categoria": 13,
+    "categoria": "Deportes",
+    "id_producto": 23,
+    "nombre": "Image",
+    "ingreso_producto": 27498.45,
+    "pct_sobre_categoria": 3.06
+  },
+  {
+    "ranking_categoria": 14,
+    "categoria": "Deportes",
+    "id_producto": 14,
+    "nombre": "Meeting",
+    "ingreso_producto": 24985.6,
+    "pct_sobre_categoria": 2.78
+  },
+  {
+    "ranking_categoria": 15,
+    "categoria": "Deportes",
+    "id_producto": 62,
+    "nombre": "Necessary",
+    "ingreso_producto": 10981.25,
+    "pct_sobre_categoria": 1.22
+  },
+  {
+    "ranking_categoria": 16,
+    "categoria": "Deportes",
+    "id_producto": 9,
+    "nombre": "Teacher",
+    "ingreso_producto": 10207.74,
+    "pct_sobre_categoria": 1.14
+  },
+  {
+    "ranking_categoria": 17,
+    "categoria": "Deportes",
+    "id_producto": 80,
+    "nombre": "Approach",
+    "ingreso_producto": 6078.57,
+    "pct_sobre_categoria": 0.68
+  },
+  {
+    "ranking_categoria": 18,
+    "categoria": "Deportes",
+    "id_producto": 37,
+    "nombre": "Local",
+    "ingreso_producto": 5188.95,
+    "pct_sobre_categoria": 0.58
+  },
+  {
+    "ranking_categoria": 1,
+    "categoria": "Electrónica",
+    "id_producto": 41,
+    "nombre": "Challenge",
+    "ingreso_producto": 113907.54,
+    "pct_sobre_categoria": 13.41
+  },
+  {
+    "ranking_categoria": 2,
+    "categoria": "Electrónica",
+    "id_producto": 22,
+    "nombre": "Energy",
+    "ingreso_producto": 105455.69,
+    "pct_sobre_categoria": 12.41
+  },
+  {
+    "ranking_categoria": 3,
+    "categoria": "Electrónica",
+    "id_producto": 52,
+    "nombre": "Politics",
+    "ingreso_producto": 102546,
+    "pct_sobre_categoria": 12.07
+  },
+  {
+    "ranking_categoria": 4,
+    "categoria": "Electrónica",
+    "id_producto": 27,
+    "nombre": "Fall",
+    "ingreso_producto": 66108,
+    "pct_sobre_categoria": 7.78
+  },
+  {
+    "ranking_categoria": 5,
+    "categoria": "Electrónica",
+    "id_producto": 39,
+    "nombre": "Such",
+    "ingreso_producto": 58046.04,
+    "pct_sobre_categoria": 6.83
+  },
+  {
+    "ranking_categoria": 6,
+    "categoria": "Electrónica",
+    "id_producto": 31,
+    "nombre": "Modern",
+    "ingreso_producto": 50185.3,
+    "pct_sobre_categoria": 5.91
+  },
+  {
+    "ranking_categoria": 7,
+    "categoria": "Electrónica",
+    "id_producto": 11,
+    "nombre": "Mean",
+    "ingreso_producto": 47663.32,
+    "pct_sobre_categoria": 5.61
+  },
+  {
+    "ranking_categoria": 8,
+    "categoria": "Electrónica",
+    "id_producto": 21,
+    "nombre": "Present",
+    "ingreso_producto": 46057.59,
+    "pct_sobre_categoria": 5.42
+  },
+  {
+    "ranking_categoria": 9,
+    "categoria": "Electrónica",
+    "id_producto": 26,
+    "nombre": "Bad",
+    "ingreso_producto": 44647.16,
+    "pct_sobre_categoria": 5.25
+  },
+  {
+    "ranking_categoria": 10,
+    "categoria": "Electrónica",
+    "id_producto": 44,
+    "nombre": "Ground",
+    "ingreso_producto": 37960.78,
+    "pct_sobre_categoria": 4.47
+  },
+  {
+    "ranking_categoria": 11,
+    "categoria": "Electrónica",
+    "id_producto": 75,
+    "nombre": "Result",
+    "ingreso_producto": 37399.68,
+    "pct_sobre_categoria": 4.4
+  },
+  {
+    "ranking_categoria": 12,
+    "categoria": "Electrónica",
+    "id_producto": 79,
+    "nombre": "Among",
+    "ingreso_producto": 34177.94,
+    "pct_sobre_categoria": 4.02
+  },
+  {
+    "ranking_categoria": 13,
+    "categoria": "Electrónica",
+    "id_producto": 67,
+    "nombre": "Sister",
+    "ingreso_producto": 33343.2,
+    "pct_sobre_categoria": 3.92
+  },
+  {
+    "ranking_categoria": 14,
+    "categoria": "Electrónica",
+    "id_producto": 59,
+    "nombre": "Rule",
+    "ingreso_producto": 23784.25,
+    "pct_sobre_categoria": 2.8
+  },
+  {
+    "ranking_categoria": 15,
+    "categoria": "Electrónica",
+    "id_producto": 71,
+    "nombre": "Enter",
+    "ingreso_producto": 15101.6,
+    "pct_sobre_categoria": 1.78
+  },
+  {
+    "ranking_categoria": 16,
+    "categoria": "Electrónica",
+    "id_producto": 72,
+    "nombre": "Themselves",
+    "ingreso_producto": 10094.75,
+    "pct_sobre_categoria": 1.19
+  },
+  {
+    "ranking_categoria": 17,
+    "categoria": "Electrónica",
+    "id_producto": 58,
+    "nombre": "Cause",
+    "ingreso_producto": 10080.45,
+    "pct_sobre_categoria": 1.19
+  },
+  {
+    "ranking_categoria": 18,
+    "categoria": "Electrónica",
+    "id_producto": 19,
+    "nombre": "Network",
+    "ingreso_producto": 6973.04,
+    "pct_sobre_categoria": 0.82
+  },
+  {
+    "ranking_categoria": 19,
+    "categoria": "Electrónica",
+    "id_producto": 68,
+    "nombre": "Economy",
+    "ingreso_producto": 6158.2,
+    "pct_sobre_categoria": 0.72
+  },
+  {
+    "ranking_categoria": 1,
+    "categoria": "Hogar",
+    "id_producto": 13,
+    "nombre": "Yes",
+    "ingreso_producto": 122525.55,
+    "pct_sobre_categoria": 10.5
+  },
+  {
+    "ranking_categoria": 2,
+    "categoria": "Hogar",
+    "id_producto": 10,
+    "nombre": "Loss",
+    "ingreso_producto": 97549.84,
+    "pct_sobre_categoria": 8.36
+  },
+  {
+    "ranking_categoria": 3,
+    "categoria": "Hogar",
+    "id_producto": 66,
+    "nombre": "Her",
+    "ingreso_producto": 84404.65,
+    "pct_sobre_categoria": 7.23
+  },
+  {
+    "ranking_categoria": 4,
+    "categoria": "Hogar",
+    "id_producto": 56,
+    "nombre": "Project",
+    "ingreso_producto": 82412.88,
+    "pct_sobre_categoria": 7.06
+  },
+  {
+    "ranking_categoria": 5,
+    "categoria": "Hogar",
+    "id_producto": 63,
+    "nombre": "Argue",
+    "ingreso_producto": 80842.58,
+    "pct_sobre_categoria": 6.92
+  },
+  {
+    "ranking_categoria": 6,
+    "categoria": "Hogar",
+    "id_producto": 33,
+    "nombre": "Present",
+    "ingreso_producto": 73811.2,
+    "pct_sobre_categoria": 6.32
+  },
+  {
+    "ranking_categoria": 7,
+    "categoria": "Hogar",
+    "id_producto": 15,
+    "nombre": "Her",
+    "ingreso_producto": 61667.48,
+    "pct_sobre_categoria": 5.28
+  },
+  {
+    "ranking_categoria": 8,
+    "categoria": "Hogar",
+    "id_producto": 30,
+    "nombre": "Tough",
+    "ingreso_producto": 61646.82,
+    "pct_sobre_categoria": 5.28
+  },
+  {
+    "ranking_categoria": 9,
+    "categoria": "Hogar",
+    "id_producto": 54,
+    "nombre": "Play",
+    "ingreso_producto": 56244.44,
+    "pct_sobre_categoria": 4.82
+  },
+  {
+    "ranking_categoria": 10,
+    "categoria": "Hogar",
+    "id_producto": 78,
+    "nombre": "Accept",
+    "ingreso_producto": 55777.28,
+    "pct_sobre_categoria": 4.78
+  },
+  {
+    "ranking_categoria": 11,
+    "categoria": "Hogar",
+    "id_producto": 69,
+    "nombre": "Red",
+    "ingreso_producto": 55213.62,
+    "pct_sobre_categoria": 4.73
+  },
+  {
+    "ranking_categoria": 12,
+    "categoria": "Hogar",
+    "id_producto": 18,
+    "nombre": "Real",
+    "ingreso_producto": 49120.32,
+    "pct_sobre_categoria": 4.21
+  },
+  {
+    "ranking_categoria": 13,
+    "categoria": "Hogar",
+    "id_producto": 38,
+    "nombre": "Doctor",
+    "ingreso_producto": 47786.29,
+    "pct_sobre_categoria": 4.09
+  },
+  {
+    "ranking_categoria": 14,
+    "categoria": "Hogar",
+    "id_producto": 47,
+    "nombre": "Center",
+    "ingreso_producto": 46030.89,
+    "pct_sobre_categoria": 3.94
+  },
+  {
+    "ranking_categoria": 15,
+    "categoria": "Hogar",
+    "id_producto": 25,
+    "nombre": "Time",
+    "ingreso_producto": 37015,
+    "pct_sobre_categoria": 3.17
+  },
+  {
+    "ranking_categoria": 16,
+    "categoria": "Hogar",
+    "id_producto": 76,
+    "nombre": "Simple",
+    "ingreso_producto": 33730.07,
+    "pct_sobre_categoria": 2.89
+  },
+  {
+    "ranking_categoria": 17,
+    "categoria": "Hogar",
+    "id_producto": 5,
+    "nombre": "Suddenly",
+    "ingreso_producto": 30305.6,
+    "pct_sobre_categoria": 2.6
+  },
+  {
+    "ranking_categoria": 18,
+    "categoria": "Hogar",
+    "id_producto": 7,
+    "nombre": "Record",
+    "ingreso_producto": 29418.16,
+    "pct_sobre_categoria": 2.52
+  },
+  {
+    "ranking_categoria": 19,
+    "categoria": "Hogar",
+    "id_producto": 3,
+    "nombre": "Everything",
+    "ingreso_producto": 26616.9,
+    "pct_sobre_categoria": 2.28
+  },
+  {
+    "ranking_categoria": 20,
+    "categoria": "Hogar",
+    "id_producto": 46,
+    "nombre": "Little",
+    "ingreso_producto": 16401.76,
+    "pct_sobre_categoria": 1.4
+  },
+  {
+    "ranking_categoria": 21,
+    "categoria": "Hogar",
+    "id_producto": 40,
+    "nombre": "Born",
+    "ingreso_producto": 11140.6,
+    "pct_sobre_categoria": 0.95
+  },
+  {
+    "ranking_categoria": 22,
+    "categoria": "Hogar",
+    "id_producto": 1,
+    "nombre": "State",
+    "ingreso_producto": 6396.3,
+    "pct_sobre_categoria": 0.55
+  },
+  {
+    "ranking_categoria": 23,
+    "categoria": "Hogar",
+    "id_producto": 16,
+    "nombre": "Wait",
+    "ingreso_producto": 1377.76,
+    "pct_sobre_categoria": 0.12
+  },
+  {
+    "ranking_categoria": 1,
+    "categoria": "Ropa",
+    "id_producto": 43,
+    "nombre": "Dinner",
+    "ingreso_producto": 103237.11,
+    "pct_sobre_categoria": 9.59
+  },
+  {
+    "ranking_categoria": 2,
+    "categoria": "Ropa",
+    "id_producto": 6,
+    "nombre": "Son",
+    "ingreso_producto": 99645.58,
+    "pct_sobre_categoria": 9.26
+  },
+  {
+    "ranking_categoria": 3,
+    "categoria": "Ropa",
+    "id_producto": 57,
+    "nombre": "Send",
+    "ingreso_producto": 96979.4,
+    "pct_sobre_categoria": 9.01
+  },
+  {
+    "ranking_categoria": 4,
+    "categoria": "Ropa",
+    "id_producto": 55,
+    "nombre": "Officer",
+    "ingreso_producto": 90409.92,
+    "pct_sobre_categoria": 8.4
+  },
+  {
+    "ranking_categoria": 5,
+    "categoria": "Ropa",
+    "id_producto": 61,
+    "nombre": "Small",
+    "ingreso_producto": 88403.65,
+    "pct_sobre_categoria": 8.21
+  },
+  {
+    "ranking_categoria": 6,
+    "categoria": "Ropa",
+    "id_producto": 70,
+    "nombre": "Keep",
+    "ingreso_producto": 72654.79,
+    "pct_sobre_categoria": 6.75
+  },
+  {
+    "ranking_categoria": 7,
+    "categoria": "Ropa",
+    "id_producto": 48,
+    "nombre": "On",
+    "ingreso_producto": 67403.16,
+    "pct_sobre_categoria": 6.26
+  },
+  {
+    "ranking_categoria": 8,
+    "categoria": "Ropa",
+    "id_producto": 73,
+    "nombre": "Security",
+    "ingreso_producto": 64244.4,
+    "pct_sobre_categoria": 5.97
+  },
+  {
+    "ranking_categoria": 9,
+    "categoria": "Ropa",
+    "id_producto": 17,
+    "nombre": "Budget",
+    "ingreso_producto": 54711.9,
+    "pct_sobre_categoria": 5.08
+  },
+  {
+    "ranking_categoria": 10,
+    "categoria": "Ropa",
+    "id_producto": 49,
+    "nombre": "Movie",
+    "ingreso_producto": 53973.36,
+    "pct_sobre_categoria": 5.01
+  },
+  {
+    "ranking_categoria": 11,
+    "categoria": "Ropa",
+    "id_producto": 74,
+    "nombre": "Debate",
+    "ingreso_producto": 52834.44,
+    "pct_sobre_categoria": 4.91
+  },
+  {
+    "ranking_categoria": 12,
+    "categoria": "Ropa",
+    "id_producto": 29,
+    "nombre": "Machine",
+    "ingreso_producto": 45927.09,
+    "pct_sobre_categoria": 4.27
+  },
+  {
+    "ranking_categoria": 13,
+    "categoria": "Ropa",
+    "id_producto": 77,
+    "nombre": "Everything",
+    "ingreso_producto": 41096.61,
+    "pct_sobre_categoria": 3.82
+  },
+  {
+    "ranking_categoria": 14,
+    "categoria": "Ropa",
+    "id_producto": 45,
+    "nombre": "With",
+    "ingreso_producto": 40501.68,
+    "pct_sobre_categoria": 3.76
+  },
+  {
+    "ranking_categoria": 15,
+    "categoria": "Ropa",
+    "id_producto": 32,
+    "nombre": "Onto",
+    "ingreso_producto": 36445.91,
+    "pct_sobre_categoria": 3.39
+  },
+  {
+    "ranking_categoria": 16,
+    "categoria": "Ropa",
+    "id_producto": 4,
+    "nombre": "Two",
+    "ingreso_producto": 27409.95,
+    "pct_sobre_categoria": 2.55
+  },
+  {
+    "ranking_categoria": 17,
+    "categoria": "Ropa",
+    "id_producto": 53,
+    "nombre": "Financial",
+    "ingreso_producto": 18712.65,
+    "pct_sobre_categoria": 1.74
+  },
+  {
+    "ranking_categoria": 18,
+    "categoria": "Ropa",
+    "id_producto": 12,
+    "nombre": "Budget",
+    "ingreso_producto": 11412.72,
+    "pct_sobre_categoria": 1.06
+  },
+  {
+    "ranking_categoria": 19,
+    "categoria": "Ropa",
+    "id_producto": 8,
+    "nombre": "Pretty",
+    "ingreso_producto": 6276.84,
+    "pct_sobre_categoria": 0.58
+  },
+  {
+    "ranking_categoria": 20,
+    "categoria": "Ropa",
+    "id_producto": 51,
+    "nombre": "Plan",
+    "ingreso_producto": 4155.32,
+    "pct_sobre_categoria": 0.39
+  }
+]

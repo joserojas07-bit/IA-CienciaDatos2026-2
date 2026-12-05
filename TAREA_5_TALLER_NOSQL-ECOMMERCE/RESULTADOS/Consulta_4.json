@@ -1,0 +1,5972 @@
+[
+  {
+    "_id": 1,
+    "id_cliente": 67,
+    "estado": "Cancelada",
+    "total_orden": 680.46
+  },
+  {
+    "_id": 2,
+    "id_cliente": 27,
+    "estado": "Devuelta",
+    "total_orden": 1892.96
+  },
+  {
+    "_id": 3,
+    "id_cliente": 220,
+    "estado": "Cancelada",
+    "total_orden": 2423.4
+  },
+  {
+    "_id": 4,
+    "id_cliente": 93,
+    "estado": "Cancelada",
+    "total_orden": 424.44
+  },
+  {
+    "_id": 5,
+    "id_cliente": 160,
+    "estado": "Cancelada",
+    "total_orden": 3504.63
+  },
+  {
+    "_id": 6,
+    "id_cliente": 111,
+    "estado": "Devuelta",
+    "total_orden": 8721.89
+  },
+  {
+    "_id": 8,
+    "id_cliente": 295,
+    "estado": "Devuelta",
+    "total_orden": 5630.8
+  },
+  {
+    "_id": 10,
+    "id_cliente": 289,
+    "estado": "Cancelada",
+    "total_orden": 2403.65
+  },
+  {
+    "_id": 12,
+    "id_cliente": 176,
+    "estado": "Cancelada",
+    "total_orden": 8355.7
+  },
+  {
+    "_id": 13,
+    "id_cliente": 49,
+    "estado": "Devuelta",
+    "total_orden": 3866.08
+  },
+  {
+    "_id": 15,
+    "id_cliente": 173,
+    "estado": "Cancelada",
+    "total_orden": 2660.38
+  },
+  {
+    "_id": 17,
+    "id_cliente": 27,
+    "estado": "Devuelta",
+    "total_orden": 2345.88
+  },
+  {
+    "_id": 19,
+    "id_cliente": 72,
+    "estado": "Devuelta",
+    "total_orden": 3011.1
+  },
+  {
+    "_id": 20,
+    "id_cliente": 235,
+    "estado": "Devuelta",
+    "total_orden": 2106.56
+  },
+  {
+    "_id": 21,
+    "id_cliente": 185,
+    "estado": "Cancelada",
+    "total_orden": 3900.03
+  },
+  {
+    "_id": 22,
+    "id_cliente": 174,
+    "estado": "Cancelada",
+    "total_orden": 566.79
+  },
+  {
+    "_id": 23,
+    "id_cliente": 162,
+    "estado": "Devuelta",
+    "total_orden": 841.25
+  },
+  {
+    "_id": 24,
+    "id_cliente": 189,
+    "estado": "Cancelada",
+    "total_orden": 3376.24
+  },
+  {
+    "_id": 25,
+    "id_cliente": 93,
+    "estado": "Devuelta",
+    "total_orden": 2894.88
+  },
+  {
+    "_id": 28,
+    "id_cliente": 229,
+    "estado": "Devuelta",
+    "total_orden": 4778.26
+  },
+  {
+    "_id": 29,
+    "id_cliente": 178,
+    "estado": "Cancelada",
+    "total_orden": 1596.62
+  },
+  {
+    "_id": 30,
+    "id_cliente": 284,
+    "estado": "Devuelta",
+    "total_orden": 294.28
+  },
+  {
+    "_id": 32,
+    "id_cliente": 116,
+    "estado": "Devuelta",
+    "total_orden": 9471.47
+  },
+  {
+    "_id": 34,
+    "id_cliente": 74,
+    "estado": "Devuelta",
+    "total_orden": 6022.09
+  },
+  {
+    "_id": 35,
+    "id_cliente": 215,
+    "estado": "Devuelta",
+    "total_orden": 4840.02
+  },
+  {
+    "_id": 37,
+    "id_cliente": 61,
+    "estado": "Devuelta",
+    "total_orden": 2770.4
+  },
+  {
+    "_id": 38,
+    "id_cliente": 266,
+    "estado": "Cancelada",
+    "total_orden": 8541.55
+  },
+  {
+    "_id": 39,
+    "id_cliente": 14,
+    "estado": "Devuelta",
+    "total_orden": 1264.21
+  },
+  {
+    "_id": 40,
+    "id_cliente": 57,
+    "estado": "Devuelta",
+    "total_orden": 4080.55
+  },
+  {
+    "_id": 41,
+    "id_cliente": 89,
+    "estado": "Devuelta",
+    "total_orden": 7098.14
+  },
+  {
+    "_id": 42,
+    "id_cliente": 203,
+    "estado": "Devuelta",
+    "total_orden": 7445.27
+  },
+  {
+    "_id": 43,
+    "id_cliente": 123,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 44,
+    "id_cliente": 282,
+    "estado": "Cancelada",
+    "total_orden": 3139.35
+  },
+  {
+    "_id": 45,
+    "id_cliente": 204,
+    "estado": "Cancelada",
+    "total_orden": 8953.34
+  },
+  {
+    "_id": 47,
+    "id_cliente": 264,
+    "estado": "Devuelta",
+    "total_orden": 6285.13
+  },
+  {
+    "_id": 49,
+    "id_cliente": 233,
+    "estado": "Devuelta",
+    "total_orden": 3048
+  },
+  {
+    "_id": 50,
+    "id_cliente": 267,
+    "estado": "Cancelada",
+    "total_orden": 3427.6
+  },
+  {
+    "_id": 51,
+    "id_cliente": 289,
+    "estado": "Devuelta",
+    "total_orden": 3237.23
+  },
+  {
+    "_id": 52,
+    "id_cliente": 242,
+    "estado": "Devuelta",
+    "total_orden": 6108.78
+  },
+  {
+    "_id": 53,
+    "id_cliente": 202,
+    "estado": "Cancelada",
+    "total_orden": 5541.3
+  },
+  {
+    "_id": 54,
+    "id_cliente": 58,
+    "estado": "Devuelta",
+    "total_orden": 3880
+  },
+  {
+    "_id": 58,
+    "id_cliente": 131,
+    "estado": "Cancelada",
+    "total_orden": 1181.04
+  },
+  {
+    "_id": 59,
+    "id_cliente": 38,
+    "estado": "Cancelada",
+    "total_orden": 3792.53
+  },
+  {
+    "_id": 60,
+    "id_cliente": 246,
+    "estado": "Cancelada",
+    "total_orden": 12724.44
+  },
+  {
+    "_id": 61,
+    "id_cliente": 9,
+    "estado": "Cancelada",
+    "total_orden": 3680.28
+  },
+  {
+    "_id": 62,
+    "id_cliente": 251,
+    "estado": "Cancelada",
+    "total_orden": 3261.85
+  },
+  {
+    "_id": 64,
+    "id_cliente": 250,
+    "estado": "Cancelada",
+    "total_orden": 150.2
+  },
+  {
+    "_id": 66,
+    "id_cliente": 125,
+    "estado": "Devuelta",
+    "total_orden": 3190.32
+  },
+  {
+    "_id": 67,
+    "id_cliente": 43,
+    "estado": "Cancelada",
+    "total_orden": 6627.35
+  },
+  {
+    "_id": 69,
+    "id_cliente": 231,
+    "estado": "Devuelta",
+    "total_orden": 1924.91
+  },
+  {
+    "_id": 71,
+    "id_cliente": 45,
+    "estado": "Devuelta",
+    "total_orden": 358.3
+  },
+  {
+    "_id": 72,
+    "id_cliente": 198,
+    "estado": "Devuelta",
+    "total_orden": 12209.9
+  },
+  {
+    "_id": 76,
+    "id_cliente": 206,
+    "estado": "Cancelada",
+    "total_orden": 3801.28
+  },
+  {
+    "_id": 78,
+    "id_cliente": 73,
+    "estado": "Devuelta",
+    "total_orden": 2090.12
+  },
+  {
+    "_id": 79,
+    "id_cliente": 85,
+    "estado": "Cancelada",
+    "total_orden": 6361.39
+  },
+  {
+    "_id": 80,
+    "id_cliente": 220,
+    "estado": "Cancelada",
+    "total_orden": 463.46
+  },
+  {
+    "_id": 81,
+    "id_cliente": 235,
+    "estado": "Cancelada",
+    "total_orden": 11345.42
+  },
+  {
+    "_id": 82,
+    "id_cliente": 262,
+    "estado": "Cancelada",
+    "total_orden": 7060.98
+  },
+  {
+    "_id": 83,
+    "id_cliente": 100,
+    "estado": "Cancelada",
+    "total_orden": 7020.48
+  },
+  {
+    "_id": 85,
+    "id_cliente": 180,
+    "estado": "Cancelada",
+    "total_orden": 1806.84
+  },
+  {
+    "_id": 87,
+    "id_cliente": 39,
+    "estado": "Devuelta",
+    "total_orden": 3284.14
+  },
+  {
+    "_id": 88,
+    "id_cliente": 146,
+    "estado": "Cancelada",
+    "total_orden": 2695.79
+  },
+  {
+    "_id": 90,
+    "id_cliente": 245,
+    "estado": "Cancelada",
+    "total_orden": 1948.32
+  },
+  {
+    "_id": 92,
+    "id_cliente": 74,
+    "estado": "Cancelada",
+    "total_orden": 6147.77
+  },
+  {
+    "_id": 94,
+    "id_cliente": 261,
+    "estado": "Devuelta",
+    "total_orden": 5027.41
+  },
+  {
+    "_id": 95,
+    "id_cliente": 163,
+    "estado": "Cancelada",
+    "total_orden": 5588.04
+  },
+  {
+    "_id": 96,
+    "id_cliente": 79,
+    "estado": "Devuelta",
+    "total_orden": 2050.46
+  },
+  {
+    "_id": 97,
+    "id_cliente": 45,
+    "estado": "Devuelta",
+    "total_orden": 974.16
+  },
+  {
+    "_id": 99,
+    "id_cliente": 81,
+    "estado": "Cancelada",
+    "total_orden": 1296
+  },
+  {
+    "_id": 100,
+    "id_cliente": 19,
+    "estado": "Cancelada",
+    "total_orden": 6725.08
+  },
+  {
+    "_id": 103,
+    "id_cliente": 1,
+    "estado": "Cancelada",
+    "total_orden": 5901.61
+  },
+  {
+    "_id": 104,
+    "id_cliente": 202,
+    "estado": "Cancelada",
+    "total_orden": 1346.11
+  },
+  {
+    "_id": 106,
+    "id_cliente": 168,
+    "estado": "Cancelada",
+    "total_orden": 2543.46
+  },
+  {
+    "_id": 107,
+    "id_cliente": 206,
+    "estado": "Cancelada",
+    "total_orden": 313.14
+  },
+  {
+    "_id": 108,
+    "id_cliente": 170,
+    "estado": "Devuelta",
+    "total_orden": 4167.59
+  },
+  {
+    "_id": 111,
+    "id_cliente": 89,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 112,
+    "id_cliente": 104,
+    "estado": "Cancelada",
+    "total_orden": 345.2
+  },
+  {
+    "_id": 113,
+    "id_cliente": 187,
+    "estado": "Cancelada",
+    "total_orden": 5946.81
+  },
+  {
+    "_id": 115,
+    "id_cliente": 163,
+    "estado": "Cancelada",
+    "total_orden": 3494.5
+  },
+  {
+    "_id": 116,
+    "id_cliente": 180,
+    "estado": "Cancelada",
+    "total_orden": 4587.51
+  },
+  {
+    "_id": 118,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 1994.92
+  },
+  {
+    "_id": 119,
+    "id_cliente": 277,
+    "estado": "Devuelta",
+    "total_orden": 158.6
+  },
+  {
+    "_id": 120,
+    "id_cliente": 219,
+    "estado": "Cancelada",
+    "total_orden": 991.62
+  },
+  {
+    "_id": 121,
+    "id_cliente": 60,
+    "estado": "Devuelta",
+    "total_orden": 3009.37
+  },
+  {
+    "_id": 122,
+    "id_cliente": 23,
+    "estado": "Devuelta",
+    "total_orden": 8281.02
+  },
+  {
+    "_id": 125,
+    "id_cliente": 76,
+    "estado": "Cancelada",
+    "total_orden": 5301.54
+  },
+  {
+    "_id": 126,
+    "id_cliente": 206,
+    "estado": "Devuelta",
+    "total_orden": 2615.15
+  },
+  {
+    "_id": 127,
+    "id_cliente": 165,
+    "estado": "Devuelta",
+    "total_orden": 1247.7
+  },
+  {
+    "_id": 128,
+    "id_cliente": 207,
+    "estado": "Cancelada",
+    "total_orden": 1017.84
+  },
+  {
+    "_id": 130,
+    "id_cliente": 198,
+    "estado": "Cancelada",
+    "total_orden": 5630.86
+  },
+  {
+    "_id": 131,
+    "id_cliente": 115,
+    "estado": "Devuelta",
+    "total_orden": 4552.98
+  },
+  {
+    "_id": 133,
+    "id_cliente": 255,
+    "estado": "Devuelta",
+    "total_orden": 13281.92
+  },
+  {
+    "_id": 134,
+    "id_cliente": 94,
+    "estado": "Cancelada",
+    "total_orden": 3286.66
+  },
+  {
+    "_id": 139,
+    "id_cliente": 69,
+    "estado": "Devuelta",
+    "total_orden": 1425.36
+  },
+  {
+    "_id": 140,
+    "id_cliente": 87,
+    "estado": "Cancelada",
+    "total_orden": 3377.12
+  },
+  {
+    "_id": 141,
+    "id_cliente": 52,
+    "estado": "Devuelta",
+    "total_orden": 4607.28
+  },
+  {
+    "_id": 144,
+    "id_cliente": 225,
+    "estado": "Cancelada",
+    "total_orden": 2881.96
+  },
+  {
+    "_id": 145,
+    "id_cliente": 86,
+    "estado": "Cancelada",
+    "total_orden": 6215.23
+  },
+  {
+    "_id": 146,
+    "id_cliente": 33,
+    "estado": "Devuelta",
+    "total_orden": 3580.54
+  },
+  {
+    "_id": 148,
+    "id_cliente": 294,
+    "estado": "Devuelta",
+    "total_orden": 4785.69
+  },
+  {
+    "_id": 149,
+    "id_cliente": 28,
+    "estado": "Devuelta",
+    "total_orden": 2622.92
+  },
+  {
+    "_id": 150,
+    "id_cliente": 253,
+    "estado": "Cancelada",
+    "total_orden": 2591.74
+  },
+  {
+    "_id": 151,
+    "id_cliente": 69,
+    "estado": "Cancelada",
+    "total_orden": 9474.32
+  },
+  {
+    "_id": 153,
+    "id_cliente": 214,
+    "estado": "Cancelada",
+    "total_orden": 2848.23
+  },
+  {
+    "_id": 154,
+    "id_cliente": 288,
+    "estado": "Cancelada",
+    "total_orden": 10533.07
+  },
+  {
+    "_id": 157,
+    "id_cliente": 155,
+    "estado": "Cancelada",
+    "total_orden": 8021.78
+  },
+  {
+    "_id": 159,
+    "id_cliente": 192,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 160,
+    "id_cliente": 34,
+    "estado": "Cancelada",
+    "total_orden": 2974.86
+  },
+  {
+    "_id": 162,
+    "id_cliente": 117,
+    "estado": "Devuelta",
+    "total_orden": 804.76
+  },
+  {
+    "_id": 163,
+    "id_cliente": 155,
+    "estado": "Devuelta",
+    "total_orden": 1374.15
+  },
+  {
+    "_id": 165,
+    "id_cliente": 276,
+    "estado": "Devuelta",
+    "total_orden": 4099.6
+  },
+  {
+    "_id": 167,
+    "id_cliente": 231,
+    "estado": "Cancelada",
+    "total_orden": 6762.22
+  },
+  {
+    "_id": 171,
+    "id_cliente": 267,
+    "estado": "Cancelada",
+    "total_orden": 9730.25
+  },
+  {
+    "_id": 173,
+    "id_cliente": 247,
+    "estado": "Devuelta",
+    "total_orden": 3404.27
+  },
+  {
+    "_id": 174,
+    "id_cliente": 208,
+    "estado": "Cancelada",
+    "total_orden": 2516.64
+  },
+  {
+    "_id": 175,
+    "id_cliente": 211,
+    "estado": "Cancelada",
+    "total_orden": 2020.08
+  },
+  {
+    "_id": 177,
+    "id_cliente": 247,
+    "estado": "Cancelada",
+    "total_orden": 4713.52
+  },
+  {
+    "_id": 178,
+    "id_cliente": 61,
+    "estado": "Devuelta",
+    "total_orden": 7757.84
+  },
+  {
+    "_id": 179,
+    "id_cliente": 190,
+    "estado": "Devuelta",
+    "total_orden": 4356.44
+  },
+  {
+    "_id": 180,
+    "id_cliente": 3,
+    "estado": "Devuelta",
+    "total_orden": 7017.22
+  },
+  {
+    "_id": 181,
+    "id_cliente": 90,
+    "estado": "Devuelta",
+    "total_orden": 5175.4
+  },
+  {
+    "_id": 182,
+    "id_cliente": 81,
+    "estado": "Devuelta",
+    "total_orden": 2275.18
+  },
+  {
+    "_id": 183,
+    "id_cliente": 134,
+    "estado": "Cancelada",
+    "total_orden": 9278.76
+  },
+  {
+    "_id": 184,
+    "id_cliente": 15,
+    "estado": "Devuelta",
+    "total_orden": 4804.34
+  },
+  {
+    "_id": 185,
+    "id_cliente": 205,
+    "estado": "Devuelta",
+    "total_orden": 5998.05
+  },
+  {
+    "_id": 188,
+    "id_cliente": 52,
+    "estado": "Cancelada",
+    "total_orden": 4814.12
+  },
+  {
+    "_id": 189,
+    "id_cliente": 191,
+    "estado": "Devuelta",
+    "total_orden": 8698.97
+  },
+  {
+    "_id": 190,
+    "id_cliente": 265,
+    "estado": "Devuelta",
+    "total_orden": 8401.84
+  },
+  {
+    "_id": 191,
+    "id_cliente": 211,
+    "estado": "Cancelada",
+    "total_orden": 7301.06
+  },
+  {
+    "_id": 192,
+    "id_cliente": 173,
+    "estado": "Cancelada",
+    "total_orden": 2149.43
+  },
+  {
+    "_id": 193,
+    "id_cliente": 186,
+    "estado": "Cancelada",
+    "total_orden": 1392.35
+  },
+  {
+    "_id": 195,
+    "id_cliente": 127,
+    "estado": "Devuelta",
+    "total_orden": 967.2
+  },
+  {
+    "_id": 196,
+    "id_cliente": 277,
+    "estado": "Devuelta",
+    "total_orden": 6068.4
+  },
+  {
+    "_id": 197,
+    "id_cliente": 1,
+    "estado": "Devuelta",
+    "total_orden": 3728.71
+  },
+  {
+    "_id": 198,
+    "id_cliente": 113,
+    "estado": "Devuelta",
+    "total_orden": 4160.68
+  },
+  {
+    "_id": 202,
+    "id_cliente": 160,
+    "estado": "Cancelada",
+    "total_orden": 2554.25
+  },
+  {
+    "_id": 204,
+    "id_cliente": 65,
+    "estado": "Devuelta",
+    "total_orden": 3683.78
+  },
+  {
+    "_id": 205,
+    "id_cliente": 179,
+    "estado": "Devuelta",
+    "total_orden": 90.12
+  },
+  {
+    "_id": 206,
+    "id_cliente": 1,
+    "estado": "Devuelta",
+    "total_orden": 7162.23
+  },
+  {
+    "_id": 210,
+    "id_cliente": 296,
+    "estado": "Devuelta",
+    "total_orden": 3200.95
+  },
+  {
+    "_id": 211,
+    "id_cliente": 282,
+    "estado": "Devuelta",
+    "total_orden": 2945.17
+  },
+  {
+    "_id": 212,
+    "id_cliente": 154,
+    "estado": "Devuelta",
+    "total_orden": 7248.82
+  },
+  {
+    "_id": 213,
+    "id_cliente": 112,
+    "estado": "Cancelada",
+    "total_orden": 4113.21
+  },
+  {
+    "_id": 214,
+    "id_cliente": 117,
+    "estado": "Cancelada",
+    "total_orden": 378
+  },
+  {
+    "_id": 215,
+    "id_cliente": 114,
+    "estado": "Cancelada",
+    "total_orden": 2075.16
+  },
+  {
+    "_id": 216,
+    "id_cliente": 135,
+    "estado": "Cancelada",
+    "total_orden": 723.35
+  },
+  {
+    "_id": 217,
+    "id_cliente": 37,
+    "estado": "Devuelta",
+    "total_orden": 7890.39
+  },
+  {
+    "_id": 219,
+    "id_cliente": 10,
+    "estado": "Cancelada",
+    "total_orden": 328.8
+  },
+  {
+    "_id": 220,
+    "id_cliente": 139,
+    "estado": "Devuelta",
+    "total_orden": 8965.77
+  },
+  {
+    "_id": 221,
+    "id_cliente": 272,
+    "estado": "Devuelta",
+    "total_orden": 2773.27
+  },
+  {
+    "_id": 222,
+    "id_cliente": 144,
+    "estado": "Devuelta",
+    "total_orden": 2891.43
+  },
+  {
+    "_id": 223,
+    "id_cliente": 294,
+    "estado": "Devuelta",
+    "total_orden": 2844.82
+  },
+  {
+    "_id": 224,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 2578.59
+  },
+  {
+    "_id": 225,
+    "id_cliente": 291,
+    "estado": "Cancelada",
+    "total_orden": 5089.34
+  },
+  {
+    "_id": 227,
+    "id_cliente": 219,
+    "estado": "Cancelada",
+    "total_orden": 9073.07
+  },
+  {
+    "_id": 228,
+    "id_cliente": 226,
+    "estado": "Devuelta",
+    "total_orden": 585.21
+  },
+  {
+    "_id": 229,
+    "id_cliente": 280,
+    "estado": "Devuelta",
+    "total_orden": 3200.22
+  },
+  {
+    "_id": 230,
+    "id_cliente": 64,
+    "estado": "Cancelada",
+    "total_orden": 210.28
+  },
+  {
+    "_id": 231,
+    "id_cliente": 82,
+    "estado": "Devuelta",
+    "total_orden": 2835.41
+  },
+  {
+    "_id": 232,
+    "id_cliente": 256,
+    "estado": "Cancelada",
+    "total_orden": 8769.25
+  },
+  {
+    "_id": 234,
+    "id_cliente": 185,
+    "estado": "Devuelta",
+    "total_orden": 3307.68
+  },
+  {
+    "_id": 235,
+    "id_cliente": 141,
+    "estado": "Devuelta",
+    "total_orden": 3567.02
+  },
+  {
+    "_id": 236,
+    "id_cliente": 255,
+    "estado": "Cancelada",
+    "total_orden": 6.32
+  },
+  {
+    "_id": 237,
+    "id_cliente": 213,
+    "estado": "Devuelta",
+    "total_orden": 1150.7
+  },
+  {
+    "_id": 238,
+    "id_cliente": 166,
+    "estado": "Cancelada",
+    "total_orden": 4617.92
+  },
+  {
+    "_id": 239,
+    "id_cliente": 29,
+    "estado": "Cancelada",
+    "total_orden": 1568.66
+  },
+  {
+    "_id": 242,
+    "id_cliente": 268,
+    "estado": "Devuelta",
+    "total_orden": 622.3
+  },
+  {
+    "_id": 243,
+    "id_cliente": 226,
+    "estado": "Devuelta",
+    "total_orden": 3247.2
+  },
+  {
+    "_id": 244,
+    "id_cliente": 164,
+    "estado": "Cancelada",
+    "total_orden": 4436.18
+  },
+  {
+    "_id": 246,
+    "id_cliente": 274,
+    "estado": "Cancelada",
+    "total_orden": 679.55
+  },
+  {
+    "_id": 247,
+    "id_cliente": 115,
+    "estado": "Devuelta",
+    "total_orden": 4442.88
+  },
+  {
+    "_id": 248,
+    "id_cliente": 66,
+    "estado": "Devuelta",
+    "total_orden": 3026.44
+  },
+  {
+    "_id": 249,
+    "id_cliente": 221,
+    "estado": "Devuelta",
+    "total_orden": 7975.5
+  },
+  {
+    "_id": 252,
+    "id_cliente": 145,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 253,
+    "id_cliente": 9,
+    "estado": "Devuelta",
+    "total_orden": 4053
+  },
+  {
+    "_id": 255,
+    "id_cliente": 270,
+    "estado": "Cancelada",
+    "total_orden": 5215.2
+  },
+  {
+    "_id": 256,
+    "id_cliente": 6,
+    "estado": "Cancelada",
+    "total_orden": 7933.45
+  },
+  {
+    "_id": 258,
+    "id_cliente": 190,
+    "estado": "Cancelada",
+    "total_orden": 6245.82
+  },
+  {
+    "_id": 262,
+    "id_cliente": 290,
+    "estado": "Cancelada",
+    "total_orden": 10074.91
+  },
+  {
+    "_id": 263,
+    "id_cliente": 133,
+    "estado": "Devuelta",
+    "total_orden": 3498.78
+  },
+  {
+    "_id": 264,
+    "id_cliente": 10,
+    "estado": "Cancelada",
+    "total_orden": 5860.65
+  },
+  {
+    "_id": 265,
+    "id_cliente": 2,
+    "estado": "Devuelta",
+    "total_orden": 958.44
+  },
+  {
+    "_id": 266,
+    "id_cliente": 91,
+    "estado": "Devuelta",
+    "total_orden": 713.12
+  },
+  {
+    "_id": 267,
+    "id_cliente": 99,
+    "estado": "Cancelada",
+    "total_orden": 2149.55
+  },
+  {
+    "_id": 270,
+    "id_cliente": 55,
+    "estado": "Cancelada",
+    "total_orden": 4969.95
+  },
+  {
+    "_id": 271,
+    "id_cliente": 190,
+    "estado": "Devuelta",
+    "total_orden": 4190.73
+  },
+  {
+    "_id": 272,
+    "id_cliente": 46,
+    "estado": "Cancelada",
+    "total_orden": 2608.26
+  },
+  {
+    "_id": 273,
+    "id_cliente": 20,
+    "estado": "Cancelada",
+    "total_orden": 2267.76
+  },
+  {
+    "_id": 275,
+    "id_cliente": 187,
+    "estado": "Devuelta",
+    "total_orden": 156.16
+  },
+  {
+    "_id": 276,
+    "id_cliente": 60,
+    "estado": "Cancelada",
+    "total_orden": 6187.64
+  },
+  {
+    "_id": 277,
+    "id_cliente": 75,
+    "estado": "Devuelta",
+    "total_orden": 2276.84
+  },
+  {
+    "_id": 278,
+    "id_cliente": 70,
+    "estado": "Devuelta",
+    "total_orden": 2981.03
+  },
+  {
+    "_id": 279,
+    "id_cliente": 268,
+    "estado": "Cancelada",
+    "total_orden": 1470.08
+  },
+  {
+    "_id": 280,
+    "id_cliente": 77,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 281,
+    "id_cliente": 157,
+    "estado": "Devuelta",
+    "total_orden": 4090.64
+  },
+  {
+    "_id": 282,
+    "id_cliente": 171,
+    "estado": "Devuelta",
+    "total_orden": 229.38
+  },
+  {
+    "_id": 283,
+    "id_cliente": 57,
+    "estado": "Devuelta",
+    "total_orden": 1127.12
+  },
+  {
+    "_id": 284,
+    "id_cliente": 298,
+    "estado": "Cancelada",
+    "total_orden": 7621.2
+  },
+  {
+    "_id": 285,
+    "id_cliente": 273,
+    "estado": "Cancelada",
+    "total_orden": 1581.27
+  },
+  {
+    "_id": 287,
+    "id_cliente": 267,
+    "estado": "Devuelta",
+    "total_orden": 7387.63
+  },
+  {
+    "_id": 288,
+    "id_cliente": 25,
+    "estado": "Devuelta",
+    "total_orden": 8561.66
+  },
+  {
+    "_id": 289,
+    "id_cliente": 230,
+    "estado": "Cancelada",
+    "total_orden": 8035.9
+  },
+  {
+    "_id": 290,
+    "id_cliente": 294,
+    "estado": "Cancelada",
+    "total_orden": 3096.89
+  },
+  {
+    "_id": 292,
+    "id_cliente": 45,
+    "estado": "Devuelta",
+    "total_orden": 3983.94
+  },
+  {
+    "_id": 293,
+    "id_cliente": 269,
+    "estado": "Cancelada",
+    "total_orden": 9622.21
+  },
+  {
+    "_id": 294,
+    "id_cliente": 156,
+    "estado": "Cancelada",
+    "total_orden": 1729.5
+  },
+  {
+    "_id": 295,
+    "id_cliente": 148,
+    "estado": "Devuelta",
+    "total_orden": 4405.78
+  },
+  {
+    "_id": 297,
+    "id_cliente": 86,
+    "estado": "Devuelta",
+    "total_orden": 2952.6
+  },
+  {
+    "_id": 298,
+    "id_cliente": 191,
+    "estado": "Devuelta",
+    "total_orden": 2556.82
+  },
+  {
+    "_id": 299,
+    "id_cliente": 283,
+    "estado": "Devuelta",
+    "total_orden": 2480.85
+  },
+  {
+    "_id": 302,
+    "id_cliente": 143,
+    "estado": "Devuelta",
+    "total_orden": 3458.17
+  },
+  {
+    "_id": 304,
+    "id_cliente": 234,
+    "estado": "Devuelta",
+    "total_orden": 5106.76
+  },
+  {
+    "_id": 305,
+    "id_cliente": 203,
+    "estado": "Cancelada",
+    "total_orden": 5232.52
+  },
+  {
+    "_id": 306,
+    "id_cliente": 205,
+    "estado": "Cancelada",
+    "total_orden": 3825.34
+  },
+  {
+    "_id": 307,
+    "id_cliente": 28,
+    "estado": "Cancelada",
+    "total_orden": 8152
+  },
+  {
+    "_id": 308,
+    "id_cliente": 17,
+    "estado": "Devuelta",
+    "total_orden": 4766.35
+  },
+  {
+    "_id": 309,
+    "id_cliente": 277,
+    "estado": "Devuelta",
+    "total_orden": 4899.41
+  },
+  {
+    "_id": 310,
+    "id_cliente": 175,
+    "estado": "Devuelta",
+    "total_orden": 809.42
+  },
+  {
+    "_id": 311,
+    "id_cliente": 236,
+    "estado": "Cancelada",
+    "total_orden": 4580
+  },
+  {
+    "_id": 313,
+    "id_cliente": 297,
+    "estado": "Devuelta",
+    "total_orden": 10468.86
+  },
+  {
+    "_id": 314,
+    "id_cliente": 10,
+    "estado": "Cancelada",
+    "total_orden": 5013.1
+  },
+  {
+    "_id": 315,
+    "id_cliente": 31,
+    "estado": "Devuelta",
+    "total_orden": 1679.68
+  },
+  {
+    "_id": 317,
+    "id_cliente": 19,
+    "estado": "Devuelta",
+    "total_orden": 3175.14
+  },
+  {
+    "_id": 318,
+    "id_cliente": 209,
+    "estado": "Cancelada",
+    "total_orden": 3203.18
+  },
+  {
+    "_id": 320,
+    "id_cliente": 29,
+    "estado": "Devuelta",
+    "total_orden": 3178.35
+  },
+  {
+    "_id": 321,
+    "id_cliente": 123,
+    "estado": "Devuelta",
+    "total_orden": 1181.04
+  },
+  {
+    "_id": 323,
+    "id_cliente": 260,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 324,
+    "id_cliente": 103,
+    "estado": "Devuelta",
+    "total_orden": 1286.7
+  },
+  {
+    "_id": 326,
+    "id_cliente": 134,
+    "estado": "Devuelta",
+    "total_orden": 210.28
+  },
+  {
+    "_id": 327,
+    "id_cliente": 254,
+    "estado": "Cancelada",
+    "total_orden": 5481.95
+  },
+  {
+    "_id": 328,
+    "id_cliente": 135,
+    "estado": "Devuelta",
+    "total_orden": 2597.76
+  },
+  {
+    "_id": 329,
+    "id_cliente": 197,
+    "estado": "Cancelada",
+    "total_orden": 4704.97
+  },
+  {
+    "_id": 331,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 5395.32
+  },
+  {
+    "_id": 336,
+    "id_cliente": 251,
+    "estado": "Devuelta",
+    "total_orden": 2205.12
+  },
+  {
+    "_id": 337,
+    "id_cliente": 263,
+    "estado": "Cancelada",
+    "total_orden": 5233.71
+  },
+  {
+    "_id": 338,
+    "id_cliente": 283,
+    "estado": "Cancelada",
+    "total_orden": 5215.51
+  },
+  {
+    "_id": 339,
+    "id_cliente": 24,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 340,
+    "id_cliente": 245,
+    "estado": "Devuelta",
+    "total_orden": 752.96
+  },
+  {
+    "_id": 341,
+    "id_cliente": 155,
+    "estado": "Devuelta",
+    "total_orden": 3225.25
+  },
+  {
+    "_id": 343,
+    "id_cliente": 162,
+    "estado": "Devuelta",
+    "total_orden": 5176.76
+  },
+  {
+    "_id": 344,
+    "id_cliente": 240,
+    "estado": "Cancelada",
+    "total_orden": 6800.79
+  },
+  {
+    "_id": 345,
+    "id_cliente": 25,
+    "estado": "Devuelta",
+    "total_orden": 2042.17
+  },
+  {
+    "_id": 347,
+    "id_cliente": 81,
+    "estado": "Cancelada",
+    "total_orden": 2075.4
+  },
+  {
+    "_id": 348,
+    "id_cliente": 213,
+    "estado": "Devuelta",
+    "total_orden": 2599.8
+  },
+  {
+    "_id": 351,
+    "id_cliente": 227,
+    "estado": "Cancelada",
+    "total_orden": 1450.8
+  },
+  {
+    "_id": 353,
+    "id_cliente": 294,
+    "estado": "Devuelta",
+    "total_orden": 3179.16
+  },
+  {
+    "_id": 355,
+    "id_cliente": 270,
+    "estado": "Cancelada",
+    "total_orden": 9753.9
+  },
+  {
+    "_id": 357,
+    "id_cliente": 216,
+    "estado": "Devuelta",
+    "total_orden": 56.88
+  },
+  {
+    "_id": 358,
+    "id_cliente": 159,
+    "estado": "Devuelta",
+    "total_orden": 3982.65
+  },
+  {
+    "_id": 359,
+    "id_cliente": 210,
+    "estado": "Devuelta",
+    "total_orden": 2766.16
+  },
+  {
+    "_id": 360,
+    "id_cliente": 292,
+    "estado": "Devuelta",
+    "total_orden": 6882.01
+  },
+  {
+    "_id": 361,
+    "id_cliente": 93,
+    "estado": "Cancelada",
+    "total_orden": 629.26
+  },
+  {
+    "_id": 362,
+    "id_cliente": 46,
+    "estado": "Devuelta",
+    "total_orden": 2512.97
+  },
+  {
+    "_id": 366,
+    "id_cliente": 83,
+    "estado": "Cancelada",
+    "total_orden": 5573.84
+  },
+  {
+    "_id": 367,
+    "id_cliente": 165,
+    "estado": "Devuelta",
+    "total_orden": 1736
+  },
+  {
+    "_id": 369,
+    "id_cliente": 184,
+    "estado": "Cancelada",
+    "total_orden": 3375.14
+  },
+  {
+    "_id": 370,
+    "id_cliente": 290,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 371,
+    "id_cliente": 219,
+    "estado": "Cancelada",
+    "total_orden": 8053.42
+  },
+  {
+    "_id": 374,
+    "id_cliente": 225,
+    "estado": "Devuelta",
+    "total_orden": 1927.62
+  },
+  {
+    "_id": 375,
+    "id_cliente": 227,
+    "estado": "Cancelada",
+    "total_orden": 67.75
+  },
+  {
+    "_id": 376,
+    "id_cliente": 211,
+    "estado": "Cancelada",
+    "total_orden": 9043.28
+  },
+  {
+    "_id": 377,
+    "id_cliente": 65,
+    "estado": "Devuelta",
+    "total_orden": 5205.21
+  },
+  {
+    "_id": 378,
+    "id_cliente": 5,
+    "estado": "Cancelada",
+    "total_orden": 10100.29
+  },
+  {
+    "_id": 383,
+    "id_cliente": 67,
+    "estado": "Cancelada",
+    "total_orden": 2382.32
+  },
+  {
+    "_id": 385,
+    "id_cliente": 266,
+    "estado": "Devuelta",
+    "total_orden": 4442.49
+  },
+  {
+    "_id": 387,
+    "id_cliente": 92,
+    "estado": "Devuelta",
+    "total_orden": 6459.56
+  },
+  {
+    "_id": 388,
+    "id_cliente": 169,
+    "estado": "Cancelada",
+    "total_orden": 8542.28
+  },
+  {
+    "_id": 389,
+    "id_cliente": 265,
+    "estado": "Devuelta",
+    "total_orden": 2509.42
+  },
+  {
+    "_id": 390,
+    "id_cliente": 5,
+    "estado": "Devuelta",
+    "total_orden": 9713.87
+  },
+  {
+    "_id": 391,
+    "id_cliente": 201,
+    "estado": "Devuelta",
+    "total_orden": 1289.45
+  },
+  {
+    "_id": 394,
+    "id_cliente": 258,
+    "estado": "Devuelta",
+    "total_orden": 1020.86
+  },
+  {
+    "_id": 396,
+    "id_cliente": 292,
+    "estado": "Cancelada",
+    "total_orden": 2720.11
+  },
+  {
+    "_id": 401,
+    "id_cliente": 98,
+    "estado": "Cancelada",
+    "total_orden": 891.05
+  },
+  {
+    "_id": 402,
+    "id_cliente": 113,
+    "estado": "Devuelta",
+    "total_orden": 1158.51
+  },
+  {
+    "_id": 403,
+    "id_cliente": 49,
+    "estado": "Cancelada",
+    "total_orden": 3875.64
+  },
+  {
+    "_id": 404,
+    "id_cliente": 7,
+    "estado": "Cancelada",
+    "total_orden": 4734.56
+  },
+  {
+    "_id": 405,
+    "id_cliente": 169,
+    "estado": "Devuelta",
+    "total_orden": 4138.89
+  },
+  {
+    "_id": 406,
+    "id_cliente": 114,
+    "estado": "Cancelada",
+    "total_orden": 446.24
+  },
+  {
+    "_id": 407,
+    "id_cliente": 65,
+    "estado": "Cancelada",
+    "total_orden": 4987.25
+  },
+  {
+    "_id": 410,
+    "id_cliente": 192,
+    "estado": "Devuelta",
+    "total_orden": 4274
+  },
+  {
+    "_id": 411,
+    "id_cliente": 179,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 412,
+    "id_cliente": 48,
+    "estado": "Devuelta",
+    "total_orden": 10683.34
+  },
+  {
+    "_id": 413,
+    "id_cliente": 138,
+    "estado": "Cancelada",
+    "total_orden": 3992
+  },
+  {
+    "_id": 415,
+    "id_cliente": 94,
+    "estado": "Devuelta",
+    "total_orden": 1484.75
+  },
+  {
+    "_id": 416,
+    "id_cliente": 52,
+    "estado": "Devuelta",
+    "total_orden": 2831.22
+  },
+  {
+    "_id": 417,
+    "id_cliente": 137,
+    "estado": "Devuelta",
+    "total_orden": 5431.64
+  },
+  {
+    "_id": 421,
+    "id_cliente": 281,
+    "estado": "Devuelta",
+    "total_orden": 1038.06
+  },
+  {
+    "_id": 423,
+    "id_cliente": 295,
+    "estado": "Cancelada",
+    "total_orden": 5887.77
+  },
+  {
+    "_id": 424,
+    "id_cliente": 275,
+    "estado": "Devuelta",
+    "total_orden": 4418.61
+  },
+  {
+    "_id": 427,
+    "id_cliente": 100,
+    "estado": "Devuelta",
+    "total_orden": 5634.55
+  },
+  {
+    "_id": 428,
+    "id_cliente": 76,
+    "estado": "Cancelada",
+    "total_orden": 2418.94
+  },
+  {
+    "_id": 429,
+    "id_cliente": 61,
+    "estado": "Devuelta",
+    "total_orden": 5354.89
+  },
+  {
+    "_id": 430,
+    "id_cliente": 294,
+    "estado": "Devuelta",
+    "total_orden": 3126.98
+  },
+  {
+    "_id": 431,
+    "id_cliente": 266,
+    "estado": "Cancelada",
+    "total_orden": 1135.02
+  },
+  {
+    "_id": 433,
+    "id_cliente": 161,
+    "estado": "Cancelada",
+    "total_orden": 1452
+  },
+  {
+    "_id": 434,
+    "id_cliente": 283,
+    "estado": "Devuelta",
+    "total_orden": 351.2
+  },
+  {
+    "_id": 435,
+    "id_cliente": 43,
+    "estado": "Devuelta",
+    "total_orden": 1733.2
+  },
+  {
+    "_id": 436,
+    "id_cliente": 215,
+    "estado": "Devuelta",
+    "total_orden": 866.6
+  },
+  {
+    "_id": 437,
+    "id_cliente": 46,
+    "estado": "Devuelta",
+    "total_orden": 2722.79
+  },
+  {
+    "_id": 438,
+    "id_cliente": 64,
+    "estado": "Cancelada",
+    "total_orden": 180.24
+  },
+  {
+    "_id": 439,
+    "id_cliente": 51,
+    "estado": "Devuelta",
+    "total_orden": 6854.67
+  },
+  {
+    "_id": 440,
+    "id_cliente": 128,
+    "estado": "Devuelta",
+    "total_orden": 8798.28
+  },
+  {
+    "_id": 442,
+    "id_cliente": 218,
+    "estado": "Cancelada",
+    "total_orden": 2590.78
+  },
+  {
+    "_id": 444,
+    "id_cliente": 128,
+    "estado": "Devuelta",
+    "total_orden": 2506.29
+  },
+  {
+    "_id": 447,
+    "id_cliente": 225,
+    "estado": "Devuelta",
+    "total_orden": 2766.6
+  },
+  {
+    "_id": 448,
+    "id_cliente": 102,
+    "estado": "Devuelta",
+    "total_orden": 8065.39
+  },
+  {
+    "_id": 449,
+    "id_cliente": 176,
+    "estado": "Cancelada",
+    "total_orden": 2968.31
+  },
+  {
+    "_id": 453,
+    "id_cliente": 283,
+    "estado": "Devuelta",
+    "total_orden": 1015.92
+  },
+  {
+    "_id": 454,
+    "id_cliente": 98,
+    "estado": "Devuelta",
+    "total_orden": 5021.92
+  },
+  {
+    "_id": 455,
+    "id_cliente": 188,
+    "estado": "Cancelada",
+    "total_orden": 4263.9
+  },
+  {
+    "_id": 457,
+    "id_cliente": 88,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 458,
+    "id_cliente": 178,
+    "estado": "Devuelta",
+    "total_orden": 1161.63
+  },
+  {
+    "_id": 459,
+    "id_cliente": 9,
+    "estado": "Cancelada",
+    "total_orden": 7096.12
+  },
+  {
+    "_id": 460,
+    "id_cliente": 119,
+    "estado": "Devuelta",
+    "total_orden": 887.19
+  },
+  {
+    "_id": 461,
+    "id_cliente": 252,
+    "estado": "Cancelada",
+    "total_orden": 2169.73
+  },
+  {
+    "_id": 462,
+    "id_cliente": 207,
+    "estado": "Cancelada",
+    "total_orden": 2434.86
+  },
+  {
+    "_id": 464,
+    "id_cliente": 23,
+    "estado": "Devuelta",
+    "total_orden": 2760.64
+  },
+  {
+    "_id": 467,
+    "id_cliente": 76,
+    "estado": "Devuelta",
+    "total_orden": 1622.11
+  },
+  {
+    "_id": 468,
+    "id_cliente": 66,
+    "estado": "Devuelta",
+    "total_orden": 6766.55
+  },
+  {
+    "_id": 469,
+    "id_cliente": 298,
+    "estado": "Cancelada",
+    "total_orden": 2261.93
+  },
+  {
+    "_id": 472,
+    "id_cliente": 214,
+    "estado": "Devuelta",
+    "total_orden": 4688.6
+  },
+  {
+    "_id": 473,
+    "id_cliente": 233,
+    "estado": "Devuelta",
+    "total_orden": 4441.75
+  },
+  {
+    "_id": 474,
+    "id_cliente": 40,
+    "estado": "Devuelta",
+    "total_orden": 2780.92
+  },
+  {
+    "_id": 475,
+    "id_cliente": 6,
+    "estado": "Cancelada",
+    "total_orden": 1125.65
+  },
+  {
+    "_id": 476,
+    "id_cliente": 48,
+    "estado": "Devuelta",
+    "total_orden": 3368.64
+  },
+  {
+    "_id": 478,
+    "id_cliente": 175,
+    "estado": "Devuelta",
+    "total_orden": 1709.6
+  },
+  {
+    "_id": 482,
+    "id_cliente": 179,
+    "estado": "Cancelada",
+    "total_orden": 969.36
+  },
+  {
+    "_id": 485,
+    "id_cliente": 208,
+    "estado": "Cancelada",
+    "total_orden": 2999.73
+  },
+  {
+    "_id": 486,
+    "id_cliente": 83,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 487,
+    "id_cliente": 235,
+    "estado": "Devuelta",
+    "total_orden": 3519.92
+  },
+  {
+    "_id": 488,
+    "id_cliente": 280,
+    "estado": "Devuelta",
+    "total_orden": 386.19
+  },
+  {
+    "_id": 489,
+    "id_cliente": 234,
+    "estado": "Devuelta",
+    "total_orden": 7383.07
+  },
+  {
+    "_id": 491,
+    "id_cliente": 17,
+    "estado": "Devuelta",
+    "total_orden": 6456.03
+  },
+  {
+    "_id": 494,
+    "id_cliente": 201,
+    "estado": "Cancelada",
+    "total_orden": 47.16
+  },
+  {
+    "_id": 495,
+    "id_cliente": 279,
+    "estado": "Devuelta",
+    "total_orden": 4522.76
+  },
+  {
+    "_id": 496,
+    "id_cliente": 74,
+    "estado": "Cancelada",
+    "total_orden": 5716.51
+  },
+  {
+    "_id": 497,
+    "id_cliente": 215,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 499,
+    "id_cliente": 283,
+    "estado": "Devuelta",
+    "total_orden": 2996.76
+  },
+  {
+    "_id": 500,
+    "id_cliente": 106,
+    "estado": "Devuelta",
+    "total_orden": 2227.38
+  },
+  {
+    "_id": 501,
+    "id_cliente": 210,
+    "estado": "Cancelada",
+    "total_orden": 943.89
+  },
+  {
+    "_id": 502,
+    "id_cliente": 38,
+    "estado": "Devuelta",
+    "total_orden": 1948.32
+  },
+  {
+    "_id": 504,
+    "id_cliente": 88,
+    "estado": "Cancelada",
+    "total_orden": 4081.96
+  },
+  {
+    "_id": 507,
+    "id_cliente": 23,
+    "estado": "Devuelta",
+    "total_orden": 7669.27
+  },
+  {
+    "_id": 510,
+    "id_cliente": 113,
+    "estado": "Devuelta",
+    "total_orden": 699.3
+  },
+  {
+    "_id": 514,
+    "id_cliente": 36,
+    "estado": "Devuelta",
+    "total_orden": 10375.68
+  },
+  {
+    "_id": 515,
+    "id_cliente": 9,
+    "estado": "Devuelta",
+    "total_orden": 4767.78
+  },
+  {
+    "_id": 516,
+    "id_cliente": 250,
+    "estado": "Devuelta",
+    "total_orden": 6390.21
+  },
+  {
+    "_id": 517,
+    "id_cliente": 16,
+    "estado": "Cancelada",
+    "total_orden": 1177.75
+  },
+  {
+    "_id": 519,
+    "id_cliente": 233,
+    "estado": "Devuelta",
+    "total_orden": 3738.2
+  },
+  {
+    "_id": 521,
+    "id_cliente": 71,
+    "estado": "Cancelada",
+    "total_orden": 4339.53
+  },
+  {
+    "_id": 522,
+    "id_cliente": 51,
+    "estado": "Cancelada",
+    "total_orden": 2174.7
+  },
+  {
+    "_id": 523,
+    "id_cliente": 237,
+    "estado": "Devuelta",
+    "total_orden": 8008.67
+  },
+  {
+    "_id": 525,
+    "id_cliente": 28,
+    "estado": "Devuelta",
+    "total_orden": 2555.91
+  },
+  {
+    "_id": 526,
+    "id_cliente": 254,
+    "estado": "Cancelada",
+    "total_orden": 4441.9
+  },
+  {
+    "_id": 528,
+    "id_cliente": 248,
+    "estado": "Cancelada",
+    "total_orden": 4184.8
+  },
+  {
+    "_id": 529,
+    "id_cliente": 141,
+    "estado": "Cancelada",
+    "total_orden": 1636.72
+  },
+  {
+    "_id": 530,
+    "id_cliente": 240,
+    "estado": "Devuelta",
+    "total_orden": 5506.77
+  },
+  {
+    "_id": 531,
+    "id_cliente": 248,
+    "estado": "Cancelada",
+    "total_orden": 6192.7
+  },
+  {
+    "_id": 532,
+    "id_cliente": 82,
+    "estado": "Cancelada",
+    "total_orden": 3890.55
+  },
+  {
+    "_id": 533,
+    "id_cliente": 38,
+    "estado": "Cancelada",
+    "total_orden": 522.69
+  },
+  {
+    "_id": 534,
+    "id_cliente": 130,
+    "estado": "Cancelada",
+    "total_orden": 3885.38
+  },
+  {
+    "_id": 535,
+    "id_cliente": 72,
+    "estado": "Devuelta",
+    "total_orden": 3545.72
+  },
+  {
+    "_id": 536,
+    "id_cliente": 287,
+    "estado": "Devuelta",
+    "total_orden": 518.1
+  },
+  {
+    "_id": 537,
+    "id_cliente": 119,
+    "estado": "Cancelada",
+    "total_orden": 7742.86
+  },
+  {
+    "_id": 538,
+    "id_cliente": 205,
+    "estado": "Cancelada",
+    "total_orden": 954.7
+  },
+  {
+    "_id": 543,
+    "id_cliente": 279,
+    "estado": "Cancelada",
+    "total_orden": 5368.31
+  },
+  {
+    "_id": 547,
+    "id_cliente": 8,
+    "estado": "Devuelta",
+    "total_orden": 7609.4
+  },
+  {
+    "_id": 549,
+    "id_cliente": 41,
+    "estado": "Cancelada",
+    "total_orden": 1753.39
+  },
+  {
+    "_id": 551,
+    "id_cliente": 40,
+    "estado": "Devuelta",
+    "total_orden": 1837.6
+  },
+  {
+    "_id": 552,
+    "id_cliente": 209,
+    "estado": "Devuelta",
+    "total_orden": 3790.42
+  },
+  {
+    "_id": 553,
+    "id_cliente": 261,
+    "estado": "Devuelta",
+    "total_orden": 2861.24
+  },
+  {
+    "_id": 554,
+    "id_cliente": 276,
+    "estado": "Cancelada",
+    "total_orden": 6744.2
+  },
+  {
+    "_id": 555,
+    "id_cliente": 41,
+    "estado": "Cancelada",
+    "total_orden": 11814.44
+  },
+  {
+    "_id": 556,
+    "id_cliente": 216,
+    "estado": "Cancelada",
+    "total_orden": 1715.81
+  },
+  {
+    "_id": 558,
+    "id_cliente": 182,
+    "estado": "Cancelada",
+    "total_orden": 3341.66
+  },
+  {
+    "_id": 559,
+    "id_cliente": 50,
+    "estado": "Devuelta",
+    "total_orden": 6154.59
+  },
+  {
+    "_id": 562,
+    "id_cliente": 62,
+    "estado": "Devuelta",
+    "total_orden": 5150.5
+  },
+  {
+    "_id": 563,
+    "id_cliente": 38,
+    "estado": "Devuelta",
+    "total_orden": 6510.27
+  },
+  {
+    "_id": 564,
+    "id_cliente": 46,
+    "estado": "Cancelada",
+    "total_orden": 3997.71
+  },
+  {
+    "_id": 565,
+    "id_cliente": 135,
+    "estado": "Cancelada",
+    "total_orden": 8420.43
+  },
+  {
+    "_id": 566,
+    "id_cliente": 229,
+    "estado": "Cancelada",
+    "total_orden": 1636.24
+  },
+  {
+    "_id": 567,
+    "id_cliente": 166,
+    "estado": "Devuelta",
+    "total_orden": 6423.46
+  },
+  {
+    "_id": 568,
+    "id_cliente": 57,
+    "estado": "Devuelta",
+    "total_orden": 642.54
+  },
+  {
+    "_id": 571,
+    "id_cliente": 40,
+    "estado": "Cancelada",
+    "total_orden": 7199.43
+  },
+  {
+    "_id": 573,
+    "id_cliente": 119,
+    "estado": "Devuelta",
+    "total_orden": 6510.1
+  },
+  {
+    "_id": 575,
+    "id_cliente": 121,
+    "estado": "Cancelada",
+    "total_orden": 735.04
+  },
+  {
+    "_id": 576,
+    "id_cliente": 63,
+    "estado": "Devuelta",
+    "total_orden": 6741.12
+  },
+  {
+    "_id": 577,
+    "id_cliente": 85,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 580,
+    "id_cliente": 268,
+    "estado": "Devuelta",
+    "total_orden": 4649.66
+  },
+  {
+    "_id": 581,
+    "id_cliente": 257,
+    "estado": "Cancelada",
+    "total_orden": 5848
+  },
+  {
+    "_id": 582,
+    "id_cliente": 129,
+    "estado": "Cancelada",
+    "total_orden": 2351.98
+  },
+  {
+    "_id": 584,
+    "id_cliente": 258,
+    "estado": "Devuelta",
+    "total_orden": 7134.69
+  },
+  {
+    "_id": 585,
+    "id_cliente": 280,
+    "estado": "Devuelta",
+    "total_orden": 712.28
+  },
+  {
+    "_id": 586,
+    "id_cliente": 279,
+    "estado": "Cancelada",
+    "total_orden": 4037.1
+  },
+  {
+    "_id": 587,
+    "id_cliente": 257,
+    "estado": "Devuelta",
+    "total_orden": 2304
+  },
+  {
+    "_id": 588,
+    "id_cliente": 2,
+    "estado": "Cancelada",
+    "total_orden": 4391.86
+  },
+  {
+    "_id": 589,
+    "id_cliente": 6,
+    "estado": "Devuelta",
+    "total_orden": 4265.5
+  },
+  {
+    "_id": 590,
+    "id_cliente": 103,
+    "estado": "Devuelta",
+    "total_orden": 4741.59
+  },
+  {
+    "_id": 591,
+    "id_cliente": 148,
+    "estado": "Cancelada",
+    "total_orden": 1713.8
+  },
+  {
+    "_id": 598,
+    "id_cliente": 197,
+    "estado": "Devuelta",
+    "total_orden": 3158.63
+  },
+  {
+    "_id": 600,
+    "id_cliente": 60,
+    "estado": "Cancelada",
+    "total_orden": 5707.79
+  },
+  {
+    "_id": 602,
+    "id_cliente": 19,
+    "estado": "Devuelta",
+    "total_orden": 7319.91
+  },
+  {
+    "_id": 603,
+    "id_cliente": 52,
+    "estado": "Cancelada",
+    "total_orden": 3325.69
+  },
+  {
+    "_id": 604,
+    "id_cliente": 125,
+    "estado": "Devuelta",
+    "total_orden": 8483.5
+  },
+  {
+    "_id": 605,
+    "id_cliente": 67,
+    "estado": "Devuelta",
+    "total_orden": 1737.97
+  },
+  {
+    "_id": 606,
+    "id_cliente": 169,
+    "estado": "Devuelta",
+    "total_orden": 6509.84
+  },
+  {
+    "_id": 608,
+    "id_cliente": 240,
+    "estado": "Cancelada",
+    "total_orden": 6218.27
+  },
+  {
+    "_id": 609,
+    "id_cliente": 92,
+    "estado": "Devuelta",
+    "total_orden": 3827.4
+  },
+  {
+    "_id": 610,
+    "id_cliente": 273,
+    "estado": "Devuelta",
+    "total_orden": 5288.6
+  },
+  {
+    "_id": 612,
+    "id_cliente": 190,
+    "estado": "Cancelada",
+    "total_orden": 1515.72
+  },
+  {
+    "_id": 614,
+    "id_cliente": 241,
+    "estado": "Devuelta",
+    "total_orden": 6055.17
+  },
+  {
+    "_id": 615,
+    "id_cliente": 58,
+    "estado": "Devuelta",
+    "total_orden": 4019.18
+  },
+  {
+    "_id": 616,
+    "id_cliente": 134,
+    "estado": "Cancelada",
+    "total_orden": 2658.17
+  },
+  {
+    "_id": 617,
+    "id_cliente": 82,
+    "estado": "Devuelta",
+    "total_orden": 3195.94
+  },
+  {
+    "_id": 618,
+    "id_cliente": 76,
+    "estado": "Devuelta",
+    "total_orden": 8745.84
+  },
+  {
+    "_id": 619,
+    "id_cliente": 8,
+    "estado": "Devuelta",
+    "total_orden": 1754.78
+  },
+  {
+    "_id": 623,
+    "id_cliente": 298,
+    "estado": "Cancelada",
+    "total_orden": 8130.31
+  },
+  {
+    "_id": 624,
+    "id_cliente": 226,
+    "estado": "Devuelta",
+    "total_orden": 6505.17
+  },
+  {
+    "_id": 625,
+    "id_cliente": 257,
+    "estado": "Cancelada",
+    "total_orden": 6759.24
+  },
+  {
+    "_id": 626,
+    "id_cliente": 135,
+    "estado": "Devuelta",
+    "total_orden": 5557.97
+  },
+  {
+    "_id": 628,
+    "id_cliente": 125,
+    "estado": "Cancelada",
+    "total_orden": 3419.2
+  },
+  {
+    "_id": 629,
+    "id_cliente": 31,
+    "estado": "Cancelada",
+    "total_orden": 3996.62
+  },
+  {
+    "_id": 630,
+    "id_cliente": 294,
+    "estado": "Devuelta",
+    "total_orden": 430.88
+  },
+  {
+    "_id": 632,
+    "id_cliente": 211,
+    "estado": "Devuelta",
+    "total_orden": 11942.27
+  },
+  {
+    "_id": 633,
+    "id_cliente": 263,
+    "estado": "Devuelta",
+    "total_orden": 6762.58
+  },
+  {
+    "_id": 635,
+    "id_cliente": 103,
+    "estado": "Cancelada",
+    "total_orden": 3078.72
+  },
+  {
+    "_id": 637,
+    "id_cliente": 193,
+    "estado": "Cancelada",
+    "total_orden": 8785.45
+  },
+  {
+    "_id": 638,
+    "id_cliente": 184,
+    "estado": "Devuelta",
+    "total_orden": 5815.72
+  },
+  {
+    "_id": 639,
+    "id_cliente": 44,
+    "estado": "Devuelta",
+    "total_orden": 4307.25
+  },
+  {
+    "_id": 640,
+    "id_cliente": 108,
+    "estado": "Devuelta",
+    "total_orden": 1554.18
+  },
+  {
+    "_id": 641,
+    "id_cliente": 57,
+    "estado": "Devuelta",
+    "total_orden": 3264.45
+  },
+  {
+    "_id": 642,
+    "id_cliente": 194,
+    "estado": "Cancelada",
+    "total_orden": 729.76
+  },
+  {
+    "_id": 643,
+    "id_cliente": 244,
+    "estado": "Cancelada",
+    "total_orden": 7627.82
+  },
+  {
+    "_id": 645,
+    "id_cliente": 155,
+    "estado": "Devuelta",
+    "total_orden": 3403.01
+  },
+  {
+    "_id": 648,
+    "id_cliente": 158,
+    "estado": "Cancelada",
+    "total_orden": 6196.93
+  },
+  {
+    "_id": 650,
+    "id_cliente": 206,
+    "estado": "Cancelada",
+    "total_orden": 8532.28
+  },
+  {
+    "_id": 651,
+    "id_cliente": 247,
+    "estado": "Devuelta",
+    "total_orden": 1683.8
+  },
+  {
+    "_id": 652,
+    "id_cliente": 142,
+    "estado": "Cancelada",
+    "total_orden": 13591.16
+  },
+  {
+    "_id": 653,
+    "id_cliente": 87,
+    "estado": "Devuelta",
+    "total_orden": 2178.8
+  },
+  {
+    "_id": 654,
+    "id_cliente": 222,
+    "estado": "Cancelada",
+    "total_orden": 8450.38
+  },
+  {
+    "_id": 655,
+    "id_cliente": 137,
+    "estado": "Devuelta",
+    "total_orden": 9790.98
+  },
+  {
+    "_id": 656,
+    "id_cliente": 226,
+    "estado": "Cancelada",
+    "total_orden": 3145.8
+  },
+  {
+    "_id": 657,
+    "id_cliente": 212,
+    "estado": "Devuelta",
+    "total_orden": 2482.91
+  },
+  {
+    "_id": 658,
+    "id_cliente": 206,
+    "estado": "Devuelta",
+    "total_orden": 3633.13
+  },
+  {
+    "_id": 659,
+    "id_cliente": 186,
+    "estado": "Devuelta",
+    "total_orden": 5141.7
+  },
+  {
+    "_id": 662,
+    "id_cliente": 96,
+    "estado": "Devuelta",
+    "total_orden": 5215.2
+  },
+  {
+    "_id": 663,
+    "id_cliente": 297,
+    "estado": "Cancelada",
+    "total_orden": 871.52
+  },
+  {
+    "_id": 664,
+    "id_cliente": 115,
+    "estado": "Cancelada",
+    "total_orden": 1743.7
+  },
+  {
+    "_id": 665,
+    "id_cliente": 15,
+    "estado": "Devuelta",
+    "total_orden": 1094.07
+  },
+  {
+    "_id": 666,
+    "id_cliente": 277,
+    "estado": "Devuelta",
+    "total_orden": 5451.69
+  },
+  {
+    "_id": 667,
+    "id_cliente": 92,
+    "estado": "Cancelada",
+    "total_orden": 2722.79
+  },
+  {
+    "_id": 668,
+    "id_cliente": 209,
+    "estado": "Devuelta",
+    "total_orden": 252.24
+  },
+  {
+    "_id": 670,
+    "id_cliente": 271,
+    "estado": "Devuelta",
+    "total_orden": 7312.93
+  },
+  {
+    "_id": 671,
+    "id_cliente": 91,
+    "estado": "Devuelta",
+    "total_orden": 8809.49
+  },
+  {
+    "_id": 673,
+    "id_cliente": 51,
+    "estado": "Cancelada",
+    "total_orden": 7278.98
+  },
+  {
+    "_id": 676,
+    "id_cliente": 96,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 678,
+    "id_cliente": 6,
+    "estado": "Devuelta",
+    "total_orden": 469.46
+  },
+  {
+    "_id": 679,
+    "id_cliente": 251,
+    "estado": "Cancelada",
+    "total_orden": 2039.26
+  },
+  {
+    "_id": 681,
+    "id_cliente": 97,
+    "estado": "Devuelta",
+    "total_orden": 2582.62
+  },
+  {
+    "_id": 683,
+    "id_cliente": 34,
+    "estado": "Cancelada",
+    "total_orden": 1438.22
+  },
+  {
+    "_id": 684,
+    "id_cliente": 115,
+    "estado": "Cancelada",
+    "total_orden": 6066.96
+  },
+  {
+    "_id": 685,
+    "id_cliente": 185,
+    "estado": "Devuelta",
+    "total_orden": 418.6
+  },
+  {
+    "_id": 687,
+    "id_cliente": 187,
+    "estado": "Devuelta",
+    "total_orden": 3486.86
+  },
+  {
+    "_id": 688,
+    "id_cliente": 103,
+    "estado": "Cancelada",
+    "total_orden": 4913.08
+  },
+  {
+    "_id": 689,
+    "id_cliente": 67,
+    "estado": "Cancelada",
+    "total_orden": 110
+  },
+  {
+    "_id": 690,
+    "id_cliente": 170,
+    "estado": "Devuelta",
+    "total_orden": 5198.24
+  },
+  {
+    "_id": 692,
+    "id_cliente": 50,
+    "estado": "Devuelta",
+    "total_orden": 3921.86
+  },
+  {
+    "_id": 695,
+    "id_cliente": 144,
+    "estado": "Devuelta",
+    "total_orden": 2574.2
+  },
+  {
+    "_id": 697,
+    "id_cliente": 176,
+    "estado": "Cancelada",
+    "total_orden": 4591.68
+  },
+  {
+    "_id": 699,
+    "id_cliente": 170,
+    "estado": "Cancelada",
+    "total_orden": 919.05
+  },
+  {
+    "_id": 700,
+    "id_cliente": 41,
+    "estado": "Cancelada",
+    "total_orden": 5247.55
+  },
+  {
+    "_id": 702,
+    "id_cliente": 272,
+    "estado": "Cancelada",
+    "total_orden": 55.06
+  },
+  {
+    "_id": 703,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 4695.5
+  },
+  {
+    "_id": 704,
+    "id_cliente": 251,
+    "estado": "Cancelada",
+    "total_orden": 623.98
+  },
+  {
+    "_id": 708,
+    "id_cliente": 174,
+    "estado": "Cancelada",
+    "total_orden": 9244.34
+  },
+  {
+    "_id": 709,
+    "id_cliente": 244,
+    "estado": "Devuelta",
+    "total_orden": 7931.7
+  },
+  {
+    "_id": 710,
+    "id_cliente": 241,
+    "estado": "Cancelada",
+    "total_orden": 6942.01
+  },
+  {
+    "_id": 711,
+    "id_cliente": 248,
+    "estado": "Devuelta",
+    "total_orden": 4734.42
+  },
+  {
+    "_id": 713,
+    "id_cliente": 196,
+    "estado": "Cancelada",
+    "total_orden": 2845.98
+  },
+  {
+    "_id": 716,
+    "id_cliente": 32,
+    "estado": "Cancelada",
+    "total_orden": 4660.27
+  },
+  {
+    "_id": 717,
+    "id_cliente": 164,
+    "estado": "Cancelada",
+    "total_orden": 4315.17
+  },
+  {
+    "_id": 719,
+    "id_cliente": 147,
+    "estado": "Devuelta",
+    "total_orden": 939.27
+  },
+  {
+    "_id": 720,
+    "id_cliente": 110,
+    "estado": "Devuelta",
+    "total_orden": 7518.4
+  },
+  {
+    "_id": 723,
+    "id_cliente": 297,
+    "estado": "Devuelta",
+    "total_orden": 1383.6
+  },
+  {
+    "_id": 725,
+    "id_cliente": 140,
+    "estado": "Cancelada",
+    "total_orden": 11583.83
+  },
+  {
+    "_id": 726,
+    "id_cliente": 277,
+    "estado": "Cancelada",
+    "total_orden": 8389.61
+  },
+  {
+    "_id": 727,
+    "id_cliente": 85,
+    "estado": "Cancelada",
+    "total_orden": 6617.68
+  },
+  {
+    "_id": 728,
+    "id_cliente": 172,
+    "estado": "Devuelta",
+    "total_orden": 1805.9
+  },
+  {
+    "_id": 729,
+    "id_cliente": 157,
+    "estado": "Devuelta",
+    "total_orden": 204.28
+  },
+  {
+    "_id": 730,
+    "id_cliente": 232,
+    "estado": "Devuelta",
+    "total_orden": 6867.1
+  },
+  {
+    "_id": 731,
+    "id_cliente": 180,
+    "estado": "Cancelada",
+    "total_orden": 3603.69
+  },
+  {
+    "_id": 732,
+    "id_cliente": 173,
+    "estado": "Devuelta",
+    "total_orden": 3804.18
+  },
+  {
+    "_id": 735,
+    "id_cliente": 225,
+    "estado": "Cancelada",
+    "total_orden": 6359.72
+  },
+  {
+    "_id": 736,
+    "id_cliente": 45,
+    "estado": "Cancelada",
+    "total_orden": 6488.93
+  },
+  {
+    "_id": 738,
+    "id_cliente": 278,
+    "estado": "Cancelada",
+    "total_orden": 564.75
+  },
+  {
+    "_id": 741,
+    "id_cliente": 275,
+    "estado": "Devuelta",
+    "total_orden": 4521.44
+  },
+  {
+    "_id": 742,
+    "id_cliente": 129,
+    "estado": "Devuelta",
+    "total_orden": 7148.09
+  },
+  {
+    "_id": 743,
+    "id_cliente": 97,
+    "estado": "Cancelada",
+    "total_orden": 8553.3
+  },
+  {
+    "_id": 744,
+    "id_cliente": 248,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 745,
+    "id_cliente": 97,
+    "estado": "Devuelta",
+    "total_orden": 10723.29
+  },
+  {
+    "_id": 746,
+    "id_cliente": 36,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 747,
+    "id_cliente": 173,
+    "estado": "Devuelta",
+    "total_orden": 6118.4
+  },
+  {
+    "_id": 748,
+    "id_cliente": 163,
+    "estado": "Devuelta",
+    "total_orden": 3938
+  },
+  {
+    "_id": 750,
+    "id_cliente": 119,
+    "estado": "Devuelta",
+    "total_orden": 6135.77
+  },
+  {
+    "_id": 751,
+    "id_cliente": 227,
+    "estado": "Devuelta",
+    "total_orden": 2447.02
+  },
+  {
+    "_id": 752,
+    "id_cliente": 241,
+    "estado": "Cancelada",
+    "total_orden": 4492.58
+  },
+  {
+    "_id": 753,
+    "id_cliente": 87,
+    "estado": "Cancelada",
+    "total_orden": 1926
+  },
+  {
+    "_id": 755,
+    "id_cliente": 48,
+    "estado": "Cancelada",
+    "total_orden": 6765.97
+  },
+  {
+    "_id": 758,
+    "id_cliente": 203,
+    "estado": "Cancelada",
+    "total_orden": 5058.7
+  },
+  {
+    "_id": 759,
+    "id_cliente": 212,
+    "estado": "Devuelta",
+    "total_orden": 1618.02
+  },
+  {
+    "_id": 760,
+    "id_cliente": 205,
+    "estado": "Devuelta",
+    "total_orden": 385.02
+  },
+  {
+    "_id": 761,
+    "id_cliente": 222,
+    "estado": "Devuelta",
+    "total_orden": 125.5
+  },
+  {
+    "_id": 762,
+    "id_cliente": 52,
+    "estado": "Cancelada",
+    "total_orden": 1713.8
+  },
+  {
+    "_id": 763,
+    "id_cliente": 236,
+    "estado": "Devuelta",
+    "total_orden": 9808.24
+  },
+  {
+    "_id": 764,
+    "id_cliente": 101,
+    "estado": "Devuelta",
+    "total_orden": 1815
+  },
+  {
+    "_id": 765,
+    "id_cliente": 214,
+    "estado": "Cancelada",
+    "total_orden": 301.03
+  },
+  {
+    "_id": 770,
+    "id_cliente": 5,
+    "estado": "Devuelta",
+    "total_orden": 379.04
+  },
+  {
+    "_id": 773,
+    "id_cliente": 157,
+    "estado": "Cancelada",
+    "total_orden": 3057.62
+  },
+  {
+    "_id": 774,
+    "id_cliente": 38,
+    "estado": "Cancelada",
+    "total_orden": 6702.28
+  },
+  {
+    "_id": 775,
+    "id_cliente": 255,
+    "estado": "Devuelta",
+    "total_orden": 5481.07
+  },
+  {
+    "_id": 776,
+    "id_cliente": 72,
+    "estado": "Cancelada",
+    "total_orden": 2722.58
+  },
+  {
+    "_id": 778,
+    "id_cliente": 33,
+    "estado": "Devuelta",
+    "total_orden": 3175.82
+  },
+  {
+    "_id": 780,
+    "id_cliente": 110,
+    "estado": "Cancelada",
+    "total_orden": 2443.17
+  },
+  {
+    "_id": 781,
+    "id_cliente": 87,
+    "estado": "Cancelada",
+    "total_orden": 1956.95
+  },
+  {
+    "_id": 782,
+    "id_cliente": 139,
+    "estado": "Devuelta",
+    "total_orden": 3874.27
+  },
+  {
+    "_id": 784,
+    "id_cliente": 117,
+    "estado": "Cancelada",
+    "total_orden": 1337.67
+  },
+  {
+    "_id": 786,
+    "id_cliente": 195,
+    "estado": "Devuelta",
+    "total_orden": 1478.65
+  },
+  {
+    "_id": 790,
+    "id_cliente": 54,
+    "estado": "Devuelta",
+    "total_orden": 5889.71
+  },
+  {
+    "_id": 791,
+    "id_cliente": 211,
+    "estado": "Devuelta",
+    "total_orden": 8694.93
+  },
+  {
+    "_id": 792,
+    "id_cliente": 128,
+    "estado": "Cancelada",
+    "total_orden": 1804.63
+  },
+  {
+    "_id": 794,
+    "id_cliente": 141,
+    "estado": "Devuelta",
+    "total_orden": 177.73
+  },
+  {
+    "_id": 797,
+    "id_cliente": 295,
+    "estado": "Cancelada",
+    "total_orden": 1431.1
+  },
+  {
+    "_id": 798,
+    "id_cliente": 157,
+    "estado": "Devuelta",
+    "total_orden": 7169.87
+  },
+  {
+    "_id": 799,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 1134.1
+  },
+  {
+    "_id": 801,
+    "id_cliente": 231,
+    "estado": "Devuelta",
+    "total_orden": 4613.2
+  },
+  {
+    "_id": 802,
+    "id_cliente": 142,
+    "estado": "Cancelada",
+    "total_orden": 3313.22
+  },
+  {
+    "_id": 807,
+    "id_cliente": 47,
+    "estado": "Cancelada",
+    "total_orden": 13633.25
+  },
+  {
+    "_id": 810,
+    "id_cliente": 98,
+    "estado": "Devuelta",
+    "total_orden": 217.88
+  },
+  {
+    "_id": 811,
+    "id_cliente": 59,
+    "estado": "Devuelta",
+    "total_orden": 1289.73
+  },
+  {
+    "_id": 813,
+    "id_cliente": 175,
+    "estado": "Cancelada",
+    "total_orden": 5607.15
+  },
+  {
+    "_id": 816,
+    "id_cliente": 3,
+    "estado": "Cancelada",
+    "total_orden": 9520.82
+  },
+  {
+    "_id": 817,
+    "id_cliente": 268,
+    "estado": "Cancelada",
+    "total_orden": 2744.16
+  },
+  {
+    "_id": 818,
+    "id_cliente": 159,
+    "estado": "Devuelta",
+    "total_orden": 6737.33
+  },
+  {
+    "_id": 819,
+    "id_cliente": 12,
+    "estado": "Devuelta",
+    "total_orden": 3148.35
+  },
+  {
+    "_id": 820,
+    "id_cliente": 266,
+    "estado": "Devuelta",
+    "total_orden": 2201.97
+  },
+  {
+    "_id": 821,
+    "id_cliente": 132,
+    "estado": "Cancelada",
+    "total_orden": 2149.04
+  },
+  {
+    "_id": 823,
+    "id_cliente": 259,
+    "estado": "Devuelta",
+    "total_orden": 6458.49
+  },
+  {
+    "_id": 824,
+    "id_cliente": 255,
+    "estado": "Devuelta",
+    "total_orden": 6379.51
+  },
+  {
+    "_id": 825,
+    "id_cliente": 245,
+    "estado": "Cancelada",
+    "total_orden": 2613.61
+  },
+  {
+    "_id": 829,
+    "id_cliente": 175,
+    "estado": "Devuelta",
+    "total_orden": 4068.19
+  },
+  {
+    "_id": 830,
+    "id_cliente": 156,
+    "estado": "Cancelada",
+    "total_orden": 3954.2
+  },
+  {
+    "_id": 831,
+    "id_cliente": 190,
+    "estado": "Cancelada",
+    "total_orden": 8039.66
+  },
+  {
+    "_id": 832,
+    "id_cliente": 216,
+    "estado": "Devuelta",
+    "total_orden": 1010.4
+  },
+  {
+    "_id": 833,
+    "id_cliente": 292,
+    "estado": "Devuelta",
+    "total_orden": 5263.22
+  },
+  {
+    "_id": 837,
+    "id_cliente": 111,
+    "estado": "Devuelta",
+    "total_orden": 211.84
+  },
+  {
+    "_id": 838,
+    "id_cliente": 124,
+    "estado": "Cancelada",
+    "total_orden": 3998.32
+  },
+  {
+    "_id": 841,
+    "id_cliente": 226,
+    "estado": "Devuelta",
+    "total_orden": 2408.03
+  },
+  {
+    "_id": 842,
+    "id_cliente": 83,
+    "estado": "Cancelada",
+    "total_orden": 4215.76
+  },
+  {
+    "_id": 843,
+    "id_cliente": 206,
+    "estado": "Cancelada",
+    "total_orden": 1300.61
+  },
+  {
+    "_id": 845,
+    "id_cliente": 23,
+    "estado": "Devuelta",
+    "total_orden": 4717.31
+  },
+  {
+    "_id": 846,
+    "id_cliente": 48,
+    "estado": "Cancelada",
+    "total_orden": 8435.92
+  },
+  {
+    "_id": 847,
+    "id_cliente": 277,
+    "estado": "Cancelada",
+    "total_orden": 4992.38
+  },
+  {
+    "_id": 850,
+    "id_cliente": 208,
+    "estado": "Cancelada",
+    "total_orden": 695.19
+  },
+  {
+    "_id": 851,
+    "id_cliente": 21,
+    "estado": "Cancelada",
+    "total_orden": 7562.87
+  },
+  {
+    "_id": 852,
+    "id_cliente": 150,
+    "estado": "Devuelta",
+    "total_orden": 159.66
+  },
+  {
+    "_id": 853,
+    "id_cliente": 19,
+    "estado": "Devuelta",
+    "total_orden": 3260.37
+  },
+  {
+    "_id": 855,
+    "id_cliente": 20,
+    "estado": "Devuelta",
+    "total_orden": 1833.82
+  },
+  {
+    "_id": 856,
+    "id_cliente": 170,
+    "estado": "Cancelada",
+    "total_orden": 3421.32
+  },
+  {
+    "_id": 857,
+    "id_cliente": 202,
+    "estado": "Devuelta",
+    "total_orden": 3016.04
+  },
+  {
+    "_id": 858,
+    "id_cliente": 175,
+    "estado": "Devuelta",
+    "total_orden": 1959.81
+  },
+  {
+    "_id": 860,
+    "id_cliente": 251,
+    "estado": "Devuelta",
+    "total_orden": 5491.66
+  },
+  {
+    "_id": 861,
+    "id_cliente": 268,
+    "estado": "Cancelada",
+    "total_orden": 801.16
+  },
+  {
+    "_id": 864,
+    "id_cliente": 220,
+    "estado": "Devuelta",
+    "total_orden": 8869.71
+  },
+  {
+    "_id": 866,
+    "id_cliente": 21,
+    "estado": "Devuelta",
+    "total_orden": 5701.18
+  },
+  {
+    "_id": 867,
+    "id_cliente": 146,
+    "estado": "Cancelada",
+    "total_orden": 6584.21
+  },
+  {
+    "_id": 871,
+    "id_cliente": 47,
+    "estado": "Cancelada",
+    "total_orden": 15.86
+  },
+  {
+    "_id": 872,
+    "id_cliente": 241,
+    "estado": "Devuelta",
+    "total_orden": 3665.4
+  },
+  {
+    "_id": 874,
+    "id_cliente": 63,
+    "estado": "Cancelada",
+    "total_orden": 1645
+  },
+  {
+    "_id": 875,
+    "id_cliente": 256,
+    "estado": "Cancelada",
+    "total_orden": 5400.4
+  },
+  {
+    "_id": 877,
+    "id_cliente": 284,
+    "estado": "Cancelada",
+    "total_orden": 4317.48
+  },
+  {
+    "_id": 878,
+    "id_cliente": 143,
+    "estado": "Devuelta",
+    "total_orden": 271.82
+  },
+  {
+    "_id": 880,
+    "id_cliente": 101,
+    "estado": "Devuelta",
+    "total_orden": 4126.48
+  },
+  {
+    "_id": 881,
+    "id_cliente": 46,
+    "estado": "Devuelta",
+    "total_orden": 2016.94
+  },
+  {
+    "_id": 882,
+    "id_cliente": 128,
+    "estado": "Cancelada",
+    "total_orden": 6829.4
+  },
+  {
+    "_id": 884,
+    "id_cliente": 9,
+    "estado": "Devuelta",
+    "total_orden": 4784.58
+  },
+  {
+    "_id": 885,
+    "id_cliente": 14,
+    "estado": "Cancelada",
+    "total_orden": 7080.51
+  },
+  {
+    "_id": 887,
+    "id_cliente": 208,
+    "estado": "Cancelada",
+    "total_orden": 2025.8
+  },
+  {
+    "_id": 889,
+    "id_cliente": 52,
+    "estado": "Devuelta",
+    "total_orden": 2008.48
+  },
+  {
+    "_id": 891,
+    "id_cliente": 101,
+    "estado": "Cancelada",
+    "total_orden": 7157.72
+  },
+  {
+    "_id": 894,
+    "id_cliente": 89,
+    "estado": "Cancelada",
+    "total_orden": 6661.15
+  },
+  {
+    "_id": 895,
+    "id_cliente": 51,
+    "estado": "Devuelta",
+    "total_orden": 6852.8
+  },
+  {
+    "_id": 896,
+    "id_cliente": 229,
+    "estado": "Cancelada",
+    "total_orden": 4144.2
+  },
+  {
+    "_id": 897,
+    "id_cliente": 211,
+    "estado": "Cancelada",
+    "total_orden": 859.82
+  },
+  {
+    "_id": 899,
+    "id_cliente": 261,
+    "estado": "Cancelada",
+    "total_orden": 10399.2
+  },
+  {
+    "_id": 900,
+    "id_cliente": 215,
+    "estado": "Devuelta",
+    "total_orden": 5258.81
+  },
+  {
+    "_id": 901,
+    "id_cliente": 259,
+    "estado": "Cancelada",
+    "total_orden": 433.3
+  },
+  {
+    "_id": 903,
+    "id_cliente": 24,
+    "estado": "Cancelada",
+    "total_orden": 3944.67
+  },
+  {
+    "_id": 906,
+    "id_cliente": 110,
+    "estado": "Cancelada",
+    "total_orden": 3433.17
+  },
+  {
+    "_id": 907,
+    "id_cliente": 131,
+    "estado": "Cancelada",
+    "total_orden": 2998.74
+  },
+  {
+    "_id": 909,
+    "id_cliente": 34,
+    "estado": "Cancelada",
+    "total_orden": 6650.74
+  },
+  {
+    "_id": 910,
+    "id_cliente": 136,
+    "estado": "Cancelada",
+    "total_orden": 1629.97
+  },
+  {
+    "_id": 911,
+    "id_cliente": 30,
+    "estado": "Devuelta",
+    "total_orden": 364.88
+  },
+  {
+    "_id": 913,
+    "id_cliente": 153,
+    "estado": "Devuelta",
+    "total_orden": 6325.56
+  },
+  {
+    "_id": 914,
+    "id_cliente": 187,
+    "estado": "Devuelta",
+    "total_orden": 7808.4
+  },
+  {
+    "_id": 915,
+    "id_cliente": 67,
+    "estado": "Devuelta",
+    "total_orden": 1093.12
+  },
+  {
+    "_id": 916,
+    "id_cliente": 28,
+    "estado": "Cancelada",
+    "total_orden": 785.67
+  },
+  {
+    "_id": 917,
+    "id_cliente": 220,
+    "estado": "Cancelada",
+    "total_orden": 4624.5
+  },
+  {
+    "_id": 918,
+    "id_cliente": 258,
+    "estado": "Cancelada",
+    "total_orden": 6310.58
+  },
+  {
+    "_id": 919,
+    "id_cliente": 210,
+    "estado": "Cancelada",
+    "total_orden": 499.79
+  },
+  {
+    "_id": 920,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 4762.41
+  },
+  {
+    "_id": 922,
+    "id_cliente": 276,
+    "estado": "Cancelada",
+    "total_orden": 9768.07
+  },
+  {
+    "_id": 923,
+    "id_cliente": 182,
+    "estado": "Cancelada",
+    "total_orden": 8193.3
+  },
+  {
+    "_id": 924,
+    "id_cliente": 157,
+    "estado": "Cancelada",
+    "total_orden": 7831.74
+  },
+  {
+    "_id": 926,
+    "id_cliente": 291,
+    "estado": "Cancelada",
+    "total_orden": 5854.48
+  },
+  {
+    "_id": 929,
+    "id_cliente": 268,
+    "estado": "Devuelta",
+    "total_orden": 4284.5
+  },
+  {
+    "_id": 932,
+    "id_cliente": 24,
+    "estado": "Cancelada",
+    "total_orden": 482.92
+  },
+  {
+    "_id": 933,
+    "id_cliente": 45,
+    "estado": "Cancelada",
+    "total_orden": 4640.27
+  },
+  {
+    "_id": 934,
+    "id_cliente": 281,
+    "estado": "Cancelada",
+    "total_orden": 7196.48
+  },
+  {
+    "_id": 935,
+    "id_cliente": 290,
+    "estado": "Cancelada",
+    "total_orden": 7006.66
+  },
+  {
+    "_id": 936,
+    "id_cliente": 12,
+    "estado": "Devuelta",
+    "total_orden": 6947.58
+  },
+  {
+    "_id": 938,
+    "id_cliente": 73,
+    "estado": "Devuelta",
+    "total_orden": 6195.7
+  },
+  {
+    "_id": 941,
+    "id_cliente": 46,
+    "estado": "Cancelada",
+    "total_orden": 3504.64
+  },
+  {
+    "_id": 942,
+    "id_cliente": 31,
+    "estado": "Cancelada",
+    "total_orden": 3686.83
+  },
+  {
+    "_id": 943,
+    "id_cliente": 37,
+    "estado": "Devuelta",
+    "total_orden": 1803.56
+  },
+  {
+    "_id": 944,
+    "id_cliente": 212,
+    "estado": "Cancelada",
+    "total_orden": 2064.05
+  },
+  {
+    "_id": 946,
+    "id_cliente": 94,
+    "estado": "Devuelta",
+    "total_orden": 4820.26
+  },
+  {
+    "_id": 947,
+    "id_cliente": 281,
+    "estado": "Devuelta",
+    "total_orden": 9067.41
+  },
+  {
+    "_id": 948,
+    "id_cliente": 204,
+    "estado": "Cancelada",
+    "total_orden": 9417.05
+  },
+  {
+    "_id": 949,
+    "id_cliente": 152,
+    "estado": "Cancelada",
+    "total_orden": 2615.73
+  },
+  {
+    "_id": 952,
+    "id_cliente": 67,
+    "estado": "Cancelada",
+    "total_orden": 712
+  },
+  {
+    "_id": 954,
+    "id_cliente": 260,
+    "estado": "Devuelta",
+    "total_orden": 8095.11
+  },
+  {
+    "_id": 956,
+    "id_cliente": 11,
+    "estado": "Devuelta",
+    "total_orden": 2821.33
+  },
+  {
+    "_id": 957,
+    "id_cliente": 55,
+    "estado": "Devuelta",
+    "total_orden": 1804.54
+  },
+  {
+    "_id": 958,
+    "id_cliente": 17,
+    "estado": "Cancelada",
+    "total_orden": 6222.11
+  },
+  {
+    "_id": 962,
+    "id_cliente": 268,
+    "estado": "Cancelada",
+    "total_orden": 11732.7
+  },
+  {
+    "_id": 963,
+    "id_cliente": 49,
+    "estado": "Cancelada",
+    "total_orden": 1436.27
+  },
+  {
+    "_id": 964,
+    "id_cliente": 80,
+    "estado": "Devuelta",
+    "total_orden": 1513.39
+  },
+  {
+    "_id": 966,
+    "id_cliente": 68,
+    "estado": "Cancelada",
+    "total_orden": 4263.46
+  },
+  {
+    "_id": 968,
+    "id_cliente": 172,
+    "estado": "Devuelta",
+    "total_orden": 1824.4
+  },
+  {
+    "_id": 969,
+    "id_cliente": 204,
+    "estado": "Cancelada",
+    "total_orden": 469.71
+  },
+  {
+    "_id": 972,
+    "id_cliente": 263,
+    "estado": "Devuelta",
+    "total_orden": 2046.98
+  },
+  {
+    "_id": 974,
+    "id_cliente": 176,
+    "estado": "Cancelada",
+    "total_orden": 3856.05
+  },
+  {
+    "_id": 975,
+    "id_cliente": 253,
+    "estado": "Cancelada",
+    "total_orden": 4073.4
+  },
+  {
+    "_id": 976,
+    "id_cliente": 174,
+    "estado": "Cancelada",
+    "total_orden": 1282.8
+  },
+  {
+    "_id": 977,
+    "id_cliente": 188,
+    "estado": "Devuelta",
+    "total_orden": 8771.74
+  },
+  {
+    "_id": 979,
+    "id_cliente": 147,
+    "estado": "Cancelada",
+    "total_orden": 5904.79
+  },
+  {
+    "_id": 980,
+    "id_cliente": 142,
+    "estado": "Devuelta",
+    "total_orden": 3795.92
+  },
+  {
+    "_id": 981,
+    "id_cliente": 29,
+    "estado": "Devuelta",
+    "total_orden": 206.56
+  },
+  {
+    "_id": 982,
+    "id_cliente": 62,
+    "estado": "Cancelada",
+    "total_orden": 7795.87
+  },
+  {
+    "_id": 983,
+    "id_cliente": 271,
+    "estado": "Cancelada",
+    "total_orden": 4532.97
+  },
+  {
+    "_id": 985,
+    "id_cliente": 96,
+    "estado": "Cancelada",
+    "total_orden": 1089.4
+  },
+  {
+    "_id": 986,
+    "id_cliente": 112,
+    "estado": "Cancelada",
+    "total_orden": 460.28
+  },
+  {
+    "_id": 987,
+    "id_cliente": 266,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 988,
+    "id_cliente": 187,
+    "estado": "Cancelada",
+    "total_orden": 5313.36
+  },
+  {
+    "_id": 989,
+    "id_cliente": 283,
+    "estado": "Cancelada",
+    "total_orden": 1409.49
+  },
+  {
+    "_id": 990,
+    "id_cliente": 252,
+    "estado": "Devuelta",
+    "total_orden": 9765.85
+  },
+  {
+    "_id": 991,
+    "id_cliente": 79,
+    "estado": "Cancelada",
+    "total_orden": 5748.08
+  },
+  {
+    "_id": 992,
+    "id_cliente": 173,
+    "estado": "Cancelada",
+    "total_orden": 3613.31
+  },
+  {
+    "_id": 993,
+    "id_cliente": 63,
+    "estado": "Devuelta",
+    "total_orden": 1529.97
+  },
+  {
+    "_id": 994,
+    "id_cliente": 243,
+    "estado": "Devuelta",
+    "total_orden": 3901.4
+  },
+  {
+    "_id": 995,
+    "id_cliente": 140,
+    "estado": "Cancelada",
+    "total_orden": 7831.93
+  },
+  {
+    "_id": 996,
+    "id_cliente": 255,
+    "estado": "Cancelada",
+    "total_orden": 2301.4
+  },
+  {
+    "_id": 997,
+    "id_cliente": 273,
+    "estado": "Devuelta",
+    "total_orden": 1699.76
+  },
+  {
+    "_id": 998,
+    "id_cliente": 200,
+    "estado": "Devuelta",
+    "total_orden": 5867.81
+  },
+  {
+    "_id": 1000,
+    "id_cliente": 157,
+    "estado": "Cancelada",
+    "total_orden": 3548.9
+  },
+  {
+    "_id": 1001,
+    "id_cliente": 170,
+    "estado": "Devuelta",
+    "total_orden": 3969
+  },
+  {
+    "_id": 1002,
+    "id_cliente": 57,
+    "estado": "Cancelada",
+    "total_orden": 5148.2
+  },
+  {
+    "_id": 1003,
+    "id_cliente": 83,
+    "estado": "Devuelta",
+    "total_orden": 8105.08
+  },
+  {
+    "_id": 1004,
+    "id_cliente": 223,
+    "estado": "Devuelta",
+    "total_orden": 3933.54
+  },
+  {
+    "_id": 1005,
+    "id_cliente": 133,
+    "estado": "Devuelta",
+    "total_orden": 2840.83
+  },
+  {
+    "_id": 1006,
+    "id_cliente": 273,
+    "estado": "Cancelada",
+    "total_orden": 2010
+  },
+  {
+    "_id": 1007,
+    "id_cliente": 23,
+    "estado": "Devuelta",
+    "total_orden": 1776.48
+  },
+  {
+    "_id": 1009,
+    "id_cliente": 237,
+    "estado": "Devuelta",
+    "total_orden": 5445.35
+  },
+  {
+    "_id": 1010,
+    "id_cliente": 112,
+    "estado": "Cancelada",
+    "total_orden": 1483.18
+  },
+  {
+    "_id": 1012,
+    "id_cliente": 119,
+    "estado": "Cancelada",
+    "total_orden": 3904.01
+  },
+  {
+    "_id": 1013,
+    "id_cliente": 20,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 1014,
+    "id_cliente": 9,
+    "estado": "Devuelta",
+    "total_orden": 356.34
+  },
+  {
+    "_id": 1015,
+    "id_cliente": 63,
+    "estado": "Devuelta",
+    "total_orden": 2815.07
+  },
+  {
+    "_id": 1016,
+    "id_cliente": 119,
+    "estado": "Cancelada",
+    "total_orden": 1069.58
+  },
+  {
+    "_id": 1019,
+    "id_cliente": 226,
+    "estado": "Devuelta",
+    "total_orden": 3561.48
+  },
+  {
+    "_id": 1023,
+    "id_cliente": 196,
+    "estado": "Cancelada",
+    "total_orden": 2033.8
+  },
+  {
+    "_id": 1024,
+    "id_cliente": 170,
+    "estado": "Devuelta",
+    "total_orden": 3189.33
+  },
+  {
+    "_id": 1025,
+    "id_cliente": 94,
+    "estado": "Cancelada",
+    "total_orden": 6423.91
+  },
+  {
+    "_id": 1027,
+    "id_cliente": 89,
+    "estado": "Devuelta",
+    "total_orden": 4322.04
+  },
+  {
+    "_id": 1028,
+    "id_cliente": 294,
+    "estado": "Cancelada",
+    "total_orden": 1215.58
+  },
+  {
+    "_id": 1029,
+    "id_cliente": 276,
+    "estado": "Cancelada",
+    "total_orden": 658.09
+  },
+  {
+    "_id": 1030,
+    "id_cliente": 91,
+    "estado": "Devuelta",
+    "total_orden": 6831.38
+  },
+  {
+    "_id": 1031,
+    "id_cliente": 61,
+    "estado": "Cancelada",
+    "total_orden": 4329.26
+  },
+  {
+    "_id": 1033,
+    "id_cliente": 58,
+    "estado": "Cancelada",
+    "total_orden": 5684.86
+  },
+  {
+    "_id": 1035,
+    "id_cliente": 92,
+    "estado": "Cancelada",
+    "total_orden": 3280.35
+  },
+  {
+    "_id": 1038,
+    "id_cliente": 33,
+    "estado": "Devuelta",
+    "total_orden": 6217.05
+  },
+  {
+    "_id": 1039,
+    "id_cliente": 39,
+    "estado": "Devuelta",
+    "total_orden": 5101.03
+  },
+  {
+    "_id": 1040,
+    "id_cliente": 193,
+    "estado": "Devuelta",
+    "total_orden": 5600.29
+  },
+  {
+    "_id": 1041,
+    "id_cliente": 153,
+    "estado": "Cancelada",
+    "total_orden": 6069.54
+  },
+  {
+    "_id": 1042,
+    "id_cliente": 255,
+    "estado": "Devuelta",
+    "total_orden": 1713.8
+  },
+  {
+    "_id": 1043,
+    "id_cliente": 237,
+    "estado": "Devuelta",
+    "total_orden": 5148.12
+  },
+  {
+    "_id": 1045,
+    "id_cliente": 72,
+    "estado": "Devuelta",
+    "total_orden": 1289.73
+  },
+  {
+    "_id": 1046,
+    "id_cliente": 114,
+    "estado": "Cancelada",
+    "total_orden": 6019.66
+  },
+  {
+    "_id": 1048,
+    "id_cliente": 207,
+    "estado": "Cancelada",
+    "total_orden": 623.98
+  },
+  {
+    "_id": 1049,
+    "id_cliente": 225,
+    "estado": "Devuelta",
+    "total_orden": 2784.37
+  },
+  {
+    "_id": 1050,
+    "id_cliente": 130,
+    "estado": "Cancelada",
+    "total_orden": 5435.3
+  },
+  {
+    "_id": 1051,
+    "id_cliente": 177,
+    "estado": "Devuelta",
+    "total_orden": 5751.47
+  },
+  {
+    "_id": 1052,
+    "id_cliente": 200,
+    "estado": "Devuelta",
+    "total_orden": 7758.98
+  },
+  {
+    "_id": 1053,
+    "id_cliente": 128,
+    "estado": "Cancelada",
+    "total_orden": 10003.46
+  },
+  {
+    "_id": 1054,
+    "id_cliente": 88,
+    "estado": "Cancelada",
+    "total_orden": 3672.22
+  },
+  {
+    "_id": 1055,
+    "id_cliente": 173,
+    "estado": "Cancelada",
+    "total_orden": 5789.55
+  },
+  {
+    "_id": 1056,
+    "id_cliente": 154,
+    "estado": "Devuelta",
+    "total_orden": 7640.91
+  },
+  {
+    "_id": 1057,
+    "id_cliente": 219,
+    "estado": "Devuelta",
+    "total_orden": 4040.67
+  },
+  {
+    "_id": 1060,
+    "id_cliente": 295,
+    "estado": "Cancelada",
+    "total_orden": 1597.1
+  },
+  {
+    "_id": 1061,
+    "id_cliente": 273,
+    "estado": "Devuelta",
+    "total_orden": 12119.11
+  },
+  {
+    "_id": 1063,
+    "id_cliente": 276,
+    "estado": "Cancelada",
+    "total_orden": 9628.92
+  },
+  {
+    "_id": 1065,
+    "id_cliente": 252,
+    "estado": "Devuelta",
+    "total_orden": 382.3
+  },
+  {
+    "_id": 1066,
+    "id_cliente": 296,
+    "estado": "Devuelta",
+    "total_orden": 6763.7
+  },
+  {
+    "_id": 1067,
+    "id_cliente": 203,
+    "estado": "Cancelada",
+    "total_orden": 6393.9
+  },
+  {
+    "_id": 1069,
+    "id_cliente": 176,
+    "estado": "Devuelta",
+    "total_orden": 2556.86
+  },
+  {
+    "_id": 1070,
+    "id_cliente": 124,
+    "estado": "Cancelada",
+    "total_orden": 7404.52
+  },
+  {
+    "_id": 1071,
+    "id_cliente": 149,
+    "estado": "Cancelada",
+    "total_orden": 9602.72
+  },
+  {
+    "_id": 1074,
+    "id_cliente": 295,
+    "estado": "Devuelta",
+    "total_orden": 7454.87
+  },
+  {
+    "_id": 1076,
+    "id_cliente": 184,
+    "estado": "Cancelada",
+    "total_orden": 7826.64
+  },
+  {
+    "_id": 1077,
+    "id_cliente": 179,
+    "estado": "Cancelada",
+    "total_orden": 5495.93
+  },
+  {
+    "_id": 1080,
+    "id_cliente": 52,
+    "estado": "Cancelada",
+    "total_orden": 5150.67
+  },
+  {
+    "_id": 1081,
+    "id_cliente": 78,
+    "estado": "Cancelada",
+    "total_orden": 5585.66
+  },
+  {
+    "_id": 1083,
+    "id_cliente": 62,
+    "estado": "Devuelta",
+    "total_orden": 4385.5
+  },
+  {
+    "_id": 1084,
+    "id_cliente": 151,
+    "estado": "Devuelta",
+    "total_orden": 207.12
+  },
+  {
+    "_id": 1085,
+    "id_cliente": 43,
+    "estado": "Cancelada",
+    "total_orden": 7200.12
+  },
+  {
+    "_id": 1087,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 6448.6
+  },
+  {
+    "_id": 1088,
+    "id_cliente": 138,
+    "estado": "Devuelta",
+    "total_orden": 6483.36
+  },
+  {
+    "_id": 1089,
+    "id_cliente": 271,
+    "estado": "Cancelada",
+    "total_orden": 4045.2
+  },
+  {
+    "_id": 1090,
+    "id_cliente": 61,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 1092,
+    "id_cliente": 291,
+    "estado": "Devuelta",
+    "total_orden": 495.36
+  },
+  {
+    "_id": 1095,
+    "id_cliente": 190,
+    "estado": "Devuelta",
+    "total_orden": 1275.72
+  },
+  {
+    "_id": 1096,
+    "id_cliente": 211,
+    "estado": "Devuelta",
+    "total_orden": 4696.24
+  },
+  {
+    "_id": 1097,
+    "id_cliente": 277,
+    "estado": "Cancelada",
+    "total_orden": 3938.92
+  },
+  {
+    "_id": 1098,
+    "id_cliente": 184,
+    "estado": "Devuelta",
+    "total_orden": 479.73
+  },
+  {
+    "_id": 1101,
+    "id_cliente": 46,
+    "estado": "Cancelada",
+    "total_orden": 2070.11
+  },
+  {
+    "_id": 1103,
+    "id_cliente": 105,
+    "estado": "Devuelta",
+    "total_orden": 2348.18
+  },
+  {
+    "_id": 1106,
+    "id_cliente": 65,
+    "estado": "Devuelta",
+    "total_orden": 5127.35
+  },
+  {
+    "_id": 1107,
+    "id_cliente": 295,
+    "estado": "Devuelta",
+    "total_orden": 3889.7
+  },
+  {
+    "_id": 1109,
+    "id_cliente": 215,
+    "estado": "Devuelta",
+    "total_orden": 3449.4
+  },
+  {
+    "_id": 1111,
+    "id_cliente": 26,
+    "estado": "Devuelta",
+    "total_orden": 5216.46
+  },
+  {
+    "_id": 1112,
+    "id_cliente": 199,
+    "estado": "Cancelada",
+    "total_orden": 1238.4
+  },
+  {
+    "_id": 1114,
+    "id_cliente": 2,
+    "estado": "Devuelta",
+    "total_orden": 631.96
+  },
+  {
+    "_id": 1117,
+    "id_cliente": 196,
+    "estado": "Devuelta",
+    "total_orden": 3419.2
+  },
+  {
+    "_id": 1118,
+    "id_cliente": 61,
+    "estado": "Devuelta",
+    "total_orden": 2202.41
+  },
+  {
+    "_id": 1122,
+    "id_cliente": 142,
+    "estado": "Devuelta",
+    "total_orden": 3412.96
+  },
+  {
+    "_id": 1123,
+    "id_cliente": 40,
+    "estado": "Devuelta",
+    "total_orden": 14288.02
+  },
+  {
+    "_id": 1124,
+    "id_cliente": 190,
+    "estado": "Devuelta",
+    "total_orden": 4748.52
+  },
+  {
+    "_id": 1126,
+    "id_cliente": 38,
+    "estado": "Devuelta",
+    "total_orden": 3367.47
+  },
+  {
+    "_id": 1127,
+    "id_cliente": 230,
+    "estado": "Devuelta",
+    "total_orden": 7835.68
+  },
+  {
+    "_id": 1128,
+    "id_cliente": 271,
+    "estado": "Cancelada",
+    "total_orden": 6371.71
+  },
+  {
+    "_id": 1129,
+    "id_cliente": 269,
+    "estado": "Devuelta",
+    "total_orden": 4368.3
+  },
+  {
+    "_id": 1130,
+    "id_cliente": 161,
+    "estado": "Cancelada",
+    "total_orden": 4122.45
+  },
+  {
+    "_id": 1131,
+    "id_cliente": 82,
+    "estado": "Cancelada",
+    "total_orden": 5244.72
+  },
+  {
+    "_id": 1132,
+    "id_cliente": 90,
+    "estado": "Devuelta",
+    "total_orden": 6284.01
+  },
+  {
+    "_id": 1133,
+    "id_cliente": 283,
+    "estado": "Cancelada",
+    "total_orden": 2392
+  },
+  {
+    "_id": 1134,
+    "id_cliente": 93,
+    "estado": "Cancelada",
+    "total_orden": 4233.98
+  },
+  {
+    "_id": 1135,
+    "id_cliente": 42,
+    "estado": "Devuelta",
+    "total_orden": 2501.9
+  },
+  {
+    "_id": 1138,
+    "id_cliente": 221,
+    "estado": "Devuelta",
+    "total_orden": 3340.11
+  },
+  {
+    "_id": 1139,
+    "id_cliente": 232,
+    "estado": "Cancelada",
+    "total_orden": 2527.84
+  },
+  {
+    "_id": 1140,
+    "id_cliente": 280,
+    "estado": "Cancelada",
+    "total_orden": 10525.35
+  },
+  {
+    "_id": 1142,
+    "id_cliente": 18,
+    "estado": "Cancelada",
+    "total_orden": 995.6
+  },
+  {
+    "_id": 1144,
+    "id_cliente": 171,
+    "estado": "Devuelta",
+    "total_orden": 5548.72
+  },
+  {
+    "_id": 1145,
+    "id_cliente": 8,
+    "estado": "Cancelada",
+    "total_orden": 9867.96
+  },
+  {
+    "_id": 1146,
+    "id_cliente": 78,
+    "estado": "Cancelada",
+    "total_orden": 34.52
+  },
+  {
+    "_id": 1147,
+    "id_cliente": 118,
+    "estado": "Cancelada",
+    "total_orden": 4214.82
+  },
+  {
+    "_id": 1148,
+    "id_cliente": 72,
+    "estado": "Cancelada",
+    "total_orden": 1616.64
+  },
+  {
+    "_id": 1149,
+    "id_cliente": 65,
+    "estado": "Cancelada",
+    "total_orden": 4228.47
+  },
+  {
+    "_id": 1151,
+    "id_cliente": 30,
+    "estado": "Devuelta",
+    "total_orden": 6810.96
+  },
+  {
+    "_id": 1153,
+    "id_cliente": 180,
+    "estado": "Cancelada",
+    "total_orden": 1427.17
+  },
+  {
+    "_id": 1154,
+    "id_cliente": 87,
+    "estado": "Devuelta",
+    "total_orden": 3674.41
+  },
+  {
+    "_id": 1156,
+    "id_cliente": 91,
+    "estado": "Devuelta",
+    "total_orden": 6067.62
+  },
+  {
+    "_id": 1157,
+    "id_cliente": 224,
+    "estado": "Devuelta",
+    "total_orden": 3247.2
+  },
+  {
+    "_id": 1158,
+    "id_cliente": 47,
+    "estado": "Cancelada",
+    "total_orden": 1802.13
+  },
+  {
+    "_id": 1159,
+    "id_cliente": 103,
+    "estado": "Devuelta",
+    "total_orden": 1841.12
+  },
+  {
+    "_id": 1160,
+    "id_cliente": 245,
+    "estado": "Devuelta",
+    "total_orden": 773.27
+  },
+  {
+    "_id": 1161,
+    "id_cliente": 226,
+    "estado": "Devuelta",
+    "total_orden": 2865.97
+  },
+  {
+    "_id": 1162,
+    "id_cliente": 87,
+    "estado": "Devuelta",
+    "total_orden": 9845.93
+  },
+  {
+    "_id": 1163,
+    "id_cliente": 265,
+    "estado": "Cancelada",
+    "total_orden": 1377.54
+  },
+  {
+    "_id": 1164,
+    "id_cliente": 138,
+    "estado": "Devuelta",
+    "total_orden": 2988.97
+  },
+  {
+    "_id": 1165,
+    "id_cliente": 109,
+    "estado": "Devuelta",
+    "total_orden": 4525.8
+  },
+  {
+    "_id": 1166,
+    "id_cliente": 35,
+    "estado": "Devuelta",
+    "total_orden": 13082.33
+  },
+  {
+    "_id": 1167,
+    "id_cliente": 121,
+    "estado": "Devuelta",
+    "total_orden": 5360.56
+  },
+  {
+    "_id": 1171,
+    "id_cliente": 96,
+    "estado": "Devuelta",
+    "total_orden": 9186.83
+  },
+  {
+    "_id": 1173,
+    "id_cliente": 45,
+    "estado": "Devuelta",
+    "total_orden": 159.66
+  },
+  {
+    "_id": 1175,
+    "id_cliente": 263,
+    "estado": "Cancelada",
+    "total_orden": 3708.9
+  },
+  {
+    "_id": 1176,
+    "id_cliente": 193,
+    "estado": "Cancelada",
+    "total_orden": 5216.88
+  },
+  {
+    "_id": 1178,
+    "id_cliente": 213,
+    "estado": "Cancelada",
+    "total_orden": 1252.56
+  },
+  {
+    "_id": 1179,
+    "id_cliente": 290,
+    "estado": "Cancelada",
+    "total_orden": 3380.44
+  },
+  {
+    "_id": 1180,
+    "id_cliente": 198,
+    "estado": "Devuelta",
+    "total_orden": 67.75
+  },
+  {
+    "_id": 1182,
+    "id_cliente": 42,
+    "estado": "Cancelada",
+    "total_orden": 3419.37
+  },
+  {
+    "_id": 1183,
+    "id_cliente": 137,
+    "estado": "Devuelta",
+    "total_orden": 2574.46
+  },
+  {
+    "_id": 1184,
+    "id_cliente": 273,
+    "estado": "Devuelta",
+    "total_orden": 5930.37
+  },
+  {
+    "_id": 1185,
+    "id_cliente": 102,
+    "estado": "Devuelta",
+    "total_orden": 6936.13
+  },
+  {
+    "_id": 1186,
+    "id_cliente": 26,
+    "estado": "Cancelada",
+    "total_orden": 3407.14
+  },
+  {
+    "_id": 1188,
+    "id_cliente": 191,
+    "estado": "Devuelta",
+    "total_orden": 7788.25
+  },
+  {
+    "_id": 1190,
+    "id_cliente": 241,
+    "estado": "Cancelada",
+    "total_orden": 7527.69
+  },
+  {
+    "_id": 1191,
+    "id_cliente": 249,
+    "estado": "Cancelada",
+    "total_orden": 5179.24
+  },
+  {
+    "_id": 1192,
+    "id_cliente": 270,
+    "estado": "Devuelta",
+    "total_orden": 168.16
+  },
+  {
+    "_id": 1194,
+    "id_cliente": 92,
+    "estado": "Cancelada",
+    "total_orden": 6379.34
+  },
+  {
+    "_id": 1195,
+    "id_cliente": 228,
+    "estado": "Devuelta",
+    "total_orden": 379.04
+  },
+  {
+    "_id": 1196,
+    "id_cliente": 242,
+    "estado": "Cancelada",
+    "total_orden": 2632.34
+  },
+  {
+    "_id": 1197,
+    "id_cliente": 177,
+    "estado": "Cancelada",
+    "total_orden": 3256.37
+  },
+  {
+    "_id": 1200,
+    "id_cliente": 174,
+    "estado": "Devuelta",
+    "total_orden": 2812.44
+  },
+  {
+    "_id": 1202,
+    "id_cliente": 194,
+    "estado": "Devuelta",
+    "total_orden": 3609.01
+  },
+  {
+    "_id": 1203,
+    "id_cliente": 4,
+    "estado": "Devuelta",
+    "total_orden": 6217.63
+  },
+  {
+    "_id": 1207,
+    "id_cliente": 70,
+    "estado": "Devuelta",
+    "total_orden": 11316.04
+  },
+  {
+    "_id": 1208,
+    "id_cliente": 69,
+    "estado": "Devuelta",
+    "total_orden": 7192.52
+  },
+  {
+    "_id": 1213,
+    "id_cliente": 154,
+    "estado": "Cancelada",
+    "total_orden": 5251.46
+  },
+  {
+    "_id": 1216,
+    "id_cliente": 84,
+    "estado": "Devuelta",
+    "total_orden": 4407.32
+  },
+  {
+    "_id": 1217,
+    "id_cliente": 97,
+    "estado": "Cancelada",
+    "total_orden": 2743.08
+  },
+  {
+    "_id": 1218,
+    "id_cliente": 165,
+    "estado": "Devuelta",
+    "total_orden": 2744.7
+  },
+  {
+    "_id": 1220,
+    "id_cliente": 105,
+    "estado": "Cancelada",
+    "total_orden": 4438.57
+  },
+  {
+    "_id": 1221,
+    "id_cliente": 156,
+    "estado": "Devuelta",
+    "total_orden": 4042.78
+  },
+  {
+    "_id": 1222,
+    "id_cliente": 216,
+    "estado": "Cancelada",
+    "total_orden": 1454.68
+  },
+  {
+    "_id": 1223,
+    "id_cliente": 183,
+    "estado": "Devuelta",
+    "total_orden": 9626.96
+  },
+  {
+    "_id": 1224,
+    "id_cliente": 260,
+    "estado": "Cancelada",
+    "total_orden": 4189.16
+  },
+  {
+    "_id": 1227,
+    "id_cliente": 33,
+    "estado": "Cancelada",
+    "total_orden": 1997.4
+  },
+  {
+    "_id": 1228,
+    "id_cliente": 131,
+    "estado": "Devuelta",
+    "total_orden": 15312.88
+  },
+  {
+    "_id": 1229,
+    "id_cliente": 228,
+    "estado": "Devuelta",
+    "total_orden": 7482.53
+  },
+  {
+    "_id": 1230,
+    "id_cliente": 166,
+    "estado": "Devuelta",
+    "total_orden": 3701.75
+  },
+  {
+    "_id": 1231,
+    "id_cliente": 150,
+    "estado": "Devuelta",
+    "total_orden": 4423.85
+  },
+  {
+    "_id": 1233,
+    "id_cliente": 232,
+    "estado": "Devuelta",
+    "total_orden": 1995.74
+  },
+  {
+    "_id": 1236,
+    "id_cliente": 222,
+    "estado": "Cancelada",
+    "total_orden": 712.68
+  },
+  {
+    "_id": 1237,
+    "id_cliente": 144,
+    "estado": "Devuelta",
+    "total_orden": 712.68
+  },
+  {
+    "_id": 1238,
+    "id_cliente": 273,
+    "estado": "Devuelta",
+    "total_orden": 2999.15
+  },
+  {
+    "_id": 1239,
+    "id_cliente": 82,
+    "estado": "Cancelada",
+    "total_orden": 2840.79
+  },
+  {
+    "_id": 1240,
+    "id_cliente": 144,
+    "estado": "Devuelta",
+    "total_orden": 1829.8
+  },
+  {
+    "_id": 1241,
+    "id_cliente": 110,
+    "estado": "Cancelada",
+    "total_orden": 6032.05
+  },
+  {
+    "_id": 1242,
+    "id_cliente": 121,
+    "estado": "Cancelada",
+    "total_orden": 746.7
+  },
+  {
+    "_id": 1243,
+    "id_cliente": 117,
+    "estado": "Cancelada",
+    "total_orden": 4325.57
+  },
+  {
+    "_id": 1244,
+    "id_cliente": 133,
+    "estado": "Devuelta",
+    "total_orden": 9079.95
+  },
+  {
+    "_id": 1245,
+    "id_cliente": 34,
+    "estado": "Cancelada",
+    "total_orden": 5847.66
+  },
+  {
+    "_id": 1247,
+    "id_cliente": 171,
+    "estado": "Cancelada",
+    "total_orden": 12221.83
+  },
+  {
+    "_id": 1248,
+    "id_cliente": 247,
+    "estado": "Cancelada",
+    "total_orden": 4045.2
+  },
+  {
+    "_id": 1249,
+    "id_cliente": 162,
+    "estado": "Devuelta",
+    "total_orden": 7783.49
+  },
+  {
+    "_id": 1250,
+    "id_cliente": 17,
+    "estado": "Cancelada",
+    "total_orden": 5733.94
+  },
+  {
+    "_id": 1252,
+    "id_cliente": 20,
+    "estado": "Devuelta",
+    "total_orden": 6225.93
+  },
+  {
+    "_id": 1256,
+    "id_cliente": 250,
+    "estado": "Cancelada",
+    "total_orden": 6322.48
+  },
+  {
+    "_id": 1258,
+    "id_cliente": 179,
+    "estado": "Cancelada",
+    "total_orden": 7167.72
+  },
+  {
+    "_id": 1259,
+    "id_cliente": 66,
+    "estado": "Cancelada",
+    "total_orden": 2644.32
+  },
+  {
+    "_id": 1260,
+    "id_cliente": 9,
+    "estado": "Devuelta",
+    "total_orden": 3121.31
+  },
+  {
+    "_id": 1261,
+    "id_cliente": 203,
+    "estado": "Devuelta",
+    "total_orden": 491.68
+  },
+  {
+    "_id": 1262,
+    "id_cliente": 291,
+    "estado": "Cancelada",
+    "total_orden": 4643.04
+  },
+  {
+    "_id": 1264,
+    "id_cliente": 118,
+    "estado": "Devuelta",
+    "total_orden": 2767.92
+  },
+  {
+    "_id": 1266,
+    "id_cliente": 110,
+    "estado": "Cancelada",
+    "total_orden": 6203.36
+  },
+  {
+    "_id": 1267,
+    "id_cliente": 106,
+    "estado": "Devuelta",
+    "total_orden": 4154.14
+  },
+  {
+    "_id": 1268,
+    "id_cliente": 234,
+    "estado": "Cancelada",
+    "total_orden": 2700.38
+  },
+  {
+    "_id": 1269,
+    "id_cliente": 135,
+    "estado": "Cancelada",
+    "total_orden": 454.92
+  },
+  {
+    "_id": 1270,
+    "id_cliente": 172,
+    "estado": "Devuelta",
+    "total_orden": 4443.8
+  },
+  {
+    "_id": 1271,
+    "id_cliente": 53,
+    "estado": "Devuelta",
+    "total_orden": 2722.79
+  },
+  {
+    "_id": 1274,
+    "id_cliente": 211,
+    "estado": "Devuelta",
+    "total_orden": 5530.31
+  },
+  {
+    "_id": 1276,
+    "id_cliente": 242,
+    "estado": "Devuelta",
+    "total_orden": 6430.89
+  },
+  {
+    "_id": 1277,
+    "id_cliente": 54,
+    "estado": "Devuelta",
+    "total_orden": 7291.33
+  },
+  {
+    "_id": 1279,
+    "id_cliente": 169,
+    "estado": "Devuelta",
+    "total_orden": 4319.73
+  },
+  {
+    "_id": 1280,
+    "id_cliente": 257,
+    "estado": "Devuelta",
+    "total_orden": 2051.14
+  },
+  {
+    "_id": 1283,
+    "id_cliente": 203,
+    "estado": "Cancelada",
+    "total_orden": 2866.27
+  },
+  {
+    "_id": 1284,
+    "id_cliente": 282,
+    "estado": "Devuelta",
+    "total_orden": 1093.12
+  },
+  {
+    "_id": 1285,
+    "id_cliente": 206,
+    "estado": "Cancelada",
+    "total_orden": 673
+  },
+  {
+    "_id": 1287,
+    "id_cliente": 279,
+    "estado": "Devuelta",
+    "total_orden": 758.2
+  },
+  {
+    "_id": 1288,
+    "id_cliente": 20,
+    "estado": "Cancelada",
+    "total_orden": 7463.16
+  },
+  {
+    "_id": 1292,
+    "id_cliente": 224,
+    "estado": "Devuelta",
+    "total_orden": 5503.56
+  },
+  {
+    "_id": 1293,
+    "id_cliente": 78,
+    "estado": "Devuelta",
+    "total_orden": 1994.92
+  },
+  {
+    "_id": 1294,
+    "id_cliente": 95,
+    "estado": "Devuelta",
+    "total_orden": 4619.53
+  },
+  {
+    "_id": 1295,
+    "id_cliente": 239,
+    "estado": "Cancelada",
+    "total_orden": 7738.81
+  },
+  {
+    "_id": 1297,
+    "id_cliente": 57,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 1298,
+    "id_cliente": 211,
+    "estado": "Cancelada",
+    "total_orden": 1332.57
+  },
+  {
+    "_id": 1302,
+    "id_cliente": 85,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 1305,
+    "id_cliente": 13,
+    "estado": "Devuelta",
+    "total_orden": 1861.72
+  },
+  {
+    "_id": 1309,
+    "id_cliente": 204,
+    "estado": "Devuelta",
+    "total_orden": 6245.16
+  },
+  {
+    "_id": 1310,
+    "id_cliente": 233,
+    "estado": "Devuelta",
+    "total_orden": 1930.16
+  },
+  {
+    "_id": 1311,
+    "id_cliente": 197,
+    "estado": "Cancelada",
+    "total_orden": 4277.62
+  },
+  {
+    "_id": 1312,
+    "id_cliente": 114,
+    "estado": "Cancelada",
+    "total_orden": 3969.4
+  },
+  {
+    "_id": 1313,
+    "id_cliente": 227,
+    "estado": "Devuelta",
+    "total_orden": 4604.65
+  },
+  {
+    "_id": 1314,
+    "id_cliente": 124,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 1316,
+    "id_cliente": 12,
+    "estado": "Cancelada",
+    "total_orden": 3103.33
+  },
+  {
+    "_id": 1317,
+    "id_cliente": 74,
+    "estado": "Devuelta",
+    "total_orden": 5331.21
+  },
+  {
+    "_id": 1318,
+    "id_cliente": 193,
+    "estado": "Cancelada",
+    "total_orden": 63.2
+  },
+  {
+    "_id": 1319,
+    "id_cliente": 54,
+    "estado": "Devuelta",
+    "total_orden": 5505.43
+  },
+  {
+    "_id": 1323,
+    "id_cliente": 246,
+    "estado": "Devuelta",
+    "total_orden": 2024.78
+  },
+  {
+    "_id": 1324,
+    "id_cliente": 202,
+    "estado": "Devuelta",
+    "total_orden": 276.16
+  },
+  {
+    "_id": 1325,
+    "id_cliente": 128,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 1326,
+    "id_cliente": 212,
+    "estado": "Cancelada",
+    "total_orden": 5627.15
+  },
+  {
+    "_id": 1328,
+    "id_cliente": 177,
+    "estado": "Cancelada",
+    "total_orden": 1010.4
+  },
+  {
+    "_id": 1329,
+    "id_cliente": 272,
+    "estado": "Devuelta",
+    "total_orden": 1691.9
+  },
+  {
+    "_id": 1330,
+    "id_cliente": 203,
+    "estado": "Cancelada",
+    "total_orden": 1868.2
+  },
+  {
+    "_id": 1331,
+    "id_cliente": 78,
+    "estado": "Cancelada",
+    "total_orden": 3856.64
+  },
+  {
+    "_id": 1332,
+    "id_cliente": 296,
+    "estado": "Cancelada",
+    "total_orden": 4529.44
+  },
+  {
+    "_id": 1334,
+    "id_cliente": 40,
+    "estado": "Devuelta",
+    "total_orden": 4921.1
+  },
+  {
+    "_id": 1336,
+    "id_cliente": 112,
+    "estado": "Devuelta",
+    "total_orden": 4729.82
+  },
+  {
+    "_id": 1337,
+    "id_cliente": 250,
+    "estado": "Devuelta",
+    "total_orden": 2785.12
+  },
+  {
+    "_id": 1340,
+    "id_cliente": 123,
+    "estado": "Cancelada",
+    "total_orden": 6103.56
+  },
+  {
+    "_id": 1341,
+    "id_cliente": 35,
+    "estado": "Cancelada",
+    "total_orden": 11428.7
+  },
+  {
+    "_id": 1342,
+    "id_cliente": 36,
+    "estado": "Cancelada",
+    "total_orden": 1947.52
+  },
+  {
+    "_id": 1343,
+    "id_cliente": 98,
+    "estado": "Cancelada",
+    "total_orden": 10288.81
+  },
+  {
+    "_id": 1344,
+    "id_cliente": 247,
+    "estado": "Devuelta",
+    "total_orden": 914.9
+  },
+  {
+    "_id": 1345,
+    "id_cliente": 143,
+    "estado": "Devuelta",
+    "total_orden": 1459.52
+  },
+  {
+    "_id": 1346,
+    "id_cliente": 49,
+    "estado": "Devuelta",
+    "total_orden": 1927.62
+  },
+  {
+    "_id": 1348,
+    "id_cliente": 71,
+    "estado": "Cancelada",
+    "total_orden": 4659.86
+  },
+  {
+    "_id": 1350,
+    "id_cliente": 285,
+    "estado": "Devuelta",
+    "total_orden": 6249.68
+  },
+  {
+    "_id": 1351,
+    "id_cliente": 259,
+    "estado": "Devuelta",
+    "total_orden": 1513.47
+  },
+  {
+    "_id": 1352,
+    "id_cliente": 266,
+    "estado": "Devuelta",
+    "total_orden": 5068.45
+  },
+  {
+    "_id": 1353,
+    "id_cliente": 144,
+    "estado": "Devuelta",
+    "total_orden": 920.56
+  },
+  {
+    "_id": 1356,
+    "id_cliente": 43,
+    "estado": "Cancelada",
+    "total_orden": 5578.97
+  },
+  {
+    "_id": 1358,
+    "id_cliente": 209,
+    "estado": "Cancelada",
+    "total_orden": 8208.11
+  },
+  {
+    "_id": 1359,
+    "id_cliente": 184,
+    "estado": "Cancelada",
+    "total_orden": 9305.54
+  },
+  {
+    "_id": 1361,
+    "id_cliente": 195,
+    "estado": "Cancelada",
+    "total_orden": 7958.62
+  },
+  {
+    "_id": 1366,
+    "id_cliente": 189,
+    "estado": "Devuelta",
+    "total_orden": 9734.79
+  },
+  {
+    "_id": 1368,
+    "id_cliente": 236,
+    "estado": "Cancelada",
+    "total_orden": 3544.6
+  },
+  {
+    "_id": 1369,
+    "id_cliente": 221,
+    "estado": "Devuelta",
+    "total_orden": 252.24
+  },
+  {
+    "_id": 1370,
+    "id_cliente": 273,
+    "estado": "Devuelta",
+    "total_orden": 6651.59
+  },
+  {
+    "_id": 1371,
+    "id_cliente": 177,
+    "estado": "Cancelada",
+    "total_orden": 947.94
+  },
+  {
+    "_id": 1372,
+    "id_cliente": 20,
+    "estado": "Cancelada",
+    "total_orden": 4362.12
+  },
+  {
+    "_id": 1373,
+    "id_cliente": 72,
+    "estado": "Devuelta",
+    "total_orden": 7840.94
+  },
+  {
+    "_id": 1375,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 5044.4
+  },
+  {
+    "_id": 1378,
+    "id_cliente": 173,
+    "estado": "Cancelada",
+    "total_orden": 4708.23
+  },
+  {
+    "_id": 1379,
+    "id_cliente": 111,
+    "estado": "Cancelada",
+    "total_orden": 3137.37
+  },
+  {
+    "_id": 1380,
+    "id_cliente": 24,
+    "estado": "Cancelada",
+    "total_orden": 4107.32
+  },
+  {
+    "_id": 1382,
+    "id_cliente": 44,
+    "estado": "Cancelada",
+    "total_orden": 5434.31
+  },
+  {
+    "_id": 1383,
+    "id_cliente": 83,
+    "estado": "Devuelta",
+    "total_orden": 3758.64
+  },
+  {
+    "_id": 1384,
+    "id_cliente": 282,
+    "estado": "Cancelada",
+    "total_orden": 1266
+  },
+  {
+    "_id": 1385,
+    "id_cliente": 227,
+    "estado": "Devuelta",
+    "total_orden": null
+  },
+  {
+    "_id": 1387,
+    "id_cliente": 25,
+    "estado": "Cancelada",
+    "total_orden": 5833
+  },
+  {
+    "_id": 1389,
+    "id_cliente": 40,
+    "estado": "Cancelada",
+    "total_orden": 834.08
+  },
+  {
+    "_id": 1390,
+    "id_cliente": 7,
+    "estado": "Cancelada",
+    "total_orden": 2506.11
+  },
+  {
+    "_id": 1391,
+    "id_cliente": 15,
+    "estado": "Cancelada",
+    "total_orden": 717.17
+  },
+  {
+    "_id": 1392,
+    "id_cliente": 156,
+    "estado": "Devuelta",
+    "total_orden": 1972.77
+  },
+  {
+    "_id": 1393,
+    "id_cliente": 225,
+    "estado": "Cancelada",
+    "total_orden": 2381.6
+  },
+  {
+    "_id": 1395,
+    "id_cliente": 72,
+    "estado": "Cancelada",
+    "total_orden": 1973.95
+  },
+  {
+    "_id": 1396,
+    "id_cliente": 112,
+    "estado": "Cancelada",
+    "total_orden": 4738.35
+  },
+  {
+    "_id": 1397,
+    "id_cliente": 14,
+    "estado": "Devuelta",
+    "total_orden": 8576.82
+  },
+  {
+    "_id": 1400,
+    "id_cliente": 246,
+    "estado": "Devuelta",
+    "total_orden": 4344.34
+  },
+  {
+    "_id": 1403,
+    "id_cliente": 46,
+    "estado": "Cancelada",
+    "total_orden": 1258.52
+  },
+  {
+    "_id": 1404,
+    "id_cliente": 253,
+    "estado": "Cancelada",
+    "total_orden": 1644.59
+  },
+  {
+    "_id": 1405,
+    "id_cliente": 19,
+    "estado": "Cancelada",
+    "total_orden": 4441.32
+  },
+  {
+    "_id": 1406,
+    "id_cliente": 121,
+    "estado": "Cancelada",
+    "total_orden": 3275.14
+  },
+  {
+    "_id": 1407,
+    "id_cliente": 35,
+    "estado": "Devuelta",
+    "total_orden": 1938.72
+  },
+  {
+    "_id": 1408,
+    "id_cliente": 293,
+    "estado": "Devuelta",
+    "total_orden": 14091.16
+  },
+  {
+    "_id": 1410,
+    "id_cliente": 48,
+    "estado": "Cancelada",
+    "total_orden": 3241.84
+  },
+  {
+    "_id": 1413,
+    "id_cliente": 139,
+    "estado": "Cancelada",
+    "total_orden": 676.74
+  },
+  {
+    "_id": 1417,
+    "id_cliente": 276,
+    "estado": "Cancelada",
+    "total_orden": 4789.1
+  },
+  {
+    "_id": 1418,
+    "id_cliente": 154,
+    "estado": "Cancelada",
+    "total_orden": 2958.58
+  },
+  {
+    "_id": 1419,
+    "id_cliente": 186,
+    "estado": "Devuelta",
+    "total_orden": 3888.25
+  },
+  {
+    "_id": 1420,
+    "id_cliente": 268,
+    "estado": "Cancelada",
+    "total_orden": 3338.51
+  },
+  {
+    "_id": 1422,
+    "id_cliente": 221,
+    "estado": "Cancelada",
+    "total_orden": 4378.42
+  },
+  {
+    "_id": 1423,
+    "id_cliente": 230,
+    "estado": "Devuelta",
+    "total_orden": 8569.83
+  },
+  {
+    "_id": 1424,
+    "id_cliente": 107,
+    "estado": "Cancelada",
+    "total_orden": 1382.4
+  },
+  {
+    "_id": 1426,
+    "id_cliente": 275,
+    "estado": "Devuelta",
+    "total_orden": 2117.88
+  },
+  {
+    "_id": 1431,
+    "id_cliente": 199,
+    "estado": "Devuelta",
+    "total_orden": 8076.99
+  },
+  {
+    "_id": 1432,
+    "id_cliente": 182,
+    "estado": "Cancelada",
+    "total_orden": 3748.35
+  },
+  {
+    "_id": 1433,
+    "id_cliente": 246,
+    "estado": "Devuelta",
+    "total_orden": 4894.2
+  },
+  {
+    "_id": 1434,
+    "id_cliente": 24,
+    "estado": "Cancelada",
+    "total_orden": 4438.57
+  },
+  {
+    "_id": 1437,
+    "id_cliente": 211,
+    "estado": "Cancelada",
+    "total_orden": 7917.82
+  },
+  {
+    "_id": 1438,
+    "id_cliente": 96,
+    "estado": "Devuelta",
+    "total_orden": 3709.49
+  },
+  {
+    "_id": 1439,
+    "id_cliente": 125,
+    "estado": "Cancelada",
+    "total_orden": 9267.48
+  },
+  {
+    "_id": 1440,
+    "id_cliente": 43,
+    "estado": "Cancelada",
+    "total_orden": 5822.83
+  },
+  {
+    "_id": 1442,
+    "id_cliente": 268,
+    "estado": "Cancelada",
+    "total_orden": 6102.05
+  },
+  {
+    "_id": 1444,
+    "id_cliente": 81,
+    "estado": "Cancelada",
+    "total_orden": 1984.88
+  },
+  {
+    "_id": 1445,
+    "id_cliente": 152,
+    "estado": "Devuelta",
+    "total_orden": 2278.62
+  },
+  {
+    "_id": 1446,
+    "id_cliente": 20,
+    "estado": "Devuelta",
+    "total_orden": 2639.63
+  },
+  {
+    "_id": 1449,
+    "id_cliente": 256,
+    "estado": "Devuelta",
+    "total_orden": 7975.3
+  },
+  {
+    "_id": 1450,
+    "id_cliente": 68,
+    "estado": "Devuelta",
+    "total_orden": 2239.65
+  },
+  {
+    "_id": 1452,
+    "id_cliente": 263,
+    "estado": "Cancelada",
+    "total_orden": 321.27
+  },
+  {
+    "_id": 1453,
+    "id_cliente": 215,
+    "estado": "Devuelta",
+    "total_orden": 9158.01
+  },
+  {
+    "_id": 1455,
+    "id_cliente": 12,
+    "estado": "Cancelada",
+    "total_orden": 1843.2
+  },
+  {
+    "_id": 1457,
+    "id_cliente": 126,
+    "estado": "Cancelada",
+    "total_orden": 2673.47
+  },
+  {
+    "_id": 1458,
+    "id_cliente": 114,
+    "estado": "Cancelada",
+    "total_orden": 15456.96
+  },
+  {
+    "_id": 1460,
+    "id_cliente": 217,
+    "estado": "Cancelada",
+    "total_orden": 7742.62
+  },
+  {
+    "_id": 1461,
+    "id_cliente": 177,
+    "estado": "Devuelta",
+    "total_orden": 4708.11
+  },
+  {
+    "_id": 1462,
+    "id_cliente": 166,
+    "estado": "Cancelada",
+    "total_orden": 6710.73
+  },
+  {
+    "_id": 1465,
+    "id_cliente": 105,
+    "estado": "Cancelada",
+    "total_orden": 2040.08
+  },
+  {
+    "_id": 1466,
+    "id_cliente": 168,
+    "estado": "Devuelta",
+    "total_orden": 7925.98
+  },
+  {
+    "_id": 1467,
+    "id_cliente": 272,
+    "estado": "Devuelta",
+    "total_orden": 999.58
+  },
+  {
+    "_id": 1469,
+    "id_cliente": 137,
+    "estado": "Devuelta",
+    "total_orden": 5377.16
+  },
+  {
+    "_id": 1470,
+    "id_cliente": 158,
+    "estado": "Devuelta",
+    "total_orden": 9018.12
+  },
+  {
+    "_id": 1471,
+    "id_cliente": 19,
+    "estado": "Devuelta",
+    "total_orden": 3717.04
+  },
+  {
+    "_id": 1472,
+    "id_cliente": 289,
+    "estado": "Cancelada",
+    "total_orden": 6558.42
+  },
+  {
+    "_id": 1473,
+    "id_cliente": 237,
+    "estado": "Devuelta",
+    "total_orden": 5715.9
+  },
+  {
+    "_id": 1474,
+    "id_cliente": 250,
+    "estado": "Devuelta",
+    "total_orden": 7938.96
+  },
+  {
+    "_id": 1475,
+    "id_cliente": 177,
+    "estado": "Cancelada",
+    "total_orden": 6562.6
+  },
+  {
+    "_id": 1477,
+    "id_cliente": 146,
+    "estado": "Devuelta",
+    "total_orden": 1682.5
+  },
+  {
+    "_id": 1479,
+    "id_cliente": 187,
+    "estado": "Cancelada",
+    "total_orden": 5636.8
+  },
+  {
+    "_id": 1481,
+    "id_cliente": 159,
+    "estado": "Cancelada",
+    "total_orden": 4541.57
+  },
+  {
+    "_id": 1483,
+    "id_cliente": 242,
+    "estado": "Cancelada",
+    "total_orden": 5552.62
+  },
+  {
+    "_id": 1484,
+    "id_cliente": 300,
+    "estado": "Cancelada",
+    "total_orden": 9522.9
+  },
+  {
+    "_id": 1485,
+    "id_cliente": 273,
+    "estado": "Devuelta",
+    "total_orden": 3384.79
+  },
+  {
+    "_id": 1486,
+    "id_cliente": 155,
+    "estado": "Devuelta",
+    "total_orden": 4335.58
+  },
+  {
+    "_id": 1488,
+    "id_cliente": 248,
+    "estado": "Devuelta",
+    "total_orden": 3351.25
+  },
+  {
+    "_id": 1489,
+    "id_cliente": 154,
+    "estado": "Devuelta",
+    "total_orden": 4415.8
+  },
+  {
+    "_id": 1490,
+    "id_cliente": 43,
+    "estado": "Devuelta",
+    "total_orden": 11610.4
+  },
+  {
+    "_id": 1492,
+    "id_cliente": 293,
+    "estado": "Cancelada",
+    "total_orden": 4363.75
+  },
+  {
+    "_id": 1493,
+    "id_cliente": 43,
+    "estado": "Devuelta",
+    "total_orden": 313.75
+  },
+  {
+    "_id": 1495,
+    "id_cliente": 299,
+    "estado": "Cancelada",
+    "total_orden": null
+  },
+  {
+    "_id": 1496,
+    "id_cliente": 48,
+    "estado": "Cancelada",
+    "total_orden": 2213.84
+  },
+  {
+    "_id": 1497,
+    "id_cliente": 224,
+    "estado": "Devuelta",
+    "total_orden": 3673.72
+  },
+  {
+    "_id": 1498,
+    "id_cliente": 216,
+    "estado": "Cancelada",
+    "total_orden": 5382.39
+  }
+]

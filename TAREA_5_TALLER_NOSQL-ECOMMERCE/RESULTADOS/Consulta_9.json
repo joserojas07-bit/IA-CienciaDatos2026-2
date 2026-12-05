@@ -1,0 +1,1166 @@
+[
+  {
+    "_id": 1,
+    "nombre": "Allison Hill",
+    "email": "donaldgarcia@example.net",
+    "ciudad": null,
+    "segmento": "Retail",
+    "fecha_registro": "2000-02-01T00:00:00.000Z",
+    "direccion": {
+      "pais": "Cuba",
+      "depto": "Iowa"
+    }
+  },
+  {
+    "_id": 3,
+    "nombre": "Phillip Garcia",
+    "email": "wdavis@example.net",
+    "ciudad": "Lindsaymouth",
+    "segmento": "Wholesale",
+    "fecha_registro": "2015-02-22T00:00:00.000Z",
+    "direccion": {
+      "pais": "British Virgin Islands",
+      "depto": "Missouri"
+    }
+  },
+  {
+    "_id": 4,
+    "nombre": "Edward Fuller",
+    "email": "barbara10@example.net",
+    "ciudad": "Port Keith",
+    "segmento": "Retail",
+    "fecha_registro": "1999-08-12T00:00:00.000Z",
+    "direccion": {
+      "pais": "Timor-Leste",
+      "depto": "Iowa"
+    }
+  },
+  {
+    "_id": 5,
+    "nombre": "Jamie Chavez",
+    "email": "francisco53@example.net",
+    "ciudad": null,
+    "segmento": "Retail",
+    "fecha_registro": "2017-08-16T00:00:00.000Z",
+    "direccion": {
+      "pais": "North Macedonia",
+      "depto": "Hawaii"
+    }
+  },
+  {
+    "_id": 6,
+    "nombre": "Danielle Ford",
+    "email": "veronica83@example.net",
+    "ciudad": "Meganton",
+    "segmento": "Wholesale",
+    "fecha_registro": "2004-09-09T00:00:00.000Z",
+    "direccion": {
+      "pais": "Swaziland",
+      "depto": "Arizona"
+    }
+  },
+  {
+    "_id": 7,
+    "nombre": "Jennifer Jones",
+    "email": "jason76@example.net",
+    "ciudad": "Thomasberg",
+    "segmento": "Retail",
+    "fecha_registro": "2005-04-15T00:00:00.000Z",
+    "direccion": {
+      "pais": "Samoa",
+      "depto": "Oklahoma"
+    }
+  },
+  {
+    "_id": 8,
+    "nombre": "Nicole Patterson",
+    "email": "icox@example.net",
+    "ciudad": "Daviston",
+    "segmento": "VIP",
+    "fecha_registro": "2026-03-13T00:00:00.000Z",
+    "direccion": {
+      "pais": "Bouvet Island (Bouvetoya)",
+      "depto": "Georgia"
+    }
+  },
+  {
+    "_id": 11,
+    "nombre": "Ashley Garrett",
+    "email": "ericfarmer@example.net",
+    "ciudad": "New Mariotown",
+    "segmento": "Wholesale",
+    "fecha_registro": "2000-09-14T00:00:00.000Z",
+    "direccion": {
+      "pais": "Vanuatu",
+      "depto": "Mississippi"
+    }
+  },
+  {
+    "_id": 18,
+    "nombre": "Joel Baxter",
+    "email": "ramosmichelle@example.net",
+    "ciudad": "North Deniseside",
+    "segmento": "Retail",
+    "fecha_registro": "2025-05-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "American Samoa",
+      "depto": "Colorado"
+    }
+  },
+  {
+    "_id": 22,
+    "nombre": "Kristopher Harvey",
+    "email": "ksandoval@example.net",
+    "ciudad": null,
+    "segmento": "Retail",
+    "fecha_registro": "2019-09-08T00:00:00.000Z",
+    "direccion": {
+      "pais": "Saint Barthelemy",
+      "depto": "Massachusetts"
+    }
+  },
+  {
+    "_id": 25,
+    "nombre": "Steve Newton",
+    "email": "josephjacobs@example.net",
+    "ciudad": "Jamesview",
+    "segmento": "Retail",
+    "fecha_registro": "2014-02-04T00:00:00.000Z",
+    "direccion": {
+      "pais": "Liechtenstein",
+      "depto": "Kentucky"
+    }
+  },
+  {
+    "_id": 29,
+    "nombre": "Cynthia Martin",
+    "email": "nicolejohnson@example.net",
+    "ciudad": "Kimberlychester",
+    "segmento": "Online",
+    "fecha_registro": "2024-03-11T00:00:00.000Z",
+    "direccion": {
+      "pais": "Paraguay",
+      "depto": "West Virginia"
+    }
+  },
+  {
+    "_id": 33,
+    "nombre": "Steven Lee",
+    "email": "fletcheraaron@example.net",
+    "ciudad": "West Ryan",
+    "segmento": "VIP",
+    "fecha_registro": "2019-07-01T00:00:00.000Z",
+    "direccion": {
+      "pais": "Uruguay",
+      "depto": "Michigan"
+    }
+  },
+  {
+    "_id": 36,
+    "nombre": "Jeremy Lewis",
+    "email": "yleon@example.net",
+    "ciudad": "Lake Christopher",
+    "segmento": "Retail",
+    "fecha_registro": "2014-06-08T00:00:00.000Z",
+    "direccion": {
+      "pais": "Panama",
+      "depto": "South Dakota"
+    }
+  },
+  {
+    "_id": 39,
+    "nombre": "Stacey Osborne",
+    "email": "gregoryrubio@example.net",
+    "ciudad": "Williamsbury",
+    "segmento": "Online",
+    "fecha_registro": "2025-10-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "British Virgin Islands",
+      "depto": "New Jersey"
+    }
+  },
+  {
+    "_id": 40,
+    "nombre": "John Schmidt",
+    "email": "stephanie79@example.net",
+    "ciudad": "Rivasside",
+    "segmento": "VIP",
+    "fecha_registro": "2012-01-26T00:00:00.000Z",
+    "direccion": {
+      "pais": "Ukraine",
+      "depto": "Hawaii"
+    }
+  },
+  {
+    "_id": 41,
+    "nombre": "Karen Green",
+    "email": "maryramirez@example.net",
+    "ciudad": "Simsview",
+    "segmento": "VIP",
+    "fecha_registro": "2011-11-12T00:00:00.000Z",
+    "direccion": {
+      "pais": "Belarus",
+      "depto": "Virginia"
+    }
+  },
+  {
+    "_id": 42,
+    "nombre": "Devon Flores",
+    "email": "taylorjesse@example.net",
+    "ciudad": "Lake Jason",
+    "segmento": "Wholesale",
+    "fecha_registro": "2011-01-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "Ireland",
+      "depto": "Michigan"
+    }
+  },
+  {
+    "_id": 43,
+    "nombre": "Jennifer Clark",
+    "email": "xprice@example.net",
+    "ciudad": "Port Nicoleshire",
+    "segmento": "Online",
+    "fecha_registro": "2009-11-03T00:00:00.000Z",
+    "direccion": {
+      "pais": "Lesotho",
+      "depto": "Alabama"
+    }
+  },
+  {
+    "_id": 44,
+    "nombre": "Elizabeth Price",
+    "email": "vmedina@example.net",
+    "ciudad": "South Jeffrey",
+    "segmento": "VIP",
+    "fecha_registro": "2011-09-23T00:00:00.000Z",
+    "direccion": {
+      "pais": "Libyan Arab Jamahiriya",
+      "depto": "Alaska"
+    }
+  },
+  {
+    "_id": 45,
+    "nombre": "Michael Yates",
+    "email": "marycalhoun@example.net",
+    "ciudad": "South Brittanytown",
+    "segmento": "VIP",
+    "fecha_registro": "1999-10-03T00:00:00.000Z",
+    "direccion": {
+      "pais": "Norway",
+      "depto": "Nevada"
+    }
+  },
+  {
+    "_id": 47,
+    "nombre": "Bradley Smith",
+    "email": "cookemichael@example.net",
+    "ciudad": "Port Susanton",
+    "segmento": "Retail",
+    "fecha_registro": "2022-07-24T00:00:00.000Z",
+    "direccion": {
+      "pais": "Antarctica (the territory South of 60 deg S)",
+      "depto": "Kansas"
+    }
+  },
+  {
+    "_id": 50,
+    "nombre": "Kevin Rivas",
+    "email": "curtisbarton@example.net",
+    "ciudad": "Port Tonyaton",
+    "segmento": "VIP",
+    "fecha_registro": "2008-09-16T00:00:00.000Z",
+    "direccion": {
+      "pais": "Martinique",
+      "depto": "Nevada"
+    }
+  },
+  {
+    "_id": 52,
+    "nombre": "Joseph Santos",
+    "email": "umarshall@example.net",
+    "ciudad": "Marcusbury",
+    "segmento": "VIP",
+    "fecha_registro": "2025-02-28T00:00:00.000Z",
+    "direccion": {
+      "pais": "Vietnam",
+      "depto": "Colorado"
+    }
+  },
+  {
+    "_id": 55,
+    "nombre": "Joan Smith",
+    "email": "jeffrey34@example.net",
+    "ciudad": "Thomashaven",
+    "segmento": "Online",
+    "fecha_registro": "2008-08-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "Jamaica",
+      "depto": "West Virginia"
+    }
+  },
+  {
+    "_id": 62,
+    "nombre": "Michael Harrison",
+    "email": "halljasmine@example.net",
+    "ciudad": "Jonesbury",
+    "segmento": "Online",
+    "fecha_registro": "2005-11-24T00:00:00.000Z",
+    "direccion": {
+      "pais": "Solomon Islands",
+      "depto": "South Dakota"
+    }
+  },
+  {
+    "_id": 65,
+    "nombre": "Jeffrey Morris",
+    "email": "anthony39@example.net",
+    "ciudad": "Port Emilyview",
+    "segmento": "Retail",
+    "fecha_registro": "2016-07-03T00:00:00.000Z",
+    "direccion": {
+      "pais": "Armenia",
+      "depto": "Wisconsin"
+    }
+  },
+  {
+    "_id": 66,
+    "nombre": "Julie Pearson",
+    "email": "howard96@example.net",
+    "ciudad": null,
+    "segmento": "VIP",
+    "fecha_registro": "2008-09-26T00:00:00.000Z",
+    "direccion": {
+      "pais": "Ireland",
+      "depto": "Michigan"
+    }
+  },
+  {
+    "_id": 67,
+    "nombre": "Brian Martin",
+    "email": "ssteele@example.net",
+    "ciudad": "Cervantesside",
+    "segmento": "Online",
+    "fecha_registro": "1998-02-23T00:00:00.000Z",
+    "direccion": {
+      "pais": "Korea",
+      "depto": "Colorado"
+    }
+  },
+  {
+    "_id": 68,
+    "nombre": "Frank Cordova",
+    "email": "ahancock@example.net",
+    "ciudad": "Gutierrezborough",
+    "segmento": "Online",
+    "fecha_registro": "2014-07-15T00:00:00.000Z",
+    "direccion": {
+      "pais": "Guyana",
+      "depto": "South Carolina"
+    }
+  },
+  {
+    "_id": 72,
+    "nombre": "Sharon Hill",
+    "email": "ymorgan@example.net",
+    "ciudad": "Loriport",
+    "segmento": "Wholesale",
+    "fecha_registro": "2021-08-08T00:00:00.000Z",
+    "direccion": {
+      "pais": "French Southern Territories",
+      "depto": "Pennsylvania"
+    }
+  },
+  {
+    "_id": 76,
+    "nombre": "Deborah Hanson",
+    "email": "vsantos@example.net",
+    "ciudad": "Finleyfort",
+    "segmento": "Wholesale",
+    "fecha_registro": "2026-07-31T00:00:00.000Z",
+    "direccion": {
+      "pais": "Mauritius",
+      "depto": "Arizona"
+    }
+  },
+  {
+    "_id": 78,
+    "nombre": "Elaine Brooks",
+    "email": "johnjenkins@example.net",
+    "ciudad": "East Gregory",
+    "segmento": "Online",
+    "fecha_registro": "2017-08-20T00:00:00.000Z",
+    "direccion": {
+      "pais": "Trinidad and Tobago",
+      "depto": "Missouri"
+    }
+  },
+  {
+    "_id": 82,
+    "nombre": "Heather Fields",
+    "email": "erica21@example.net",
+    "ciudad": "West Kristinaton",
+    "segmento": "Wholesale",
+    "fecha_registro": "2016-08-13T00:00:00.000Z",
+    "direccion": {
+      "pais": "Haiti",
+      "depto": "Washington"
+    }
+  },
+  {
+    "_id": 83,
+    "nombre": "Theodore Murphy",
+    "email": "ithompson@example.net",
+    "ciudad": "Alyssaview",
+    "segmento": "Retail",
+    "fecha_registro": "2025-02-25T00:00:00.000Z",
+    "direccion": {
+      "pais": "Chad",
+      "depto": "Kentucky"
+    }
+  },
+  {
+    "_id": 89,
+    "nombre": "Jeremy Young",
+    "email": "cory58@example.net",
+    "ciudad": "Bruceview",
+    "segmento": "VIP",
+    "fecha_registro": "2003-05-10T00:00:00.000Z",
+    "direccion": {
+      "pais": "British Virgin Islands",
+      "depto": "New Jersey"
+    }
+  },
+  {
+    "_id": 93,
+    "nombre": "Richard Palmer",
+    "email": "hayesjeffrey@example.net",
+    "ciudad": "Lake Kristahaven",
+    "segmento": "VIP",
+    "fecha_registro": "2007-02-28T00:00:00.000Z",
+    "direccion": {
+      "pais": "Kuwait",
+      "depto": "Tennessee"
+    }
+  },
+  {
+    "_id": 100,
+    "nombre": "Lisa Day",
+    "email": "lynchdiane@example.net",
+    "ciudad": "Anthonyview",
+    "segmento": "Online",
+    "fecha_registro": "2020-10-21T00:00:00.000Z",
+    "direccion": {
+      "pais": "Serbia",
+      "depto": "Maryland"
+    }
+  },
+  {
+    "_id": 102,
+    "nombre": "Jacob Griffith",
+    "email": "wareeric@example.net",
+    "ciudad": "Lake Christophermouth",
+    "segmento": "Retail",
+    "fecha_registro": "2019-06-03T00:00:00.000Z",
+    "direccion": {
+      "pais": "Jamaica",
+      "depto": "New York"
+    }
+  },
+  {
+    "_id": 103,
+    "nombre": "Jennifer Lewis",
+    "email": "reeddaniel@example.net",
+    "ciudad": "Roseport",
+    "segmento": "Retail",
+    "fecha_registro": "1998-06-11T00:00:00.000Z",
+    "direccion": {
+      "pais": "Cyprus",
+      "depto": "Montana"
+    }
+  },
+  {
+    "_id": 109,
+    "nombre": "Angela Bean",
+    "email": "kmarshall@example.net",
+    "ciudad": "Maldonadoshire",
+    "segmento": "VIP",
+    "fecha_registro": "2018-10-10T00:00:00.000Z",
+    "direccion": {
+      "pais": "North Macedonia",
+      "depto": "South Carolina"
+    }
+  },
+  {
+    "_id": 110,
+    "nombre": "Wesley Stewart",
+    "email": "cjones@example.net",
+    "ciudad": "Laurashire",
+    "segmento": "VIP",
+    "fecha_registro": "1998-10-23T00:00:00.000Z",
+    "direccion": {
+      "pais": "Guinea",
+      "depto": "North Carolina"
+    }
+  },
+  {
+    "_id": 111,
+    "nombre": "Joel Johnson",
+    "email": "marie11@example.net",
+    "ciudad": "Fordside",
+    "segmento": "Online",
+    "fecha_registro": "2023-11-03T00:00:00.000Z",
+    "direccion": {
+      "pais": "Saint Vincent and the Grenadines",
+      "depto": "Arizona"
+    }
+  },
+  {
+    "_id": 114,
+    "nombre": "Kyle Mccormick",
+    "email": "cameron18@example.net",
+    "ciudad": "Mitchellberg",
+    "segmento": "Retail",
+    "fecha_registro": "2008-03-28T00:00:00.000Z",
+    "direccion": {
+      "pais": "Belgium",
+      "depto": "Pennsylvania"
+    }
+  },
+  {
+    "_id": 117,
+    "nombre": "Mr. Chad Jones",
+    "email": "romeroamber@example.net",
+    "ciudad": "Lake Matthewberg",
+    "segmento": "Retail",
+    "fecha_registro": "2017-03-21T00:00:00.000Z",
+    "direccion": {
+      "pais": "Honduras",
+      "depto": "Georgia"
+    }
+  },
+  {
+    "_id": 126,
+    "nombre": "Kimberly Hartman",
+    "email": "myerstheodore@example.net",
+    "ciudad": "Zavalaview",
+    "segmento": "VIP",
+    "fecha_registro": "2022-04-29T00:00:00.000Z",
+    "direccion": {
+      "pais": "Andorra",
+      "depto": "Minnesota"
+    }
+  },
+  {
+    "_id": 132,
+    "nombre": "Lance Simmons",
+    "email": "cbell@example.net",
+    "ciudad": "Christinachester",
+    "segmento": "Retail",
+    "fecha_registro": "2006-03-29T00:00:00.000Z",
+    "direccion": {
+      "pais": "Northern Mariana Islands",
+      "depto": "Arkansas"
+    }
+  },
+  {
+    "_id": 133,
+    "nombre": "Mark Cox",
+    "email": "stephaniethomas@example.net",
+    "ciudad": "Johnsonland",
+    "segmento": "Online",
+    "fecha_registro": "2004-12-04T00:00:00.000Z",
+    "direccion": {
+      "pais": "Slovakia (Slovak Republic)",
+      "depto": "Tennessee"
+    }
+  },
+  {
+    "_id": 135,
+    "nombre": "Matthew Wright",
+    "email": "johnsonjacob@example.net",
+    "ciudad": "Mcintyreville",
+    "segmento": "Online",
+    "fecha_registro": "2005-10-21T00:00:00.000Z",
+    "direccion": {
+      "pais": "Singapore",
+      "depto": "Kentucky"
+    }
+  },
+  {
+    "_id": 143,
+    "nombre": "Travis Wise",
+    "email": "debra96@example.net",
+    "ciudad": "South Pamelaside",
+    "segmento": "Wholesale",
+    "fecha_registro": "2006-10-02T00:00:00.000Z",
+    "direccion": {
+      "pais": "Norway",
+      "depto": "Maryland"
+    }
+  },
+  {
+    "_id": 145,
+    "nombre": "Emma Travis",
+    "email": "theresa25@example.net",
+    "ciudad": "West Johnville",
+    "segmento": "Online",
+    "fecha_registro": "2005-12-31T00:00:00.000Z",
+    "direccion": {
+      "pais": "Korea",
+      "depto": "Kansas"
+    }
+  },
+  {
+    "_id": 151,
+    "nombre": "James Jensen",
+    "email": "brittney88@example.net",
+    "ciudad": "Ericksonport",
+    "segmento": "VIP",
+    "fecha_registro": "2013-01-20T00:00:00.000Z",
+    "direccion": {
+      "pais": "Suriname",
+      "depto": "Alaska"
+    }
+  },
+  {
+    "_id": 155,
+    "nombre": "James Frye",
+    "email": "vbarr@example.net",
+    "ciudad": "Ericaview",
+    "segmento": "Online",
+    "fecha_registro": "2017-08-27T00:00:00.000Z",
+    "direccion": {
+      "pais": "Liberia",
+      "depto": "Illinois"
+    }
+  },
+  {
+    "_id": 160,
+    "nombre": "Curtis Maynard",
+    "email": "justin01@example.net",
+    "ciudad": "New Joanne",
+    "segmento": "Retail",
+    "fecha_registro": "2025-10-30T00:00:00.000Z",
+    "direccion": {
+      "pais": "Vietnam",
+      "depto": "Arizona"
+    }
+  },
+  {
+    "_id": 166,
+    "nombre": "Stephanie Padilla",
+    "email": "hannah45@example.net",
+    "ciudad": "East Susan",
+    "segmento": "Online",
+    "fecha_registro": "2013-03-02T00:00:00.000Z",
+    "direccion": {
+      "pais": "Cape Verde",
+      "depto": "New Jersey"
+    }
+  },
+  {
+    "_id": 167,
+    "nombre": "Lisa Perry",
+    "email": "ztodd@example.net",
+    "ciudad": "Port John",
+    "segmento": "VIP",
+    "fecha_registro": "2022-07-30T00:00:00.000Z",
+    "direccion": {
+      "pais": "Nepal",
+      "depto": "Colorado"
+    }
+  },
+  {
+    "_id": 168,
+    "nombre": "Kelsey Cox",
+    "email": "brownamy@example.net",
+    "ciudad": "New Amanda",
+    "segmento": "Wholesale",
+    "fecha_registro": "2002-06-30T00:00:00.000Z",
+    "direccion": {
+      "pais": "Greece",
+      "depto": "North Dakota"
+    }
+  },
+  {
+    "_id": 170,
+    "nombre": "Megan Parker",
+    "email": "fosterlisa@example.net",
+    "ciudad": "New Charles",
+    "segmento": "Retail",
+    "fecha_registro": "2011-04-25T00:00:00.000Z",
+    "direccion": {
+      "pais": "Guatemala",
+      "depto": "Vermont"
+    }
+  },
+  {
+    "_id": 174,
+    "nombre": "Danielle Reed",
+    "email": "jacob10@example.net",
+    "ciudad": "Mendeztown",
+    "segmento": "Wholesale",
+    "fecha_registro": "2005-01-31T00:00:00.000Z",
+    "direccion": {
+      "pais": "Costa Rica",
+      "depto": "California"
+    }
+  },
+  {
+    "_id": 180,
+    "nombre": "James Jacobs",
+    "email": "russojacob@example.net",
+    "ciudad": "South Jason",
+    "segmento": "Online",
+    "fecha_registro": "2008-03-23T00:00:00.000Z",
+    "direccion": {
+      "pais": "Gabon",
+      "depto": "Alabama"
+    }
+  },
+  {
+    "_id": 181,
+    "nombre": "Colton Figueroa",
+    "email": "srocha@example.net",
+    "ciudad": null,
+    "segmento": "Online",
+    "fecha_registro": "2015-09-07T00:00:00.000Z",
+    "direccion": {
+      "pais": "Gibraltar",
+      "depto": "Wyoming"
+    }
+  },
+  {
+    "_id": 183,
+    "nombre": "Jacqueline Gutierrez",
+    "email": "joycesmith@example.net",
+    "ciudad": "Phillipsborough",
+    "segmento": "Online",
+    "fecha_registro": "2008-02-14T00:00:00.000Z",
+    "direccion": {
+      "pais": "Denmark",
+      "depto": "Missouri"
+    }
+  },
+  {
+    "_id": 186,
+    "nombre": "Chris Robinson",
+    "email": "nbrooks@example.net",
+    "ciudad": null,
+    "segmento": "VIP",
+    "fecha_registro": "1997-02-14T00:00:00.000Z",
+    "direccion": {
+      "pais": "Martinique",
+      "depto": "Oklahoma"
+    }
+  },
+  {
+    "_id": 189,
+    "nombre": "Marie Johnson MD",
+    "email": "dtran@example.net",
+    "ciudad": "Lake Georgefort",
+    "segmento": "Online",
+    "fecha_registro": "2025-08-29T00:00:00.000Z",
+    "direccion": {
+      "pais": "Jordan",
+      "depto": "Tennessee"
+    }
+  },
+  {
+    "_id": 194,
+    "nombre": "Joanne Perez",
+    "email": "rreynolds@example.net",
+    "ciudad": "Millerport",
+    "segmento": "Wholesale",
+    "fecha_registro": "2024-01-19T00:00:00.000Z",
+    "direccion": {
+      "pais": "Egypt",
+      "depto": "Virginia"
+    }
+  },
+  {
+    "_id": 201,
+    "nombre": "Douglas Hartman",
+    "email": "daniel93@example.net",
+    "ciudad": "Lake Katrina",
+    "segmento": "VIP",
+    "fecha_registro": "1997-10-24T00:00:00.000Z",
+    "direccion": {
+      "pais": "Zambia",
+      "depto": "Washington"
+    }
+  },
+  {
+    "_id": 202,
+    "nombre": "Michael Gonzales",
+    "email": "marie16@example.net",
+    "ciudad": "Taylorport",
+    "segmento": "VIP",
+    "fecha_registro": "2005-02-17T00:00:00.000Z",
+    "direccion": {
+      "pais": "El Salvador",
+      "depto": "Texas"
+    }
+  },
+  {
+    "_id": 203,
+    "nombre": "Jay Bennett",
+    "email": "eewing@example.net",
+    "ciudad": "Fergusonchester",
+    "segmento": "Wholesale",
+    "fecha_registro": "2015-05-25T00:00:00.000Z",
+    "direccion": {
+      "pais": "Argentina",
+      "depto": "Mississippi"
+    }
+  },
+  {
+    "_id": 204,
+    "nombre": "Robin Wheeler",
+    "email": "rodriguezjohn@example.net",
+    "ciudad": "Gabrielton",
+    "segmento": "Online",
+    "fecha_registro": "2016-01-23T00:00:00.000Z",
+    "direccion": {
+      "pais": "Oman",
+      "depto": "Utah"
+    }
+  },
+  {
+    "_id": 208,
+    "nombre": "Michael Johnson",
+    "email": "deborah23@example.net",
+    "ciudad": null,
+    "segmento": "Wholesale",
+    "fecha_registro": "2015-12-12T00:00:00.000Z",
+    "direccion": {
+      "pais": "Japan",
+      "depto": "New Jersey"
+    }
+  },
+  {
+    "_id": 209,
+    "nombre": "Jared Lopez",
+    "email": "vfoster@example.net",
+    "ciudad": "South Brittany",
+    "segmento": "Wholesale",
+    "fecha_registro": "2010-02-16T00:00:00.000Z",
+    "direccion": {
+      "pais": "Albania",
+      "depto": "Virginia"
+    }
+  },
+  {
+    "_id": 210,
+    "nombre": "Donald Padilla",
+    "email": "raylauren@example.net",
+    "ciudad": "West Mark",
+    "segmento": "Retail",
+    "fecha_registro": "2012-06-19T00:00:00.000Z",
+    "direccion": {
+      "pais": "Brazil",
+      "depto": "Kentucky"
+    }
+  },
+  {
+    "_id": 211,
+    "nombre": "Katherine Church",
+    "email": "candice96@example.net",
+    "ciudad": "West Michaelmouth",
+    "segmento": "Wholesale",
+    "fecha_registro": "2017-11-26T00:00:00.000Z",
+    "direccion": {
+      "pais": "China",
+      "depto": "Utah"
+    }
+  },
+  {
+    "_id": 213,
+    "nombre": "Kyle Andrews",
+    "email": "olopez@example.net",
+    "ciudad": "New Garrett",
+    "segmento": "Wholesale",
+    "fecha_registro": "2006-09-22T00:00:00.000Z",
+    "direccion": {
+      "pais": "Burundi",
+      "depto": "Idaho"
+    }
+  },
+  {
+    "_id": 216,
+    "nombre": "Jim Newton",
+    "email": "hdunn@example.net",
+    "ciudad": "West Kimberlystad",
+    "segmento": "Wholesale",
+    "fecha_registro": "2015-05-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "Swaziland",
+      "depto": "Wisconsin"
+    }
+  },
+  {
+    "_id": 218,
+    "nombre": "Angie Grimes",
+    "email": "rowejoel@example.net",
+    "ciudad": "Michellechester",
+    "segmento": "Wholesale",
+    "fecha_registro": "2002-07-18T00:00:00.000Z",
+    "direccion": {
+      "pais": "Nicaragua",
+      "depto": "Florida"
+    }
+  },
+  {
+    "_id": 221,
+    "nombre": "Michael Poole",
+    "email": "kburns@example.net",
+    "ciudad": "Courtneyfurt",
+    "segmento": "Online",
+    "fecha_registro": "2012-04-11T00:00:00.000Z",
+    "direccion": {
+      "pais": "Belarus",
+      "depto": "South Dakota"
+    }
+  },
+  {
+    "_id": 225,
+    "nombre": "Jessica Forbes DVM",
+    "email": "erik41@example.net",
+    "ciudad": "Johnstad",
+    "segmento": "VIP",
+    "fecha_registro": "2019-07-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "United Kingdom",
+      "depto": "Tennessee"
+    }
+  },
+  {
+    "_id": 230,
+    "nombre": "Janet Richmond",
+    "email": "kylie34@example.net",
+    "ciudad": "East Angelaport",
+    "segmento": "Online",
+    "fecha_registro": "2023-05-27T00:00:00.000Z",
+    "direccion": {
+      "pais": "Wallis and Futuna",
+      "depto": "Vermont"
+    }
+  },
+  {
+    "_id": 231,
+    "nombre": "Ryan Liu",
+    "email": "aprilhicks@example.net",
+    "ciudad": "Phillipston",
+    "segmento": "Online",
+    "fecha_registro": "2023-07-26T00:00:00.000Z",
+    "direccion": {
+      "pais": "Ukraine",
+      "depto": "Kansas"
+    }
+  },
+  {
+    "_id": 234,
+    "nombre": "Micheal Wang",
+    "email": "fmiles@example.net",
+    "ciudad": "West Christopher",
+    "segmento": "Wholesale",
+    "fecha_registro": "1999-08-03T00:00:00.000Z",
+    "direccion": {
+      "pais": "Malawi",
+      "depto": "Indiana"
+    }
+  },
+  {
+    "_id": 236,
+    "nombre": "Ellen Harmon",
+    "email": "davidzimmerman@example.net",
+    "ciudad": "East Tylerstad",
+    "segmento": "Online",
+    "fecha_registro": "2014-09-10T00:00:00.000Z",
+    "direccion": {
+      "pais": "Maldives",
+      "depto": "Washington"
+    }
+  },
+  {
+    "_id": 240,
+    "nombre": "Michelle Rios",
+    "email": "marcbutler@example.net",
+    "ciudad": "Josephland",
+    "segmento": "VIP",
+    "fecha_registro": "2016-05-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "Holy See (Vatican City State)",
+      "depto": "Delaware"
+    }
+  },
+  {
+    "_id": 245,
+    "nombre": "Jacqueline Villegas",
+    "email": "carpenterwilliam@example.net",
+    "ciudad": "Jonesshire",
+    "segmento": "Online",
+    "fecha_registro": "1999-01-07T00:00:00.000Z",
+    "direccion": {
+      "pais": "Jordan",
+      "depto": "Texas"
+    }
+  },
+  {
+    "_id": 253,
+    "nombre": "Juan Brown",
+    "email": "patrick63@example.net",
+    "ciudad": "Lake Virginia",
+    "segmento": "Online",
+    "fecha_registro": "2015-05-25T00:00:00.000Z",
+    "direccion": {
+      "pais": "South Africa",
+      "depto": "Alaska"
+    }
+  },
+  {
+    "_id": 254,
+    "nombre": "Rachael Howard DDS",
+    "email": "kcooper@example.net",
+    "ciudad": "Paulburgh",
+    "segmento": "Wholesale",
+    "fecha_registro": "1997-10-13T00:00:00.000Z",
+    "direccion": {
+      "pais": "Ghana",
+      "depto": "Rhode Island"
+    }
+  },
+  {
+    "_id": 257,
+    "nombre": "Oscar Howard",
+    "email": "warnermichael@example.net",
+    "ciudad": "New Stacy",
+    "segmento": "VIP",
+    "fecha_registro": "2025-05-14T00:00:00.000Z",
+    "direccion": {
+      "pais": "Sudan",
+      "depto": "New York"
+    }
+  },
+  {
+    "_id": 258,
+    "nombre": "Casey Johnson",
+    "email": "halljeffery@example.net",
+    "ciudad": "Smithborough",
+    "segmento": "Retail",
+    "fecha_registro": "2024-05-03T00:00:00.000Z",
+    "direccion": {
+      "pais": "Bulgaria",
+      "depto": "Michigan"
+    }
+  },
+  {
+    "_id": 259,
+    "nombre": "Tamara Richard",
+    "email": "brian29@example.net",
+    "ciudad": "Port Daniel",
+    "segmento": "Retail",
+    "fecha_registro": "2014-10-21T00:00:00.000Z",
+    "direccion": {
+      "pais": "Tokelau",
+      "depto": "Mississippi"
+    }
+  },
+  {
+    "_id": 261,
+    "nombre": "Toni Banks",
+    "email": "jasminehoffman@example.net",
+    "ciudad": "Jeffreyshire",
+    "segmento": "Retail",
+    "fecha_registro": "2024-08-10T00:00:00.000Z",
+    "direccion": {
+      "pais": "China",
+      "depto": "Missouri"
+    }
+  },
+  {
+    "_id": 263,
+    "nombre": "Brenda Mcgee",
+    "email": "michaelflores@example.net",
+    "ciudad": "Port Jennamouth",
+    "segmento": "Wholesale",
+    "fecha_registro": "2012-02-04T00:00:00.000Z",
+    "direccion": {
+      "pais": "Algeria",
+      "depto": "Kentucky"
+    }
+  },
+  {
+    "_id": 267,
+    "nombre": "Brian Harris",
+    "email": "robertspencer@example.net",
+    "ciudad": "Donnaport",
+    "segmento": "Wholesale",
+    "fecha_registro": "2004-12-24T00:00:00.000Z",
+    "direccion": {
+      "pais": "Bhutan",
+      "depto": "Arkansas"
+    }
+  },
+  {
+    "_id": 269,
+    "nombre": "Bradley Anthony",
+    "email": "kristen77@example.net",
+    "ciudad": "Christopherside",
+    "segmento": "Wholesale",
+    "fecha_registro": "2010-01-31T00:00:00.000Z",
+    "direccion": {
+      "pais": "Colombia",
+      "depto": "Mississippi"
+    }
+  },
+  {
+    "_id": 271,
+    "nombre": "Jennifer Avila",
+    "email": "angelarandall@example.net",
+    "ciudad": "Sheppardfort",
+    "segmento": "Wholesale",
+    "fecha_registro": "2016-05-20T00:00:00.000Z",
+    "direccion": {
+      "pais": "Turkmenistan",
+      "depto": "Kansas"
+    }
+  },
+  {
+    "_id": 272,
+    "nombre": "Blake Orr",
+    "email": "shawrachel@example.net",
+    "ciudad": "North Stacy",
+    "segmento": "Retail",
+    "fecha_registro": "2012-03-05T00:00:00.000Z",
+    "direccion": {
+      "pais": "China",
+      "depto": "Hawaii"
+    }
+  },
+  {
+    "_id": 286,
+    "nombre": "Chris Cannon",
+    "email": "trujilloleah@example.net",
+    "ciudad": "Guerreroberg",
+    "segmento": "VIP",
+    "fecha_registro": "2021-06-09T00:00:00.000Z",
+    "direccion": {
+      "pais": "Anguilla",
+      "depto": "Tennessee"
+    }
+  },
+  {
+    "_id": 298,
+    "nombre": "Michael Smith",
+    "email": "qstanley@example.net",
+    "ciudad": "Cindyberg",
+    "segmento": "Online",
+    "fecha_registro": "2011-02-23T00:00:00.000Z",
+    "direccion": {
+      "pais": "Switzerland",
+      "depto": "Connecticut"
+    }
+  }
+]

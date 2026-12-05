@@ -1,0 +1,3236 @@
+[
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Western Sahara",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Andorra",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Israel",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Senegal",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "United Kingdom",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "Ghana",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Israel",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Marshall Islands",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Dominican Republic",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Montenegro",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "El Salvador",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Wallis and Futuna",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Montserrat",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Isle of Man",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Singapore",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "Gabon",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 6,
+    "pais": "Belgium",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Saint Kitts and Nevis",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Tonga",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Papua New Guinea",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "Azerbaijan",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Bhutan",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Luxembourg",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "Mongolia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Taiwan",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Barbados",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Saint Helena",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Trinidad and Tobago",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Eritrea",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Nicaragua",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Luxembourg",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Indonesia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Kyrgyz Republic",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Tokelau",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "United Arab Emirates",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Iran",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "Holy See (Vatican City State)",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Paraguay",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 3,
+    "pais": "Serbia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Taiwan",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Gabon",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Colombia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Iran",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 3,
+    "pais": "Bangladesh",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Tuvalu",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Gabon",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 1,
+    "pais": "Bosnia and Herzegovina",
+    "canal_venta": "Web",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 2,
+    "pais": "Guatemala",
+    "canal_venta": "Store",
+    "pct_cancelacion": 100
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 6,
+    "pais": "Belarus",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 85.71
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 4,
+    "pais": "Hong Kong",
+    "canal_venta": "Web",
+    "pct_cancelacion": 80
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 3,
+    "pais": "Bosnia and Herzegovina",
+    "canal_venta": "Store",
+    "pct_cancelacion": 75
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 3,
+    "pais": "Sao Tome and Principe",
+    "canal_venta": "Store",
+    "pct_cancelacion": 75
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 3,
+    "pais": "Switzerland",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 75
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 3,
+    "pais": "Fiji",
+    "canal_venta": "Web",
+    "pct_cancelacion": 75
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 5,
+    "pais": "Argentina",
+    "canal_venta": "Store",
+    "pct_cancelacion": 71.43
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 4,
+    "pais": "French Southern Territories",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Kuwait",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Lithuania",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Portugal",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Uzbekistan",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Kiribati",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Oman",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Sao Tome and Principe",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Tuvalu",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 9,
+    "total_canceladas": 6,
+    "pais": "Trinidad and Tobago",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Guyana",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Russian Federation",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Saint Vincent and the Grenadines",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Dominica",
+    "canal_venta": "Store",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Malaysia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Guinea",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Honduras",
+    "canal_venta": "Store",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Algeria",
+    "canal_venta": "Store",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Uganda",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Chile",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Lebanon",
+    "canal_venta": "Web",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Kuwait",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Ukraine",
+    "canal_venta": "Store",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 2,
+    "pais": "Japan",
+    "canal_venta": "Store",
+    "pct_cancelacion": 66.67
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 5,
+    "pais": "North Macedonia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 62.5
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 3,
+    "pais": "Vietnam",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 60
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 3,
+    "pais": "Belarus",
+    "canal_venta": "Web",
+    "pct_cancelacion": 60
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 3,
+    "pais": "Antarctica (the territory South of 60 deg S)",
+    "canal_venta": "Store",
+    "pct_cancelacion": 60
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 3,
+    "pais": "New Caledonia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 60
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 3,
+    "pais": "Panama",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 60
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 3,
+    "pais": "Benin",
+    "canal_venta": "Web",
+    "pct_cancelacion": 60
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 4,
+    "pais": "Chile",
+    "canal_venta": "Store",
+    "pct_cancelacion": 57.14
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 4,
+    "pais": "Hong Kong",
+    "canal_venta": "Store",
+    "pct_cancelacion": 57.14
+  },
+  {
+    "total_ordenes": 9,
+    "total_canceladas": 5,
+    "pais": "Philippines",
+    "canal_venta": "Web",
+    "pct_cancelacion": 55.56
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "French Polynesia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Switzerland",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Swaziland",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Belize",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Papua New Guinea",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Mozambique",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Taiwan",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Japan",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Hungary",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Morocco",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Belize",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 3,
+    "pais": "Iran",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Haiti",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Germany",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Guam",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 4,
+    "pais": "Switzerland",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Reunion",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Albania",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Sweden",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Sudan",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Lesotho",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Spain",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Honduras",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Czech Republic",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Mali",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Oman",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Brazil",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 3,
+    "pais": "Argentina",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Heard Island and McDonald Islands",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Jordan",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Andorra",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "South Georgia and the South Sandwich Islands",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "American Samoa",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Central African Republic",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 4,
+    "pais": "Malta",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Algeria",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "South Africa",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Libyan Arab Jamahiriya",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Guinea",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "France",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 4,
+    "pais": "New Caledonia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Micronesia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Bahrain",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Maldives",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Morocco",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Papua New Guinea",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "El Salvador",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Gambia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Tonga",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Vietnam",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "French Polynesia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 3,
+    "pais": "San Marino",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Costa Rica",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Sudan",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Lithuania",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 3,
+    "pais": "Singapore",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Monaco",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Sweden",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Lesotho",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 2,
+    "pais": "Haiti",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Uruguay",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Montenegro",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 10,
+    "total_canceladas": 5,
+    "pais": "China",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Bouvet Island (Bouvetoya)",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Burkina Faso",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Germany",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "British Indian Ocean Territory (Chagos Archipelago)",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "South Georgia and the South Sandwich Islands",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Zambia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Serbia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Bosnia and Herzegovina",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Armenia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 3,
+    "pais": "Japan",
+    "canal_venta": "Web",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 1,
+    "pais": "Liechtenstein",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 50
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 3,
+    "pais": "Samoa",
+    "canal_venta": "Web",
+    "pct_cancelacion": 42.86
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 3,
+    "pais": "Belarus",
+    "canal_venta": "Store",
+    "pct_cancelacion": 42.86
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "French Southern Territories",
+    "canal_venta": "Store",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Brunei Darussalam",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Samoa",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Costa Rica",
+    "canal_venta": "Store",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Malta",
+    "canal_venta": "Store",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Burundi",
+    "canal_venta": "Web",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Swaziland",
+    "canal_venta": "Web",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Cape Verde",
+    "canal_venta": "Web",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Sao Tome and Principe",
+    "canal_venta": "Web",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Wallis and Futuna",
+    "canal_venta": "Web",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Paraguay",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Ireland",
+    "canal_venta": "Web",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Swaziland",
+    "canal_venta": "Store",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "French Polynesia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Argentina",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Mauritius",
+    "canal_venta": "Store",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 2,
+    "pais": "Turkmenistan",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 40
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 3,
+    "pais": "Antarctica (the territory South of 60 deg S)",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 37.5
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Brunei Darussalam",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Cyprus",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 2,
+    "pais": "Iraq",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Cuba",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Oman",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Belgium",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Saint Kitts and Nevis",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Marshall Islands",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Bhutan",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Mozambique",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Maldives",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Malawi",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Liberia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Uzbekistan",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Bulgaria",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Lebanon",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 2,
+    "pais": "Saint Martin",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Panama",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "United Kingdom",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Western Sahara",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Cape Verde",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Burundi",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Belize",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "South Georgia and the South Sandwich Islands",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 2,
+    "pais": "Cambodia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "South Africa",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Hungary",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Solomon Islands",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Heard Island and McDonald Islands",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Cayman Islands",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Saint Helena",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Turkmenistan",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Egypt",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Belgium",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Uganda",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 2,
+    "pais": "Saint Lucia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Cape Verde",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Montserrat",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Italy",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Cyprus",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 2,
+    "pais": "Chad",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Saint Kitts and Nevis",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Lesotho",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Kyrgyz Republic",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Korea",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 2,
+    "pais": "Malawi",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Israel",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 9,
+    "total_canceladas": 3,
+    "pais": "Martinique",
+    "canal_venta": "Store",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Estonia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Nicaragua",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 1,
+    "pais": "Norfolk Island",
+    "canal_venta": "Web",
+    "pct_cancelacion": 33.33
+  },
+  {
+    "total_ordenes": 10,
+    "total_canceladas": 3,
+    "pais": "Burundi",
+    "canal_venta": "Store",
+    "pct_cancelacion": 30
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 2,
+    "pais": "British Virgin Islands",
+    "canal_venta": "Web",
+    "pct_cancelacion": 28.57
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 2,
+    "pais": "British Virgin Islands",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 28.57
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 2,
+    "pais": "South Africa",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 28.57
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 2,
+    "pais": "Iraq",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 28.57
+  },
+  {
+    "total_ordenes": 18,
+    "total_canceladas": 5,
+    "pais": "Martinique",
+    "canal_venta": "Web",
+    "pct_cancelacion": 27.78
+  },
+  {
+    "total_ordenes": 11,
+    "total_canceladas": 3,
+    "pais": "Norway",
+    "canal_venta": "Store",
+    "pct_cancelacion": 27.27
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Antarctica (the territory South of 60 deg S)",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 2,
+    "pais": "Korea",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 2,
+    "pais": "Mauritania",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 2,
+    "pais": "Jordan",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Estonia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Montserrat",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Jamaica",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Albania",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Tokelau",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Saint Lucia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Malta",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Estonia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Kuwait",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Malawi",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Brunei Darussalam",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 2,
+    "pais": "Greece",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 2,
+    "pais": "Mauritania",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Cayman Islands",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Portugal",
+    "canal_venta": "Store",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Sri Lanka",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Ukraine",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 2,
+    "pais": "Ukraine",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Panama",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Indonesia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Eritrea",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Bahrain",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Namibia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 1,
+    "pais": "Russian Federation",
+    "canal_venta": "Web",
+    "pct_cancelacion": 25
+  },
+  {
+    "total_ordenes": 9,
+    "total_canceladas": 2,
+    "pais": "China",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 22.22
+  },
+  {
+    "total_ordenes": 9,
+    "total_canceladas": 2,
+    "pais": "Korea",
+    "canal_venta": "Web",
+    "pct_cancelacion": 22.22
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Saint Martin",
+    "canal_venta": "Web",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Palau",
+    "canal_venta": "Web",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Palau",
+    "canal_venta": "Store",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Dominican Republic",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Gambia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Sudan",
+    "canal_venta": "Web",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Northern Mariana Islands",
+    "canal_venta": "Store",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Armenia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Yemen",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Romania",
+    "canal_venta": "Web",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Denmark",
+    "canal_venta": "Store",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Vietnam",
+    "canal_venta": "Store",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Haiti",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Zambia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 1,
+    "pais": "Mauritius",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 20
+  },
+  {
+    "total_ordenes": 11,
+    "total_canceladas": 2,
+    "pais": "Martinique",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 18.18
+  },
+  {
+    "total_ordenes": 11,
+    "total_canceladas": 2,
+    "pais": "Iraq",
+    "canal_venta": "Web",
+    "pct_cancelacion": 18.18
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 1,
+    "pais": "Nepal",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 16.67
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 1,
+    "pais": "Nepal",
+    "canal_venta": "Store",
+    "pct_cancelacion": 16.67
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 1,
+    "pais": "Indonesia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 16.67
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 1,
+    "pais": "Bulgaria",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 16.67
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 1,
+    "pais": "Guyana",
+    "canal_venta": "Store",
+    "pct_cancelacion": 16.67
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 1,
+    "pais": "British Virgin Islands",
+    "canal_venta": "Store",
+    "pct_cancelacion": 16.67
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 1,
+    "pais": "North Macedonia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 16.67
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 1,
+    "pais": "China",
+    "canal_venta": "Store",
+    "pct_cancelacion": 14.29
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 1,
+    "pais": "Greece",
+    "canal_venta": "Web",
+    "pct_cancelacion": 14.29
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 1,
+    "pais": "Fiji",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 14.29
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 1,
+    "pais": "French Southern Territories",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 14.29
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 1,
+    "pais": "Bulgaria",
+    "canal_venta": "Web",
+    "pct_cancelacion": 14.29
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 1,
+    "pais": "Cambodia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 12.5
+  },
+  {
+    "total_ordenes": 8,
+    "total_canceladas": 1,
+    "pais": "North Macedonia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 12.5
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Peru",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Denmark",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Uzbekistan",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Anguilla",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Congo",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 0,
+    "pais": "Singapore",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Slovenia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Solomon Islands",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Spain",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Rwanda",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Armenia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Romania",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Portugal",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Lithuania",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Vanuatu",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Senegal",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Northern Mariana Islands",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Tokelau",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Gibraltar",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "El Salvador",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Liberia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Saint Vincent and the Grenadines",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Greece",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Mexico",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Cyprus",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Reunion",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Colombia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Holy See (Vatican City State)",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Suriname",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Rwanda",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "New Caledonia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Libyan Arab Jamahiriya",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Andorra",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Algeria",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Slovakia (Slovak Republic)",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "British Indian Ocean Territory (Chagos Archipelago)",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Barbados",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Spain",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Tuvalu",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Burkina Faso",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 0,
+    "pais": "Mauritania",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Suriname",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "United Arab Emirates",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Jersey",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Namibia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Cote d'Ivoire",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 0,
+    "pais": "Yemen",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Bangladesh",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Chile",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Venezuela",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "New Zealand",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Saint Barthelemy",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Samoa",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Mongolia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Congo",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 0,
+    "pais": "Saint Lucia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Liechtenstein",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Lebanon",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Uruguay",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Paraguay",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Hungary",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Tanzania",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Fiji",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "San Marino",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Czech Republic",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Norfolk Island",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Uganda",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Aruba",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Brazil",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Barbados",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 0,
+    "pais": "Rwanda",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Norway",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Ireland",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Burkina Faso",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Zambia",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Guam",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Hong Kong",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Eritrea",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Montenegro",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Aruba",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Mali",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Guernsey",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Honduras",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Jordan",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Reunion",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Venezuela",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Ghana",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Senegal",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 0,
+    "pais": "Norway",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Comoros",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Uruguay",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Slovakia (Slovak Republic)",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Aruba",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Dominica",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Peru",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Vanuatu",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Liechtenstein",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Kyrgyz Republic",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Germany",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Sweden",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Wallis and Futuna",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Guernsey",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Colombia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Slovenia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Turkmenistan",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Suriname",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Czech Republic",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Philippines",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Namibia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Northern Mariana Islands",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Venezuela",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 6,
+    "total_canceladas": 0,
+    "pais": "Gambia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Liberia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Bahrain",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "France",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "New Zealand",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Jamaica",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "France",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Saint Pierre and Miquelon",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Peru",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Isle of Man",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Central African Republic",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 5,
+    "total_canceladas": 0,
+    "pais": "Palau",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Benin",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Guatemala",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Holy See (Vatican City State)",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Timor-Leste",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Mexico",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Morocco",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Micronesia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Guam",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Guyana",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Yemen",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Saint Pierre and Miquelon",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "New Zealand",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Romania",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Italy",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Cambodia",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Tonga",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Libyan Arab Jamahiriya",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Guatemala",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "United Kingdom",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 4,
+    "total_canceladas": 0,
+    "pais": "Saint Vincent and the Grenadines",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Solomon Islands",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Congo",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Jersey",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Bouvet Island (Bouvetoya)",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Cayman Islands",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 0,
+    "pais": "Philippines",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Guernsey",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Jamaica",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Mongolia",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Cook Islands",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Comoros",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 2,
+    "total_canceladas": 0,
+    "pais": "Cuba",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Isle of Man",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 1,
+    "total_canceladas": 0,
+    "pais": "Egypt",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Ireland",
+    "canal_venta": "Mobile",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 7,
+    "total_canceladas": 0,
+    "pais": "Saint Helena",
+    "canal_venta": "Web",
+    "pct_cancelacion": 0
+  },
+  {
+    "total_ordenes": 3,
+    "total_canceladas": 0,
+    "pais": "Russian Federation",
+    "canal_venta": "Store",
+    "pct_cancelacion": 0
+  }
+]

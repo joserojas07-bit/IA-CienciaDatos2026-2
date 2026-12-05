@@ -1,0 +1,3148 @@
+[
+  {
+    "frequency": 9,
+    "recency": {
+      "high": 0,
+      "low": 34,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 273,
+    "monetary": 46806.97
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 53,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 116,
+    "monetary": 42638.29
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 11,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 23,
+    "monetary": 40960.95
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 86,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 211,
+    "monetary": 40247.09
+  },
+  {
+    "frequency": 7,
+    "recency": {
+      "high": 0,
+      "low": 42,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 277,
+    "monetary": 37518
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 91,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 250,
+    "monetary": 36309.9
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 139,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 19,
+    "monetary": 34935.88
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 15,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 84,
+    "monetary": 34182.33
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 78,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 215,
+    "monetary": 34081.83
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 56,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 168,
+    "monetary": 33781.67
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 229,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 226,
+    "monetary": 33451.48
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 187,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 70,
+    "monetary": 32894.3
+  },
+  {
+    "frequency": 9,
+    "recency": {
+      "high": 0,
+      "low": 307,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 9,
+    "monetary": 31954.11
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 34,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 91,
+    "monetary": 30900.16
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 177,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 72,
+    "monetary": 30083.27
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 289,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 137,
+    "monetary": 30022.78
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 76,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 133,
+    "monetary": 29672.47
+  },
+  {
+    "frequency": 7,
+    "recency": {
+      "high": 0,
+      "low": 0,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 65,
+    "monetary": 29654.83
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 156,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 237,
+    "monetary": 29005.9
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 95,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 234,
+    "monetary": 28375.17
+  },
+  {
+    "frequency": 7,
+    "recency": {
+      "high": 0,
+      "low": 22,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 143,
+    "monetary": 28086.92
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 54,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 292,
+    "monetary": 27009.76
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 209,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 37,
+    "monetary": 26894.48
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 47,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 255,
+    "monetary": 26856.3
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 171,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 268,
+    "monetary": 26740.62
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 103,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 40,
+    "monetary": 26509.16
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 4,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 169,
+    "monetary": 26000.86
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 22,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 170,
+    "monetary": 25866.42
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 389,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 131,
+    "monetary": 25804.65
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 56,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 224,
+    "monetary": 25513.13
+  },
+  {
+    "frequency": 7,
+    "recency": {
+      "high": 0,
+      "low": 68,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 294,
+    "monetary": 25317.87
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 386,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 102,
+    "monetary": 25233.85
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 68,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 144,
+    "monetary": 25126.13
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 145,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 35,
+    "monetary": 24703.37
+  },
+  {
+    "frequency": 7,
+    "recency": {
+      "high": 0,
+      "low": 15,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 283,
+    "monetary": 24546.38
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 64,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 187,
+    "monetary": 24334.19
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 82,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 25,
+    "monetary": 24231.54
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 40,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 165,
+    "monetary": 24117.24
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 275,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 96,
+    "monetary": 24048.09
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 41,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 192,
+    "monetary": 23933.28
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 40,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 269,
+    "monetary": 23280.87
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 221,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 76,
+    "monetary": 23217.59
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 122,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 238,
+    "monetary": 23038.99
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 12,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 155,
+    "monetary": 22992.26
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 325,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 241,
+    "monetary": 22613.04
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 73,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 61,
+    "monetary": 22596.05
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 158,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 124,
+    "monetary": 22536
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 12,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 246,
+    "monetary": 22526.36
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 156,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 43,
+    "monetary": 22521.24
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 109,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 154,
+    "monetary": 22228.63
+  },
+  {
+    "frequency": 8,
+    "recency": {
+      "high": 0,
+      "low": 175,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 247,
+    "monetary": 21935.63
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 37,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 296,
+    "monetary": 21917.1
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 100,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 196,
+    "monetary": 21810.95
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 24,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 38,
+    "monetary": 21776.93
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 207,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 265,
+    "monetary": 21613.79
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 24,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 138,
+    "monetary": 21610.86
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 377,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 12,
+    "monetary": 21495.57
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 227,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 240,
+    "monetary": 21338.67
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 326,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 221,
+    "monetary": 21058.96
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 111,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 110,
+    "monetary": 21036.5
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 159,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 295,
+    "monetary": 21017.03
+  },
+  {
+    "frequency": 7,
+    "recency": {
+      "high": 0,
+      "low": 56,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 280,
+    "monetary": 20657.6
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 187,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 14,
+    "monetary": 20272.84
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 44,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 245,
+    "monetary": 20234.47
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 23,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 193,
+    "monetary": 20078.91
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 46,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 52,
+    "monetary": 20015.77
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 477,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 263,
+    "monetary": 19909.02
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 385,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 94,
+    "monetary": 19562.91
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 215,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 162,
+    "monetary": 19534.61
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 398,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 259,
+    "monetary": 19403.31
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 44,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 230,
+    "monetary": 19393.56
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 129,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 113,
+    "monetary": 19359.44
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 119,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 191,
+    "monetary": 19044.04
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 103,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 183,
+    "monetary": 18834.99
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 110,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 54,
+    "monetary": 18686.47
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 31,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 3,
+    "monetary": 18666.83
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 91,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 293,
+    "monetary": 18562.03
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 17,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 87,
+    "monetary": 18342.04
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 195,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 53,
+    "monetary": 18246.71
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 103,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 244,
+    "monetary": 18227.42
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 514,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 63,
+    "monetary": 18035.52
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 95,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 281,
+    "monetary": 17970.44
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 14,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 260,
+    "monetary": 17951.29
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 264,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 251,
+    "monetary": 17611.11
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 18,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 1,
+    "monetary": 17428.29
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 313,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 30,
+    "monetary": 17363.69
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 31,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 92,
+    "monetary": 17301.57
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 58,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 44,
+    "monetary": 17241.6
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 72,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 297,
+    "monetary": 17200.91
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 276,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 142,
+    "monetary": 17174.77
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 60,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 219,
+    "monetary": 16974.8
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 473,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 86,
+    "monetary": 16918.29
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 39,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 177,
+    "monetary": 16844.78
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 175,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 212,
+    "monetary": 16838.19
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 180,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 256,
+    "monetary": 16716.59
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 76,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 51,
+    "monetary": 16664.77
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 52,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 95,
+    "monetary": 16647.77
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 103,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 17,
+    "monetary": 16641.4
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 15,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 89,
+    "monetary": 16406.26
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 104,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 228,
+    "monetary": 16397.13
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 141,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 300,
+    "monetary": 16293.3
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 398,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 34,
+    "monetary": 16288.58
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 222,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 248,
+    "monetary": 16053.4
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 301,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 103,
+    "monetary": 15764.33
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 505,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 252,
+    "monetary": 15701.39
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 93,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 82,
+    "monetary": 15659.99
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 421,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 220,
+    "monetary": 15648.27
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 366,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 128,
+    "monetary": 15272.34
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 381,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 199,
+    "monetary": 15244.33
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 65,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 236,
+    "monetary": 15235.33
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 156,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 73,
+    "monetary": 15221.98
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 129,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 172,
+    "monetary": 15130.46
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 188,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 264,
+    "monetary": 15108.01
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 472,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 85,
+    "monetary": 14874.48
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 31,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 173,
+    "monetary": 14797.93
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 263,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 8,
+    "monetary": 14788.81
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 360,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 282,
+    "monetary": 14735.17
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 180,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 58,
+    "monetary": 14684.64
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 293,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 190,
+    "monetary": 14571.41
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 183,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 201,
+    "monetary": 14502.27
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 261,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 231,
+    "monetary": 14432.97
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 302,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 299,
+    "monetary": 14402.1
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 161,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 232,
+    "monetary": 14249.77
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 389,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 107,
+    "monetary": 14179.71
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 77,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 36,
+    "monetary": 14097.28
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 426,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 48,
+    "monetary": 14051.98
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 215,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 206,
+    "monetary": 13998.32
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 367,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 5,
+    "monetary": 13967.17
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 284,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 83,
+    "monetary": 13939.12
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 311,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 202,
+    "monetary": 13907.23
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 438,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 157,
+    "monetary": 13746.84
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 41,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 62,
+    "monetary": 13727.94
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 109,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 200,
+    "monetary": 13626.79
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 224,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 57,
+    "monetary": 13596.3
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 173,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 97,
+    "monetary": 13581.21
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 531,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 7,
+    "monetary": 13576.72
+  },
+  {
+    "frequency": 7,
+    "recency": {
+      "high": 0,
+      "low": 117,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 45,
+    "monetary": 13551.63
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 302,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 291,
+    "monetary": 13541.82
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 109,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 119,
+    "monetary": 13533.06
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 211,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 125,
+    "monetary": 13439.3
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 105,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 68,
+    "monetary": 13423.38
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 116,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 118,
+    "monetary": 13407.48
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 233,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 175,
+    "monetary": 13305.65
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 272,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 227,
+    "monetary": 13295.21
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 64,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 33,
+    "monetary": 13186.29
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 203,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 233,
+    "monetary": 13158.11
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 31,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 210,
+    "monetary": 13074.07
+  },
+  {
+    "frequency": 6,
+    "recency": {
+      "high": 0,
+      "low": 102,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 185,
+    "monetary": 13031.15
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 46,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 257,
+    "monetary": 12933.48
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 98,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 150,
+    "monetary": 12903.93
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 418,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 139,
+    "monetary": 12840.04
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 33,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 179,
+    "monetary": 12761.57
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 57,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 46,
+    "monetary": 12623.36
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 52,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 242,
+    "monetary": 12539.67
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 311,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 159,
+    "monetary": 12519.9
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 73,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 205,
+    "monetary": 12478.44
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 359,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 171,
+    "monetary": 12343.28
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 421,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 198,
+    "monetary": 12277.65
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 32,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 204,
+    "monetary": 12148.78
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 114,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 78,
+    "monetary": 12081.1
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 1,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 74,
+    "monetary": 12030.8
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 19,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 16,
+    "monetary": 11997.4
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 224,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 275,
+    "monetary": 11980.57
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 59,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 151,
+    "monetary": 11961.51
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 230,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 64,
+    "monetary": 11754.68
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 105,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 266,
+    "monetary": 11712.91
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 50,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 67,
+    "monetary": 11606.05
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 67,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 39,
+    "monetary": 11599.93
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 72,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 66,
+    "monetary": 11502.59
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 25,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 93,
+    "monetary": 11460.68
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 562,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 90,
+    "monetary": 11459.41
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 54,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 272,
+    "monetary": 11440.08
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 22,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 50,
+    "monetary": 11353.35
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 239,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 112,
+    "monetary": 11336.46
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 28,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 135,
+    "monetary": 11219.08
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 112,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 203,
+    "monetary": 11195.81
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 43,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 208,
+    "monetary": 11069.54
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 29,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 6,
+    "monetary": 10989.34
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 195,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 254,
+    "monetary": 10953.74
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 450,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 197,
+    "monetary": 10883.16
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 17,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 115,
+    "monetary": 10879.86
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 3,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 249,
+    "monetary": 10831.36
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 37,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 174,
+    "monetary": 10759.19
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 32,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 176,
+    "monetary": 10750.74
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 144,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 20,
+    "monetary": 10699.38
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 567,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 182,
+    "monetary": 10373.93
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 255,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 186,
+    "monetary": 10346.75
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 95,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 111,
+    "monetary": 10316.13
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 76,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 15,
+    "monetary": 10266.71
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 98,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 267,
+    "monetary": 10185.79
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 316,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 166,
+    "monetary": 10125.21
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 27,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 160,
+    "monetary": 9960.11
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 51,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 105,
+    "monetary": 9881.14
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 93,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 189,
+    "monetary": 9734.79
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 339,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 21,
+    "monetary": 9582.23
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 212,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 22,
+    "monetary": 9571.67
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 109,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 127,
+    "monetary": 9553.81
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 47,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 194,
+    "monetary": 9552.11
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 49,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 81,
+    "monetary": 9523.3
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 221,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 88,
+    "monetary": 9469.26
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 340,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 209,
+    "monetary": 9279.41
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 142,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 26,
+    "monetary": 9219.32
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 154,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 148,
+    "monetary": 9184.34
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 3,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 101,
+    "monetary": 9148.54
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 84,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 69,
+    "monetary": 9142.47
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 86,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 136,
+    "monetary": 9062.14
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 614,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 158,
+    "monetary": 9018.12
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 523,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 11,
+    "monetary": 9013.03
+  },
+  {
+    "frequency": 5,
+    "recency": {
+      "high": 0,
+      "low": 108,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 213,
+    "monetary": 8940.15
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 540,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 153,
+    "monetary": 8887.56
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 133,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 279,
+    "monetary": 8820.68
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 29,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 109,
+    "monetary": 8810.3
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 699,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 188,
+    "monetary": 8771.74
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 452,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 276,
+    "monetary": 8428.26
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 263,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 243,
+    "monetary": 8351.93
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 315,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 235,
+    "monetary": 8348.26
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 413,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 178,
+    "monetary": 8316.2
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 1,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 258,
+    "monetary": 8155.55
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 378,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 225,
+    "monetary": 8016.04
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 113,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 129,
+    "monetary": 8004.09
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 450,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 261,
+    "monetary": 7888.65
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 12,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 79,
+    "monetary": 7861.55
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 92,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 28,
+    "monetary": 7823.29
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 237,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 59,
+    "monetary": 7469.22
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 99,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 284,
+    "monetary": 7452.03
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 363,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 286,
+    "monetary": 7395.46
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 164,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 55,
+    "monetary": 7326.84
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 386,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 271,
+    "monetary": 7312.93
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 403,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 32,
+    "monetary": 7255.93
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 163,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 141,
+    "monetary": 6933.35
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 369,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 77,
+    "monetary": 6912.77
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 271,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 134,
+    "monetary": 6833.91
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 39,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 207,
+    "monetary": 6815
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 217,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 184,
+    "monetary": 6787.13
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 35,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 288,
+    "monetary": 6781.76
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 353,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 285,
+    "monetary": 6748.41
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 52,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 98,
+    "monetary": 6740.94
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 205,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 167,
+    "monetary": 6689.64
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 182,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 106,
+    "monetary": 6381.52
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 466,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 217,
+    "monetary": 6359.02
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 24,
+      "unsigned": false
+    },
+    "nivel_rfm": "Alto",
+    "id_cliente": 156,
+    "monetary": 6222.67
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 461,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 4,
+    "monetary": 6217.63
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 519,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 274,
+    "monetary": 6134.75
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 140,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 80,
+    "monetary": 6105.74
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 31,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 56,
+    "monetary": 6087.89
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 467,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 223,
+    "monetary": 6021.54
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 410,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 49,
+    "monetary": 5793.7
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 576,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 47,
+    "monetary": 5686.54
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 173,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 147,
+    "monetary": 5671.76
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 317,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 100,
+    "monetary": 5634.55
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 488,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 121,
+    "monetary": 5584.57
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 666,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 114,
+    "monetary": 5483.6
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 37,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 123,
+    "monetary": 5230.14
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 529,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 132,
+    "monetary": 5165.97
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 62,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 41,
+    "monetary": 5149.34
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 392,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 152,
+    "monetary": 4885.76
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 622,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 229,
+    "monetary": 4778.26
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 134,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 60,
+    "monetary": 4715.85
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 590,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 214,
+    "monetary": 4688.6
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 175,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 164,
+    "monetary": 4629.24
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 162,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 117,
+    "monetary": 4424.49
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 570,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 24,
+    "monetary": 4422.14
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 11,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 27,
+    "monetary": 4238.84
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 457,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 253,
+    "monetary": 4034.9
+  },
+  {
+    "frequency": 3,
+    "recency": {
+      "high": 0,
+      "low": 240,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 2,
+    "monetary": 3939.55
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 319,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 163,
+    "monetary": 3938
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 175,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 287,
+    "monetary": 3848.68
+  },
+  {
+    "frequency": 4,
+    "recency": {
+      "high": 0,
+      "low": 86,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 195,
+    "monetary": 3786.87
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 14,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 31,
+    "monetary": 3773.14
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 38,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 29,
+    "monetary": 3384.91
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 295,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 120,
+    "monetary": 3368.58
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 533,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 289,
+    "monetary": 3237.23
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 300,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 145,
+    "monetary": 2776.33
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 361,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 42,
+    "monetary": 2501.9
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 591,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 75,
+    "monetary": 2276.84
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 40,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 181,
+    "monetary": 2169.72
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 322,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 13,
+    "monetary": 1861.72
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 407,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 146,
+    "monetary": 1682.5
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 262,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 108,
+    "monetary": 1554.18
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 640,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 18,
+    "monetary": 1433.2
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 263,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 222,
+    "monetary": 1277.5
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 48,
+      "unsigned": false
+    },
+    "nivel_rfm": "Medio",
+    "id_cliente": 216,
+    "monetary": 1067.28
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 554,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 99,
+    "monetary": 943.74
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 583,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 298,
+    "monetary": 518.01
+  },
+  {
+    "frequency": 1,
+    "recency": {
+      "high": 0,
+      "low": 688,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 161,
+    "monetary": 471.22
+  },
+  {
+    "frequency": 2,
+    "recency": {
+      "high": 0,
+      "low": 640,
+      "unsigned": false
+    },
+    "nivel_rfm": "Bajo",
+    "id_cliente": 270,
+    "monetary": 247.46
+  }
+]

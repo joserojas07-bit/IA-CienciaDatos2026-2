@@ -1,0 +1,83 @@
+[
+  {
+    "_id": {
+      "canal_venta": "Web",
+      "estado": "Cancelada"
+    },
+    "total_ordenes": 179,
+    "ingreso_total": 755255.92,
+    "ticket_promedio": 4391.022790697674
+  },
+  {
+    "_id": {
+      "canal_venta": "Store",
+      "estado": "Entregada"
+    },
+    "total_ordenes": 178,
+    "ingreso_total": 729399.08,
+    "ticket_promedio": 4144.312954545454
+  },
+  {
+    "_id": {
+      "canal_venta": "Mobile",
+      "estado": "Devuelta"
+    },
+    "total_ordenes": 167,
+    "ingreso_total": 710196.87,
+    "ticket_promedio": 4278.294397590362
+  },
+  {
+    "_id": {
+      "canal_venta": "Mobile",
+      "estado": "Entregada"
+    },
+    "total_ordenes": 164,
+    "ingreso_total": 703545.63,
+    "ticket_promedio": 4342.874259259259
+  },
+  {
+    "_id": {
+      "canal_venta": "Web",
+      "estado": "Devuelta"
+    },
+    "total_ordenes": 176,
+    "ingreso_total": 691865.2,
+    "ticket_promedio": 4022.4720930232556
+  },
+  {
+    "_id": {
+      "canal_venta": "Store",
+      "estado": "Devuelta"
+    },
+    "total_ordenes": 165,
+    "ingreso_total": 664289.37,
+    "ticket_promedio": 4177.920566037736
+  },
+  {
+    "_id": {
+      "canal_venta": "Store",
+      "estado": "Cancelada"
+    },
+    "total_ordenes": 161,
+    "ingreso_total": 652423.3,
+    "ticket_promedio": 4129.261392405064
+  },
+  {
+    "_id": {
+      "canal_venta": "Web",
+      "estado": "Entregada"
+    },
+    "total_ordenes": 163,
+    "ingreso_total": 637261.92,
+    "ticket_promedio": 3982.887
+  },
+  {
+    "_id": {
+      "canal_venta": "Mobile",
+      "estado": "Cancelada"
+    },
+    "total_ordenes": 147,
+    "ingreso_total": 621141.37,
+    "ticket_promedio": 4343.645944055944
+  }
+]

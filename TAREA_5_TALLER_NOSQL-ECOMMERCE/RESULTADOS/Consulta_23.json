@@ -1,0 +1,642 @@
+[
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Garcia PLC"
+    },
+    "ingresos_brutos": 122525.55,
+    "unidades_vendidas": 342
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Newton, Ortiz and King"
+    },
+    "ingresos_brutos": 113907.54000000001,
+    "unidades_vendidas": 275
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Reed-Rhodes"
+    },
+    "ingresos_brutos": 105455.69,
+    "unidades_vendidas": 217
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Martinez Group"
+    },
+    "ingresos_brutos": 103965.54,
+    "unidades_vendidas": 242
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Summers-Lee"
+    },
+    "ingresos_brutos": 103237.11,
+    "unidades_vendidas": 207
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Farmer, Hill and Stuart"
+    },
+    "ingresos_brutos": 102546,
+    "unidades_vendidas": 236
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Smith and Sons"
+    },
+    "ingresos_brutos": 99645.58,
+    "unidades_vendidas": 298
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Houston-Vaughn"
+    },
+    "ingresos_brutos": 97549.84,
+    "unidades_vendidas": 202
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Parks-Morse"
+    },
+    "ingresos_brutos": 96979.4,
+    "unidades_vendidas": 221
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Molina Inc"
+    },
+    "ingresos_brutos": 93966,
+    "unidades_vendidas": 211
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Joseph-Walls"
+    },
+    "ingresos_brutos": 90409.92,
+    "unidades_vendidas": 258
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Mitchell, Boone and Stokes"
+    },
+    "ingresos_brutos": 88403.65,
+    "unidades_vendidas": 212
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Stone-Watts"
+    },
+    "ingresos_brutos": 85783.2,
+    "unidades_vendidas": 272
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Garcia Ltd"
+    },
+    "ingresos_brutos": 85052.59999999999,
+    "unidades_vendidas": 199
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Garcia-Parrish"
+    },
+    "ingresos_brutos": 84404.65,
+    "unidades_vendidas": 199
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Richard LLC"
+    },
+    "ingresos_brutos": 84060.2,
+    "unidades_vendidas": 201
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Harris PLC"
+    },
+    "ingresos_brutos": 82412.88,
+    "unidades_vendidas": 223
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Brown, Adams and Floyd"
+    },
+    "ingresos_brutos": 80842.58,
+    "unidades_vendidas": 191
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Torres, Romero and Clark"
+    },
+    "ingresos_brutos": 73811.2,
+    "unidades_vendidas": 180
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Edwards, Arnold and Smith"
+    },
+    "ingresos_brutos": 72654.79000000001,
+    "unidades_vendidas": 169
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Roberson-Webb"
+    },
+    "ingresos_brutos": 67403.16,
+    "unidades_vendidas": 207
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Hunter PLC"
+    },
+    "ingresos_brutos": 66108,
+    "unidades_vendidas": 203
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Richardson, Chapman and Rodgers"
+    },
+    "ingresos_brutos": 64244.4,
+    "unidades_vendidas": 251
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "King, Franco and Vaughn"
+    },
+    "ingresos_brutos": 64173.41,
+    "unidades_vendidas": 225
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Duncan, Contreras and Butler"
+    },
+    "ingresos_brutos": 63463.4,
+    "unidades_vendidas": 154
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Johnson, Cohen and Roberson"
+    },
+    "ingresos_brutos": 61667.48,
+    "unidades_vendidas": 216
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "West-Wilson"
+    },
+    "ingresos_brutos": 61646.82,
+    "unidades_vendidas": 190
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Kelley-Brooks"
+    },
+    "ingresos_brutos": 58046.04,
+    "unidades_vendidas": 228
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Powell-Young"
+    },
+    "ingresos_brutos": 57882.72,
+    "unidades_vendidas": 200
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Tanner, Hunt and Cameron"
+    },
+    "ingresos_brutos": 56244.44,
+    "unidades_vendidas": 178
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Owens-Pineda"
+    },
+    "ingresos_brutos": 55777.28,
+    "unidades_vendidas": 274
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "House Group"
+    },
+    "ingresos_brutos": 55213.619999999995,
+    "unidades_vendidas": 196
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Alexander-Brown"
+    },
+    "ingresos_brutos": 54711.9,
+    "unidades_vendidas": 162
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Holt and Sons"
+    },
+    "ingresos_brutos": 53973.36,
+    "unidades_vendidas": 193
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Brandt, Phillips and Thompson"
+    },
+    "ingresos_brutos": 52834.439999999995,
+    "unidades_vendidas": 261
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Valdez, Garcia and Gutierrez"
+    },
+    "ingresos_brutos": 50185.299999999996,
+    "unidades_vendidas": 234
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Smith-Oneill"
+    },
+    "ingresos_brutos": 49120.32,
+    "unidades_vendidas": 239
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Brown, Schneider and Moore"
+    },
+    "ingresos_brutos": 48952.68,
+    "unidades_vendidas": 118
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Peterson Ltd"
+    },
+    "ingresos_brutos": 47786.29,
+    "unidades_vendidas": 210
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Banks-Robles"
+    },
+    "ingresos_brutos": 47663.32,
+    "unidades_vendidas": 174
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Bryant LLC"
+    },
+    "ingresos_brutos": 46110.240000000005,
+    "unidades_vendidas": 150
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Reynolds Ltd"
+    },
+    "ingresos_brutos": 46057.59,
+    "unidades_vendidas": 156
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Smith-Fitzgerald"
+    },
+    "ingresos_brutos": 46030.89,
+    "unidades_vendidas": 199
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Solis-West"
+    },
+    "ingresos_brutos": 45927.09,
+    "unidades_vendidas": 222
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Flores-Rivera"
+    },
+    "ingresos_brutos": 44647.159999999996,
+    "unidades_vendidas": 194
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Greene, Moran and Cox"
+    },
+    "ingresos_brutos": 44006.4,
+    "unidades_vendidas": 196
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Martin LLC"
+    },
+    "ingresos_brutos": 41096.61,
+    "unidades_vendidas": 181
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Monroe, Chapman and Barton"
+    },
+    "ingresos_brutos": 40501.68,
+    "unidades_vendidas": 248
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Sherman Inc"
+    },
+    "ingresos_brutos": 37960.78,
+    "unidades_vendidas": 196
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Lopez and Sons"
+    },
+    "ingresos_brutos": 37399.68,
+    "unidades_vendidas": 153
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Christian-Booth"
+    },
+    "ingresos_brutos": 37015,
+    "unidades_vendidas": 227
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Smith, Davis and Munoz"
+    },
+    "ingresos_brutos": 36445.909999999996,
+    "unidades_vendidas": 173
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Clements-Cox"
+    },
+    "ingresos_brutos": 35687.44,
+    "unidades_vendidas": 225
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Mcfarland PLC"
+    },
+    "ingresos_brutos": 34177.94,
+    "unidades_vendidas": 225
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Wilson, Williams and Ramirez"
+    },
+    "ingresos_brutos": 33730.07,
+    "unidades_vendidas": 244
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Hancock, Newton and Hoffman"
+    },
+    "ingresos_brutos": 33343.200000000004,
+    "unidades_vendidas": 185
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Edwards, Rodgers and Davis"
+    },
+    "ingresos_brutos": 30305.6,
+    "unidades_vendidas": 191
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Jackson, Howard and Kim"
+    },
+    "ingresos_brutos": 29418.159999999996,
+    "unidades_vendidas": 194
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Combs PLC"
+    },
+    "ingresos_brutos": 27498.449999999997,
+    "unidades_vendidas": 118
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Phelps LLC"
+    },
+    "ingresos_brutos": 27409.95,
+    "unidades_vendidas": 168
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Williams-Li"
+    },
+    "ingresos_brutos": 26616.899999999998,
+    "unidades_vendidas": 175
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Gregory, White and James"
+    },
+    "ingresos_brutos": 24985.6,
+    "unidades_vendidas": 161
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Morris, Wilson and Bell"
+    },
+    "ingresos_brutos": 23784.25,
+    "unidades_vendidas": 178
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Ballard-Taylor"
+    },
+    "ingresos_brutos": 18712.649999999998,
+    "unidades_vendidas": 178
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Barrett-Blanchard"
+    },
+    "ingresos_brutos": 16401.76,
+    "unidades_vendidas": 194
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Oliver Group"
+    },
+    "ingresos_brutos": 15101.599999999999,
+    "unidades_vendidas": 233
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Horton Inc"
+    },
+    "ingresos_brutos": 11412.72,
+    "unidades_vendidas": 243
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Prince Group"
+    },
+    "ingresos_brutos": 11140.6,
+    "unidades_vendidas": 273
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Johnson and Sons"
+    },
+    "ingresos_brutos": 10981.25,
+    "unidades_vendidas": 183
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "White-Morales"
+    },
+    "ingresos_brutos": 10207.74,
+    "unidades_vendidas": 190
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Pruitt Ltd"
+    },
+    "ingresos_brutos": 10094.75,
+    "unidades_vendidas": 155
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Santos, Mullen and Gordon"
+    },
+    "ingresos_brutos": 10080.45,
+    "unidades_vendidas": 141
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Ray, Cunningham and Levine"
+    },
+    "ingresos_brutos": 6973.040000000001,
+    "unidades_vendidas": 207
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Jones, Cummings and Conway"
+    },
+    "ingresos_brutos": 6396.3,
+    "unidades_vendidas": 143
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Johns-Davis"
+    },
+    "ingresos_brutos": 6276.84,
+    "unidades_vendidas": 228
+  },
+  {
+    "_id": {
+      "categoria": "Electrónica",
+      "marca": "Mueller, Lindsey and Roberts"
+    },
+    "ingresos_brutos": 6158.2,
+    "unidades_vendidas": 220
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Gilbert, Stanley and Henry"
+    },
+    "ingresos_brutos": 6078.57,
+    "unidades_vendidas": 174
+  },
+  {
+    "_id": {
+      "categoria": "Deportes",
+      "marca": "Davis Ltd"
+    },
+    "ingresos_brutos": 5188.95,
+    "unidades_vendidas": 200
+  },
+  {
+    "_id": {
+      "categoria": "Ropa",
+      "marca": "Andrade, Gordon and Cruz"
+    },
+    "ingresos_brutos": 4155.32,
+    "unidades_vendidas": 262
+  },
+  {
+    "_id": {
+      "categoria": "Hogar",
+      "marca": "Webb Group"
+    },
+    "ingresos_brutos": 1377.76,
+    "unidades_vendidas": 241
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "_id": {
+      "producto_A": 8,
+      "producto_B": 31
+    },
+    "frecuencia_conjunta": 8
+  },
+  {
+    "_id": {
+      "producto_A": 61,
+      "producto_B": 74
+    },
+    "frecuencia_conjunta": 6
+  },
+  {
+    "_id": {
+      "producto_A": 31,
+      "producto_B": 35
+    },
+    "frecuencia_conjunta": 6
+  },
+  {
+    "_id": {
+      "producto_A": 13,
+      "producto_B": 22
+    },
+    "frecuencia_conjunta": 6
+  },
+  {
+    "_id": {
+      "producto_A": 13,
+      "producto_B": 76
+    },
+    "frecuencia_conjunta": 6
+  },
+  {
+    "_id": {
+      "producto_A": 7,
+      "producto_B": 34
+    },
+    "frecuencia_conjunta": 6
+  },
+  {
+    "_id": {
+      "producto_A": 20,
+      "producto_B": 52
+    },
+    "frecuencia_conjunta": 5
+  },
+  {
+    "_id": {
+      "producto_A": 20,
+      "producto_B": 45
+    },
+    "frecuencia_conjunta": 5
+  },
+  {
+    "_id": {
+      "producto_A": 18,
+      "producto_B": 73
+    },
+    "frecuencia_conjunta": 5
+  },
+  {
+    "_id": {
+      "producto_A": 6,
+      "producto_B": 13
+    },
+    "frecuencia_conjunta": 5
+  }
+]

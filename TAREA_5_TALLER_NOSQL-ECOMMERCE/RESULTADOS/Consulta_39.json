@@ -1,0 +1,704 @@
+[
+  {
+    "_id": 13,
+    "nombre": "Yes",
+    "categoria": "Hogar",
+    "precio_base": 388.97,
+    "unidades_vendidas": 342,
+    "precio_unit_promedio": 388.97,
+    "descuento_promedio_pct": 6.9
+  },
+  {
+    "_id": 6,
+    "nombre": "Son",
+    "categoria": "Ropa",
+    "precio_base": 363.67,
+    "unidades_vendidas": 298,
+    "precio_unit_promedio": 363.67,
+    "descuento_promedio_pct": 8.16
+  },
+  {
+    "_id": 41,
+    "nombre": "Challenge",
+    "categoria": "Electrónica",
+    "precio_base": 426.62,
+    "unidades_vendidas": 275,
+    "precio_unit_promedio": 426.62,
+    "descuento_promedio_pct": 4.35
+  },
+  {
+    "_id": 78,
+    "nombre": "Accept",
+    "categoria": "Hogar",
+    "precio_base": 217.88,
+    "unidades_vendidas": 274,
+    "precio_unit_promedio": 217.88,
+    "descuento_promedio_pct": 4.55
+  },
+  {
+    "_id": 40,
+    "nombre": "Born",
+    "categoria": "Hogar",
+    "precio_base": 42.04,
+    "unidades_vendidas": 273,
+    "precio_unit_promedio": 42.04,
+    "descuento_promedio_pct": 2.17
+  },
+  {
+    "_id": 20,
+    "nombre": "Relationship",
+    "categoria": "Deportes",
+    "precio_base": 345.9,
+    "unidades_vendidas": 272,
+    "precio_unit_promedio": 345.9,
+    "descuento_promedio_pct": 6.25
+  },
+  {
+    "_id": 51,
+    "nombre": "Plan",
+    "categoria": "Ropa",
+    "precio_base": 15.86,
+    "unidades_vendidas": 262,
+    "precio_unit_promedio": 15.86,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 74,
+    "nombre": "Debate",
+    "categoria": "Ropa",
+    "precio_base": 231.73,
+    "unidades_vendidas": 261,
+    "precio_unit_promedio": 231.73,
+    "descuento_promedio_pct": 10.42
+  },
+  {
+    "_id": 55,
+    "nombre": "Officer",
+    "categoria": "Ropa",
+    "precio_base": 367.52,
+    "unidades_vendidas": 258,
+    "precio_unit_promedio": 367.52,
+    "descuento_promedio_pct": 4.55
+  },
+  {
+    "_id": 73,
+    "nombre": "Security",
+    "categoria": "Ropa",
+    "precio_base": 259.05,
+    "unidades_vendidas": 251,
+    "precio_unit_promedio": 259.05,
+    "descuento_promedio_pct": 2.22
+  },
+  {
+    "_id": 45,
+    "nombre": "With",
+    "categoria": "Ropa",
+    "precio_base": 182.44,
+    "unidades_vendidas": 248,
+    "precio_unit_promedio": 182.44,
+    "descuento_promedio_pct": 6.82
+  },
+  {
+    "_id": 76,
+    "nombre": "Simple",
+    "categoria": "Hogar",
+    "precio_base": 141.13,
+    "unidades_vendidas": 244,
+    "precio_unit_promedio": 141.13,
+    "descuento_promedio_pct": 4.35
+  },
+  {
+    "_id": 12,
+    "nombre": "Budget",
+    "categoria": "Ropa",
+    "precio_base": 47.16,
+    "unidades_vendidas": 243,
+    "precio_unit_promedio": 47.16,
+    "descuento_promedio_pct": 2.44
+  },
+  {
+    "_id": 42,
+    "nombre": "Deal",
+    "categoria": "Deportes",
+    "precio_base": 436.83,
+    "unidades_vendidas": 242,
+    "precio_unit_promedio": 436.83,
+    "descuento_promedio_pct": 2.44
+  },
+  {
+    "_id": 16,
+    "nombre": "Wait",
+    "categoria": "Hogar",
+    "precio_base": 6.32,
+    "unidades_vendidas": 241,
+    "precio_unit_promedio": 6.32,
+    "descuento_promedio_pct": 6.98
+  },
+  {
+    "_id": 18,
+    "nombre": "Real",
+    "categoria": "Hogar",
+    "precio_base": 215.44,
+    "unidades_vendidas": 239,
+    "precio_unit_promedio": 215.44,
+    "descuento_promedio_pct": 7.14
+  },
+  {
+    "_id": 52,
+    "nombre": "Politics",
+    "categoria": "Electrónica",
+    "precio_base": 455.76,
+    "unidades_vendidas": 236,
+    "precio_unit_promedio": 455.76,
+    "descuento_promedio_pct": 6.82
+  },
+  {
+    "_id": 31,
+    "nombre": "Modern",
+    "categoria": "Electrónica",
+    "precio_base": 233.42,
+    "unidades_vendidas": 234,
+    "precio_unit_promedio": 233.42,
+    "descuento_promedio_pct": 8.57
+  },
+  {
+    "_id": 71,
+    "nombre": "Enter",
+    "categoria": "Electrónica",
+    "precio_base": 70.24,
+    "unidades_vendidas": 233,
+    "precio_unit_promedio": 70.24,
+    "descuento_promedio_pct": 12.2
+  },
+  {
+    "_id": 8,
+    "nombre": "Pretty",
+    "categoria": "Ropa",
+    "precio_base": 27.53,
+    "unidades_vendidas": 228,
+    "precio_unit_promedio": 27.53,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 25,
+    "nombre": "Time",
+    "categoria": "Hogar",
+    "precio_base": 168.25,
+    "unidades_vendidas": 227,
+    "precio_unit_promedio": 168.25,
+    "descuento_promedio_pct": 2.5
+  },
+  {
+    "_id": 79,
+    "nombre": "Among",
+    "categoria": "Electrónica",
+    "precio_base": 159.71,
+    "unidades_vendidas": 225,
+    "precio_unit_promedio": 159.71,
+    "descuento_promedio_pct": 5.13
+  },
+  {
+    "_id": 64,
+    "nombre": "Few",
+    "categoria": "Deportes",
+    "precio_base": 295.73,
+    "unidades_vendidas": 225,
+    "precio_unit_promedio": 295.73,
+    "descuento_promedio_pct": 2.44
+  },
+  {
+    "_id": 34,
+    "nombre": "Remain",
+    "categoria": "Deportes",
+    "precio_base": 173.24,
+    "unidades_vendidas": 225,
+    "precio_unit_promedio": 173.24,
+    "descuento_promedio_pct": 7.32
+  },
+  {
+    "_id": 56,
+    "nombre": "Project",
+    "categoria": "Hogar",
+    "precio_base": 394.32,
+    "unidades_vendidas": 223,
+    "precio_unit_promedio": 394.32,
+    "descuento_promedio_pct": 5.41
+  },
+  {
+    "_id": 29,
+    "nombre": "Machine",
+    "categoria": "Ropa",
+    "precio_base": 221.87,
+    "unidades_vendidas": 222,
+    "precio_unit_promedio": 221.87,
+    "descuento_promedio_pct": 5.71
+  },
+  {
+    "_id": 57,
+    "nombre": "Send",
+    "categoria": "Ropa",
+    "precio_base": 457.45,
+    "unidades_vendidas": 221,
+    "precio_unit_promedio": 457.45,
+    "descuento_promedio_pct": 4.55
+  },
+  {
+    "_id": 68,
+    "nombre": "Economy",
+    "categoria": "Electrónica",
+    "precio_base": 30.04,
+    "unidades_vendidas": 220,
+    "precio_unit_promedio": 30.04,
+    "descuento_promedio_pct": 7.89
+  },
+  {
+    "_id": 22,
+    "nombre": "Energy",
+    "categoria": "Electrónica",
+    "precio_base": 499.79,
+    "unidades_vendidas": 217,
+    "precio_unit_promedio": 499.79,
+    "descuento_promedio_pct": 2.44
+  },
+  {
+    "_id": 15,
+    "nombre": "Her",
+    "categoria": "Hogar",
+    "precio_base": 314.63,
+    "unidades_vendidas": 216,
+    "precio_unit_promedio": 314.63,
+    "descuento_promedio_pct": 8.11
+  },
+  {
+    "_id": 61,
+    "nombre": "Small",
+    "categoria": "Ropa",
+    "precio_base": 458.05,
+    "unidades_vendidas": 212,
+    "precio_unit_promedio": 458.05,
+    "descuento_promedio_pct": 10.26
+  },
+  {
+    "_id": 65,
+    "nombre": "Find",
+    "categoria": "Deportes",
+    "precio_base": 469.83,
+    "unidades_vendidas": 211,
+    "precio_unit_promedio": 469.83,
+    "descuento_promedio_pct": 5.13
+  },
+  {
+    "_id": 38,
+    "nombre": "Doctor",
+    "categoria": "Hogar",
+    "precio_base": 250.19,
+    "unidades_vendidas": 210,
+    "precio_unit_promedio": 250.19,
+    "descuento_promedio_pct": 13.89
+  },
+  {
+    "_id": 43,
+    "nombre": "Dinner",
+    "categoria": "Ropa",
+    "precio_base": 498.73,
+    "unidades_vendidas": 207,
+    "precio_unit_promedio": 498.73,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 48,
+    "nombre": "On",
+    "categoria": "Ropa",
+    "precio_base": 340.42,
+    "unidades_vendidas": 207,
+    "precio_unit_promedio": 340.42,
+    "descuento_promedio_pct": 5
+  },
+  {
+    "_id": 19,
+    "nombre": "Network",
+    "categoria": "Electrónica",
+    "precio_base": 34.52,
+    "unidades_vendidas": 207,
+    "precio_unit_promedio": 34.52,
+    "descuento_promedio_pct": 2.7
+  },
+  {
+    "_id": 27,
+    "nombre": "Fall",
+    "categoria": "Electrónica",
+    "precio_base": 330.54,
+    "unidades_vendidas": 203,
+    "precio_unit_promedio": 330.54,
+    "descuento_promedio_pct": 2.78
+  },
+  {
+    "_id": 10,
+    "nombre": "Loss",
+    "categoria": "Hogar",
+    "precio_base": 482.92,
+    "unidades_vendidas": 202,
+    "precio_unit_promedio": 482.92,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 35,
+    "nombre": "Arm",
+    "categoria": "Deportes",
+    "precio_base": 433.3,
+    "unidades_vendidas": 201,
+    "precio_unit_promedio": 433.3,
+    "descuento_promedio_pct": 2.44
+  },
+  {
+    "_id": 28,
+    "nombre": "Question",
+    "categoria": "Deportes",
+    "precio_base": 314.58,
+    "unidades_vendidas": 200,
+    "precio_unit_promedio": 314.58,
+    "descuento_promedio_pct": 5.71
+  },
+  {
+    "_id": 37,
+    "nombre": "Local",
+    "categoria": "Deportes",
+    "precio_base": 26.61,
+    "unidades_vendidas": 200,
+    "precio_unit_promedio": 26.61,
+    "descuento_promedio_pct": 3.03
+  },
+  {
+    "_id": 66,
+    "nombre": "Her",
+    "categoria": "Hogar",
+    "precio_base": 428.45,
+    "unidades_vendidas": 199,
+    "precio_unit_promedio": 428.45,
+    "descuento_promedio_pct": 2.94
+  },
+  {
+    "_id": 50,
+    "nombre": "Side",
+    "categoria": "Deportes",
+    "precio_base": 427.4,
+    "unidades_vendidas": 199,
+    "precio_unit_promedio": 427.4,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 44,
+    "nombre": "Ground",
+    "categoria": "Electrónica",
+    "precio_base": 224.62,
+    "unidades_vendidas": 196,
+    "precio_unit_promedio": 224.62,
+    "descuento_promedio_pct": 15.38
+  },
+  {
+    "_id": 69,
+    "nombre": "Red",
+    "categoria": "Hogar",
+    "precio_base": 295.26,
+    "unidades_vendidas": 196,
+    "precio_unit_promedio": 295.26,
+    "descuento_promedio_pct": 2.56
+  },
+  {
+    "_id": 36,
+    "nombre": "Opportunity",
+    "categoria": "Deportes",
+    "precio_base": 230.4,
+    "unidades_vendidas": 196,
+    "precio_unit_promedio": 230.4,
+    "descuento_promedio_pct": 2.7
+  },
+  {
+    "_id": 26,
+    "nombre": "Bad",
+    "categoria": "Electrónica",
+    "precio_base": 230.14,
+    "unidades_vendidas": 194,
+    "precio_unit_promedio": 230.14,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 7,
+    "nombre": "Record",
+    "categoria": "Hogar",
+    "precio_base": 151.64,
+    "unidades_vendidas": 194,
+    "precio_unit_promedio": 151.64,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 46,
+    "nombre": "Little",
+    "categoria": "Hogar",
+    "precio_base": 89.14,
+    "unidades_vendidas": 194,
+    "precio_unit_promedio": 89.14,
+    "descuento_promedio_pct": 3.23
+  },
+  {
+    "_id": 49,
+    "nombre": "Movie",
+    "categoria": "Ropa",
+    "precio_base": 321.27,
+    "unidades_vendidas": 193,
+    "precio_unit_promedio": 321.27,
+    "descuento_promedio_pct": 8.57
+  },
+  {
+    "_id": 5,
+    "nombre": "Suddenly",
+    "categoria": "Hogar",
+    "precio_base": 161.2,
+    "unidades_vendidas": 191,
+    "precio_unit_promedio": 161.2,
+    "descuento_promedio_pct": 3.33
+  },
+  {
+    "_id": 63,
+    "nombre": "Argue",
+    "categoria": "Hogar",
+    "precio_base": 444.19,
+    "unidades_vendidas": 191,
+    "precio_unit_promedio": 444.19,
+    "descuento_promedio_pct": 6.25
+  },
+  {
+    "_id": 30,
+    "nombre": "Tough",
+    "categoria": "Hogar",
+    "precio_base": 356.34,
+    "unidades_vendidas": 190,
+    "precio_unit_promedio": 356.34,
+    "descuento_promedio_pct": 7.69
+  },
+  {
+    "_id": 9,
+    "nombre": "Teacher",
+    "categoria": "Deportes",
+    "precio_base": 55.78,
+    "unidades_vendidas": 190,
+    "precio_unit_promedio": 55.78,
+    "descuento_promedio_pct": 2.78
+  },
+  {
+    "_id": 67,
+    "nombre": "Sister",
+    "categoria": "Electrónica",
+    "precio_base": 202.08,
+    "unidades_vendidas": 185,
+    "precio_unit_promedio": 202.08,
+    "descuento_promedio_pct": 7.89
+  },
+  {
+    "_id": 62,
+    "nombre": "Necessary",
+    "categoria": "Deportes",
+    "precio_base": 62.75,
+    "unidades_vendidas": 183,
+    "precio_unit_promedio": 62.75,
+    "descuento_promedio_pct": 5.88
+  },
+  {
+    "_id": 77,
+    "nombre": "Everything",
+    "categoria": "Ropa",
+    "precio_base": 229.59,
+    "unidades_vendidas": 181,
+    "precio_unit_promedio": 229.59,
+    "descuento_promedio_pct": 6.25
+  },
+  {
+    "_id": 33,
+    "nombre": "Present",
+    "categoria": "Hogar",
+    "precio_base": 461.32,
+    "unidades_vendidas": 180,
+    "precio_unit_promedio": 461.32,
+    "descuento_promedio_pct": 6.45
+  },
+  {
+    "_id": 54,
+    "nombre": "Play",
+    "categoria": "Hogar",
+    "precio_base": 315.98,
+    "unidades_vendidas": 178,
+    "precio_unit_promedio": 315.98,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 53,
+    "nombre": "Financial",
+    "categoria": "Ropa",
+    "precio_base": 113.41,
+    "unidades_vendidas": 178,
+    "precio_unit_promedio": 113.41,
+    "descuento_promedio_pct": 6.25
+  },
+  {
+    "_id": 59,
+    "nombre": "Rule",
+    "categoria": "Electrónica",
+    "precio_base": 135.91,
+    "unidades_vendidas": 178,
+    "precio_unit_promedio": 135.91,
+    "descuento_promedio_pct": 7.5
+  },
+  {
+    "_id": 3,
+    "nombre": "Everything",
+    "categoria": "Hogar",
+    "precio_base": 156.57,
+    "unidades_vendidas": 175,
+    "precio_unit_promedio": 156.57,
+    "descuento_promedio_pct": 7.14
+  },
+  {
+    "_id": 80,
+    "nombre": "Approach",
+    "categoria": "Deportes",
+    "precio_base": 38.23,
+    "unidades_vendidas": 174,
+    "precio_unit_promedio": 38.23,
+    "descuento_promedio_pct": 6.25
+  },
+  {
+    "_id": 11,
+    "nombre": "Mean",
+    "categoria": "Electrónica",
+    "precio_base": 290.63,
+    "unidades_vendidas": 174,
+    "precio_unit_promedio": 290.63,
+    "descuento_promedio_pct": 3.7
+  },
+  {
+    "_id": 32,
+    "nombre": "Onto",
+    "categoria": "Ropa",
+    "precio_base": 210.67,
+    "unidades_vendidas": 173,
+    "precio_unit_promedio": 210.67,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 70,
+    "nombre": "Keep",
+    "categoria": "Ropa",
+    "precio_base": 429.91,
+    "unidades_vendidas": 169,
+    "precio_unit_promedio": 429.91,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 4,
+    "nombre": "Two",
+    "categoria": "Ropa",
+    "precio_base": 179.15,
+    "unidades_vendidas": 168,
+    "precio_unit_promedio": 179.15,
+    "descuento_promedio_pct": 10.34
+  },
+  {
+    "_id": 17,
+    "nombre": "Budget",
+    "categoria": "Ropa",
+    "precio_base": 352.98,
+    "unidades_vendidas": 162,
+    "precio_unit_promedio": 352.98,
+    "descuento_promedio_pct": 2.86
+  },
+  {
+    "_id": 14,
+    "nombre": "Meeting",
+    "categoria": "Deportes",
+    "precio_base": 156.16,
+    "unidades_vendidas": 161,
+    "precio_unit_promedio": 156.16,
+    "descuento_promedio_pct": 2.86
+  },
+  {
+    "_id": 21,
+    "nombre": "Present",
+    "categoria": "Electrónica",
+    "precio_base": 301.03,
+    "unidades_vendidas": 156,
+    "precio_unit_promedio": 301.03,
+    "descuento_promedio_pct": 3.23
+  },
+  {
+    "_id": 72,
+    "nombre": "Themselves",
+    "categoria": "Electrónica",
+    "precio_base": 67.75,
+    "unidades_vendidas": 155,
+    "precio_unit_promedio": 67.75,
+    "descuento_promedio_pct": 3.33
+  },
+  {
+    "_id": 60,
+    "nombre": "Media",
+    "categoria": "Deportes",
+    "precio_base": 412.1,
+    "unidades_vendidas": 154,
+    "precio_unit_promedio": 412.1,
+    "descuento_promedio_pct": 0
+  },
+  {
+    "_id": 75,
+    "nombre": "Result",
+    "categoria": "Electrónica",
+    "precio_base": 247.68,
+    "unidades_vendidas": 153,
+    "precio_unit_promedio": 247.68,
+    "descuento_promedio_pct": 3.45
+  },
+  {
+    "_id": 2,
+    "nombre": "Quickly",
+    "categoria": "Deportes",
+    "precio_base": 324.72,
+    "unidades_vendidas": 150,
+    "precio_unit_promedio": 324.72,
+    "descuento_promedio_pct": 4
+  },
+  {
+    "_id": 1,
+    "nombre": "State",
+    "categoria": "Hogar",
+    "precio_base": 47.38,
+    "unidades_vendidas": 143,
+    "precio_unit_promedio": 47.38,
+    "descuento_promedio_pct": 7.14
+  },
+  {
+    "_id": 58,
+    "nombre": "Cause",
+    "categoria": "Electrónica",
+    "precio_base": 74.67,
+    "unidades_vendidas": 141,
+    "precio_unit_promedio": 74.67,
+    "descuento_promedio_pct": 7.41
+  },
+  {
+    "_id": 23,
+    "nombre": "Image",
+    "categoria": "Deportes",
+    "precio_base": 261.89,
+    "unidades_vendidas": 118,
+    "precio_unit_promedio": 261.89,
+    "descuento_promedio_pct": 8
+  },
+  {
+    "_id": 24,
+    "nombre": "Wait",
+    "categoria": "Deportes",
+    "precio_base": 484.68,
+    "unidades_vendidas": 118,
+    "precio_unit_promedio": 484.68,
+    "descuento_promedio_pct": 11.54
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "numero_ordenes": 7,
+    "mes": "2024-11",
+    "ingresos_totales": 28463.55,
+    "clientes_unicos": 7
+  },
+  {
+    "numero_ordenes": 41,
+    "mes": "2024-12",
+    "ingresos_totales": 155537.26,
+    "clientes_unicos": 39
+  },
+  {
+    "numero_ordenes": 48,
+    "mes": "2025-01",
+    "ingresos_totales": 207091.51,
+    "clientes_unicos": 43
+  },
+  {
+    "numero_ordenes": 41,
+    "mes": "2025-02",
+    "ingresos_totales": 168084.39,
+    "clientes_unicos": 39
+  },
+  {
+    "numero_ordenes": 50,
+    "mes": "2025-03",
+    "ingresos_totales": 183535.77,
+    "clientes_unicos": 48
+  },
+  {
+    "numero_ordenes": 54,
+    "mes": "2025-04",
+    "ingresos_totales": 185428.45,
+    "clientes_unicos": 50
+  },
+  {
+    "numero_ordenes": 31,
+    "mes": "2025-05",
+    "ingresos_totales": 126873.66,
+    "clientes_unicos": 31
+  },
+  {
+    "numero_ordenes": 47,
+    "mes": "2025-06",
+    "ingresos_totales": 201118.15,
+    "clientes_unicos": 45
+  },
+  {
+    "numero_ordenes": 40,
+    "mes": "2025-07",
+    "ingresos_totales": 171506.14,
+    "clientes_unicos": 39
+  },
+  {
+    "numero_ordenes": 41,
+    "mes": "2025-08",
+    "ingresos_totales": 168034.28,
+    "clientes_unicos": 41
+  },
+  {
+    "numero_ordenes": 40,
+    "mes": "2025-09",
+    "ingresos_totales": 177145.97,
+    "clientes_unicos": 37
+  },
+  {
+    "numero_ordenes": 43,
+    "mes": "2025-10",
+    "ingresos_totales": 177010.12,
+    "clientes_unicos": 40
+  },
+  {
+    "numero_ordenes": 45,
+    "mes": "2025-11",
+    "ingresos_totales": 215710.2,
+    "clientes_unicos": 41
+  },
+  {
+    "numero_ordenes": 36,
+    "mes": "2025-12",
+    "ingresos_totales": 130301.32,
+    "clientes_unicos": 32
+  },
+  {
+    "numero_ordenes": 42,
+    "mes": "2026-01",
+    "ingresos_totales": 159489.52,
+    "clientes_unicos": 39
+  },
+  {
+    "numero_ordenes": 39,
+    "mes": "2026-02",
+    "ingresos_totales": 179079.11,
+    "clientes_unicos": 37
+  },
+  {
+    "numero_ordenes": 34,
+    "mes": "2026-03",
+    "ingresos_totales": 117184.51,
+    "clientes_unicos": 33
+  },
+  {
+    "numero_ordenes": 37,
+    "mes": "2026-04",
+    "ingresos_totales": 143959.3,
+    "clientes_unicos": 35
+  },
+  {
+    "numero_ordenes": 43,
+    "mes": "2026-05",
+    "ingresos_totales": 168968.32,
+    "clientes_unicos": 36
+  },
+  {
+    "numero_ordenes": 44,
+    "mes": "2026-06",
+    "ingresos_totales": 171621.9,
+    "clientes_unicos": 38
+  },
+  {
+    "numero_ordenes": 37,
+    "mes": "2026-07",
+    "ingresos_totales": 152132.57,
+    "clientes_unicos": 33
+  },
+  {
+    "numero_ordenes": 51,
+    "mes": "2026-08",
+    "ingresos_totales": 253231.02,
+    "clientes_unicos": 46
+  },
+  {
+    "numero_ordenes": 39,
+    "mes": "2026-09",
+    "ingresos_totales": 141109.97,
+    "clientes_unicos": 35
+  },
+  {
+    "numero_ordenes": 54,
+    "mes": "2026-10",
+    "ingresos_totales": 207807.59,
+    "clientes_unicos": 50
+  },
+  {
+    "numero_ordenes": 29,
+    "mes": "2026-11",
+    "ingresos_totales": 146133.49,
+    "clientes_unicos": 27
+  }
+]

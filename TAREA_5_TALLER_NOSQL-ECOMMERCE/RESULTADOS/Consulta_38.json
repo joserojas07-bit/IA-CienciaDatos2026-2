@@ -1,0 +1,1369 @@
+[
+  {
+    "inconsistencia_financiera": [
+      {
+        "_id": 6,
+        "total_orden": 8721.89,
+        "suma_items": 8492.89,
+        "diferencia": 229
+      },
+      {
+        "_id": 20,
+        "total_orden": 2106.56,
+        "suma_items": 356.56,
+        "diferencia": 1750
+      },
+      {
+        "_id": 25,
+        "total_orden": 2894.88,
+        "suma_items": 1438.88,
+        "diferencia": 1456
+      },
+      {
+        "_id": 35,
+        "total_orden": 4840.02,
+        "suma_items": 4504.02,
+        "diferencia": 336
+      },
+      {
+        "_id": 37,
+        "total_orden": 2770.4,
+        "suma_items": 2301.4,
+        "diferencia": 469
+      },
+      {
+        "_id": 43,
+        "total_orden": null,
+        "suma_items": 2722.79,
+        "diferencia": 2722.79
+      },
+      {
+        "_id": 47,
+        "total_orden": 6285.13,
+        "suma_items": 4541.13,
+        "diferencia": 1744
+      },
+      {
+        "_id": 54,
+        "total_orden": 3880,
+        "suma_items": 0,
+        "diferencia": 3880
+      },
+      {
+        "_id": 78,
+        "total_orden": 2090.12,
+        "suma_items": 1364.12,
+        "diferencia": 726
+      },
+      {
+        "_id": 83,
+        "total_orden": 7020.48,
+        "suma_items": 5915.48,
+        "diferencia": 1105
+      },
+      {
+        "_id": 89,
+        "total_orden": null,
+        "suma_items": 2411.73,
+        "diferencia": 2411.73
+      },
+      {
+        "_id": 99,
+        "total_orden": 1296,
+        "suma_items": 0,
+        "diferencia": 1296
+      },
+      {
+        "_id": 106,
+        "total_orden": 2543.46,
+        "suma_items": 2113.46,
+        "diferencia": 430
+      },
+      {
+        "_id": 111,
+        "total_orden": null,
+        "suma_items": 3308.17,
+        "diferencia": 3308.17
+      },
+      {
+        "_id": 128,
+        "total_orden": 1017.84,
+        "suma_items": 909.84,
+        "diferencia": 108
+      },
+      {
+        "_id": 141,
+        "total_orden": 4607.28,
+        "suma_items": 3857.28,
+        "diferencia": 750
+      },
+      {
+        "_id": 143,
+        "total_orden": 5495.97,
+        "suma_items": 5107.97,
+        "diferencia": 388
+      },
+      {
+        "_id": 145,
+        "total_orden": 6215.23,
+        "suma_items": 5325.23,
+        "diferencia": 890
+      },
+      {
+        "_id": 159,
+        "total_orden": null,
+        "suma_items": 5098.38,
+        "diferencia": 5098.38
+      },
+      {
+        "_id": 162,
+        "total_orden": 804.76,
+        "suma_items": 750.76,
+        "diferencia": 54
+      },
+      {
+        "_id": 167,
+        "total_orden": 6762.22,
+        "suma_items": 5661.22,
+        "diferencia": 1101
+      },
+      {
+        "_id": 170,
+        "total_orden": 5997.29,
+        "suma_items": 4637.29,
+        "diferencia": 1360
+      },
+      {
+        "_id": 173,
+        "total_orden": 3404.27,
+        "suma_items": 2780.27,
+        "diferencia": 624
+      },
+      {
+        "_id": 184,
+        "total_orden": 4804.34,
+        "suma_items": 2986.34,
+        "diferencia": 1818
+      },
+      {
+        "_id": 197,
+        "total_orden": 3728.71,
+        "suma_items": 3418.71,
+        "diferencia": 310
+      },
+      {
+        "_id": 214,
+        "total_orden": 378,
+        "suma_items": 0,
+        "diferencia": 378
+      },
+      {
+        "_id": 218,
+        "total_orden": 4874.01,
+        "suma_items": 4704.01,
+        "diferencia": 170
+      },
+      {
+        "_id": 232,
+        "total_orden": 8769.25,
+        "suma_items": 8501.25,
+        "diferencia": 268
+      },
+      {
+        "_id": 251,
+        "total_orden": 3637.17,
+        "suma_items": 3567.17,
+        "diferencia": 70
+      },
+      {
+        "_id": 252,
+        "total_orden": null,
+        "suma_items": 6217.83,
+        "diferencia": 6217.83
+      },
+      {
+        "_id": 254,
+        "total_orden": 7894.86,
+        "suma_items": 6508.86,
+        "diferencia": 1386
+      },
+      {
+        "_id": 257,
+        "total_orden": 5680.26,
+        "suma_items": 4530.26,
+        "diferencia": 1150
+      },
+      {
+        "_id": 259,
+        "total_orden": 7751.65,
+        "suma_items": 7541.65,
+        "diferencia": 210
+      },
+      {
+        "_id": 273,
+        "total_orden": 2267.76,
+        "suma_items": 993.76,
+        "diferencia": 1274
+      },
+      {
+        "_id": 280,
+        "total_orden": null,
+        "suma_items": 6111.66,
+        "diferencia": 6111.66
+      },
+      {
+        "_id": 289,
+        "total_orden": 8035.9,
+        "suma_items": 6757.9,
+        "diferencia": 1278
+      },
+      {
+        "_id": 290,
+        "total_orden": 3096.89,
+        "suma_items": 1526.89,
+        "diferencia": 1570
+      },
+      {
+        "_id": 300,
+        "total_orden": null,
+        "suma_items": 2160.53,
+        "diferencia": 2160.53
+      },
+      {
+        "_id": 301,
+        "total_orden": 1970.44,
+        "suma_items": 1940.44,
+        "diferencia": 30
+      },
+      {
+        "_id": 303,
+        "total_orden": 8950.67,
+        "suma_items": 7550.67,
+        "diferencia": 1400
+      },
+      {
+        "_id": 308,
+        "total_orden": 4766.35,
+        "suma_items": 4631.35,
+        "diferencia": 135
+      },
+      {
+        "_id": 311,
+        "total_orden": 4580,
+        "suma_items": 0,
+        "diferencia": 4580
+      },
+      {
+        "_id": 320,
+        "total_orden": 3178.35,
+        "suma_items": 1478.35,
+        "diferencia": 1700
+      },
+      {
+        "_id": 323,
+        "total_orden": null,
+        "suma_items": 454.92,
+        "diferencia": 454.92
+      },
+      {
+        "_id": 330,
+        "total_orden": 3330.58,
+        "suma_items": 1446.58,
+        "diferencia": 1884
+      },
+      {
+        "_id": 333,
+        "total_orden": 5634.24,
+        "suma_items": 3306.24,
+        "diferencia": 2328
+      },
+      {
+        "_id": 339,
+        "total_orden": null,
+        "suma_items": 4312.39,
+        "diferencia": 4312.39
+      },
+      {
+        "_id": 340,
+        "total_orden": 752.96,
+        "suma_items": 620.96,
+        "diferencia": 132
+      },
+      {
+        "_id": 342,
+        "total_orden": 8231.06,
+        "suma_items": 7881.06,
+        "diferencia": 350
+      },
+      {
+        "_id": 350,
+        "total_orden": 8973.08,
+        "suma_items": 6417.08,
+        "diferencia": 2556
+      },
+      {
+        "_id": 352,
+        "total_orden": 11410.04,
+        "suma_items": 10738.04,
+        "diferencia": 672
+      },
+      {
+        "_id": 356,
+        "total_orden": 3548.9,
+        "suma_items": 2393.9,
+        "diferencia": 1155
+      },
+      {
+        "_id": 365,
+        "total_orden": 6936.16,
+        "suma_items": 6862.16,
+        "diferencia": 74
+      },
+      {
+        "_id": 367,
+        "total_orden": 1736,
+        "suma_items": 0,
+        "diferencia": 1736
+      },
+      {
+        "_id": 369,
+        "total_orden": 3375.14,
+        "suma_items": 2507.14,
+        "diferencia": 868
+      },
+      {
+        "_id": 370,
+        "total_orden": null,
+        "suma_items": 3366.93,
+        "diferencia": 3366.93
+      },
+      {
+        "_id": 371,
+        "total_orden": 8053.42,
+        "suma_items": 6601.42,
+        "diferencia": 1452
+      },
+      {
+        "_id": 411,
+        "total_orden": null,
+        "suma_items": 3382.46,
+        "diferencia": 3382.46
+      },
+      {
+        "_id": 413,
+        "total_orden": 3992,
+        "suma_items": 0,
+        "diferencia": 3992
+      },
+      {
+        "_id": 429,
+        "total_orden": 5354.89,
+        "suma_items": 2612.89,
+        "diferencia": 2742
+      },
+      {
+        "_id": 431,
+        "total_orden": 1135.02,
+        "suma_items": 448.02,
+        "diferencia": 687
+      },
+      {
+        "_id": 433,
+        "total_orden": 1452,
+        "suma_items": 0,
+        "diferencia": 1452
+      },
+      {
+        "_id": 442,
+        "total_orden": 2590.78,
+        "suma_items": 2290.78,
+        "diferencia": 300
+      },
+      {
+        "_id": 448,
+        "total_orden": 8065.39,
+        "suma_items": 6427.39,
+        "diferencia": 1638
+      },
+      {
+        "_id": 450,
+        "total_orden": 2887.39,
+        "suma_items": 423.39,
+        "diferencia": 2464
+      },
+      {
+        "_id": 456,
+        "total_orden": 7981.4,
+        "suma_items": 6991.4,
+        "diferencia": 990
+      },
+      {
+        "_id": 457,
+        "total_orden": null,
+        "suma_items": 1297.76,
+        "diferencia": 1297.76
+      },
+      {
+        "_id": 464,
+        "total_orden": 2760.64,
+        "suma_items": 2572.64,
+        "diferencia": 188
+      },
+      {
+        "_id": 486,
+        "total_orden": null,
+        "suma_items": 2476.8,
+        "diferencia": 2476.8
+      },
+      {
+        "_id": 487,
+        "total_orden": 3519.92,
+        "suma_items": 3025.92,
+        "diferencia": 494
+      },
+      {
+        "_id": 497,
+        "total_orden": null,
+        "suma_items": 2539.76,
+        "diferencia": 2539.76
+      },
+      {
+        "_id": 498,
+        "total_orden": 6675.39,
+        "suma_items": 5419.39,
+        "diferencia": 1256
+      },
+      {
+        "_id": 503,
+        "total_orden": 7343.26,
+        "suma_items": 4983.26,
+        "diferencia": 2360
+      },
+      {
+        "_id": 514,
+        "total_orden": 10375.68,
+        "suma_items": 3593.68,
+        "diferencia": 6782
+      },
+      {
+        "_id": 520,
+        "total_orden": 2220,
+        "suma_items": 0,
+        "diferencia": 2220
+      },
+      {
+        "_id": 529,
+        "total_orden": 1636.72,
+        "suma_items": 97.72,
+        "diferencia": 1539
+      },
+      {
+        "_id": 542,
+        "total_orden": 5424.63,
+        "suma_items": 3004.63,
+        "diferencia": 2420
+      },
+      {
+        "_id": 547,
+        "total_orden": 7609.4,
+        "suma_items": 1382.4,
+        "diferencia": 6227
+      },
+      {
+        "_id": 550,
+        "total_orden": 3368.58,
+        "suma_items": 2503.58,
+        "diferencia": 865
+      },
+      {
+        "_id": 552,
+        "total_orden": 3790.42,
+        "suma_items": 340.42,
+        "diferencia": 3450
+      },
+      {
+        "_id": 559,
+        "total_orden": 6154.59,
+        "suma_items": 5371.59,
+        "diferencia": 783
+      },
+      {
+        "_id": 577,
+        "total_orden": null,
+        "suma_items": 4962.68,
+        "diferencia": 4962.68
+      },
+      {
+        "_id": 593,
+        "total_orden": 12340.57,
+        "suma_items": 10065.57,
+        "diferencia": 2275
+      },
+      {
+        "_id": 595,
+        "total_orden": 2888.5,
+        "suma_items": 2486.5,
+        "diferencia": 402
+      },
+      {
+        "_id": 600,
+        "total_orden": 5707.79,
+        "suma_items": 4837.79,
+        "diferencia": 870
+      },
+      {
+        "_id": 636,
+        "total_orden": 3721.6,
+        "suma_items": 1837.6,
+        "diferencia": 1884
+      },
+      {
+        "_id": 638,
+        "total_orden": 5815.72,
+        "suma_items": 5680.72,
+        "diferencia": 135
+      },
+      {
+        "_id": 639,
+        "total_orden": 4307.25,
+        "suma_items": 1697.25,
+        "diferencia": 2610
+      },
+      {
+        "_id": 641,
+        "total_orden": 3264.45,
+        "suma_items": 2190.45,
+        "diferencia": 1074
+      },
+      {
+        "_id": 650,
+        "total_orden": 8532.28,
+        "suma_items": 7457.28,
+        "diferencia": 1075
+      },
+      {
+        "_id": 655,
+        "total_orden": 9790.98,
+        "suma_items": 8376.98,
+        "diferencia": 1414
+      },
+      {
+        "_id": 672,
+        "total_orden": 1546.59,
+        "suma_items": 370.59,
+        "diferencia": 1176
+      },
+      {
+        "_id": 673,
+        "total_orden": 7278.98,
+        "suma_items": 4958.98,
+        "diferencia": 2320
+      },
+      {
+        "_id": 676,
+        "total_orden": null,
+        "suma_items": 1285.08,
+        "diferencia": 1285.08
+      },
+      {
+        "_id": 683,
+        "total_orden": 1438.22,
+        "suma_items": 814.22,
+        "diferencia": 624
+      },
+      {
+        "_id": 689,
+        "total_orden": 110,
+        "suma_items": 0,
+        "diferencia": 110
+      },
+      {
+        "_id": 695,
+        "total_orden": 2574.2,
+        "suma_items": 210.2,
+        "diferencia": 2364
+      },
+      {
+        "_id": 696,
+        "total_orden": 6565.18,
+        "suma_items": 4318.18,
+        "diferencia": 2247
+      },
+      {
+        "_id": 706,
+        "total_orden": 1294.78,
+        "suma_items": 398.78,
+        "diferencia": 896
+      },
+      {
+        "_id": 708,
+        "total_orden": 9244.34,
+        "suma_items": 8328.34,
+        "diferencia": 916
+      },
+      {
+        "_id": 716,
+        "total_orden": 4660.27,
+        "suma_items": 2649.27,
+        "diferencia": 2011
+      },
+      {
+        "_id": 729,
+        "total_orden": 204.28,
+        "suma_items": 25.28,
+        "diferencia": 179
+      },
+      {
+        "_id": 733,
+        "total_orden": 4595.34,
+        "suma_items": 2069.34,
+        "diferencia": 2526
+      },
+      {
+        "_id": 744,
+        "total_orden": null,
+        "suma_items": 4657.44,
+        "diferencia": 4657.44
+      },
+      {
+        "_id": 750,
+        "total_orden": 6135.77,
+        "suma_items": 5022.77,
+        "diferencia": 1113
+      },
+      {
+        "_id": 753,
+        "total_orden": 1926,
+        "suma_items": 0,
+        "diferencia": 1926
+      },
+      {
+        "_id": 755,
+        "total_orden": 6765.97,
+        "suma_items": 4769.97,
+        "diferencia": 1996
+      },
+      {
+        "_id": 764,
+        "total_orden": 1815,
+        "suma_items": 0,
+        "diferencia": 1815
+      },
+      {
+        "_id": 772,
+        "total_orden": 3725.16,
+        "suma_items": 2620.16,
+        "diferencia": 1105
+      },
+      {
+        "_id": 773,
+        "total_orden": 3057.62,
+        "suma_items": 2022.62,
+        "diferencia": 1035
+      },
+      {
+        "_id": 775,
+        "total_orden": 5481.07,
+        "suma_items": 4704.07,
+        "diferencia": 777
+      },
+      {
+        "_id": 784,
+        "total_orden": 1337.67,
+        "suma_items": 1107.67,
+        "diferencia": 230
+      },
+      {
+        "_id": 788,
+        "total_orden": 7659.99,
+        "suma_items": 3779.99,
+        "diferencia": 3880
+      },
+      {
+        "_id": 790,
+        "total_orden": 5889.71,
+        "suma_items": 4258.71,
+        "diferencia": 1631
+      },
+      {
+        "_id": 795,
+        "total_orden": 7104.52,
+        "suma_items": 5733.52,
+        "diferencia": 1371
+      },
+      {
+        "_id": 804,
+        "total_orden": 6585.2,
+        "suma_items": 3591.2,
+        "diferencia": 2994
+      },
+      {
+        "_id": 808,
+        "total_orden": 4031.16,
+        "suma_items": 3386.16,
+        "diferencia": 645
+      },
+      {
+        "_id": 812,
+        "total_orden": 5949,
+        "suma_items": 0,
+        "diferencia": 5949
+      },
+      {
+        "_id": 823,
+        "total_orden": 6458.49,
+        "suma_items": 6428.49,
+        "diferencia": 30
+      },
+      {
+        "_id": 844,
+        "total_orden": 11099.46,
+        "suma_items": 9369.46,
+        "diferencia": 1730
+      },
+      {
+        "_id": 875,
+        "total_orden": 5400.4,
+        "suma_items": 3424.4,
+        "diferencia": 1976
+      },
+      {
+        "_id": 882,
+        "total_orden": 6829.4,
+        "suma_items": 3859.4,
+        "diferencia": 2970
+      },
+      {
+        "_id": 888,
+        "total_orden": 856,
+        "suma_items": 0,
+        "diferencia": 856
+      },
+      {
+        "_id": 892,
+        "total_orden": 6277.34,
+        "suma_items": 5819.34,
+        "diferencia": 458
+      },
+      {
+        "_id": 903,
+        "total_orden": 3944.67,
+        "suma_items": 2391.67,
+        "diferencia": 1553
+      },
+      {
+        "_id": 905,
+        "total_orden": 752.2,
+        "suma_items": 367.2,
+        "diferencia": 385
+      },
+      {
+        "_id": 908,
+        "total_orden": 3063.35,
+        "suma_items": 1813.35,
+        "diferencia": 1250
+      },
+      {
+        "_id": 914,
+        "total_orden": 7808.4,
+        "suma_items": 3118.4,
+        "diferencia": 4690
+      },
+      {
+        "_id": 925,
+        "total_orden": 6134.75,
+        "suma_items": 5994.75,
+        "diferencia": 140
+      },
+      {
+        "_id": 927,
+        "total_orden": 7065.8,
+        "suma_items": 6505.8,
+        "diferencia": 560
+      },
+      {
+        "_id": 931,
+        "total_orden": 4817.45,
+        "suma_items": 2600.45,
+        "diferencia": 2217
+      },
+      {
+        "_id": 933,
+        "total_orden": 4640.27,
+        "suma_items": 4336.27,
+        "diferencia": 304
+      },
+      {
+        "_id": 940,
+        "total_orden": null,
+        "suma_items": 3252.69,
+        "diferencia": 3252.69
+      },
+      {
+        "_id": 941,
+        "total_orden": 3504.64,
+        "suma_items": 930.64,
+        "diferencia": 2574
+      },
+      {
+        "_id": 951,
+        "total_orden": 960.26,
+        "suma_items": 732.26,
+        "diferencia": 228
+      },
+      {
+        "_id": 952,
+        "total_orden": 712,
+        "suma_items": 0,
+        "diferencia": 712
+      },
+      {
+        "_id": 954,
+        "total_orden": 8095.11,
+        "suma_items": 7423.11,
+        "diferencia": 672
+      },
+      {
+        "_id": 964,
+        "total_orden": 1513.39,
+        "suma_items": 1327.39,
+        "diferencia": 186
+      },
+      {
+        "_id": 966,
+        "total_orden": 4263.46,
+        "suma_items": 3291.46,
+        "diferencia": 972
+      },
+      {
+        "_id": 981,
+        "total_orden": 206.56,
+        "suma_items": 50.56,
+        "diferencia": 156
+      },
+      {
+        "_id": 983,
+        "total_orden": 4532.97,
+        "suma_items": 3188.97,
+        "diferencia": 1344
+      },
+      {
+        "_id": 987,
+        "total_orden": null,
+        "suma_items": 9845.32,
+        "diferencia": 9845.32
+      },
+      {
+        "_id": 995,
+        "total_orden": 7831.93,
+        "suma_items": 7690.93,
+        "diferencia": 141
+      },
+      {
+        "_id": 1001,
+        "total_orden": 3969,
+        "suma_items": 2137,
+        "diferencia": 1832
+      },
+      {
+        "_id": 1002,
+        "total_orden": 5148.2,
+        "suma_items": 3404.2,
+        "diferencia": 1744
+      },
+      {
+        "_id": 1011,
+        "total_orden": null,
+        "suma_items": 1324.35,
+        "diferencia": 1324.35
+      },
+      {
+        "_id": 1013,
+        "total_orden": null,
+        "suma_items": 4171.1,
+        "diferencia": 4171.1
+      },
+      {
+        "_id": 1025,
+        "total_orden": 6423.91,
+        "suma_items": 5646.91,
+        "diferencia": 777
+      },
+      {
+        "_id": 1026,
+        "total_orden": 4564.89,
+        "suma_items": 4112.89,
+        "diferencia": 452
+      },
+      {
+        "_id": 1027,
+        "total_orden": 4322.04,
+        "suma_items": 3980.04,
+        "diferencia": 342
+      },
+      {
+        "_id": 1047,
+        "total_orden": 188,
+        "suma_items": 0,
+        "diferencia": 188
+      },
+      {
+        "_id": 1071,
+        "total_orden": 9602.72,
+        "suma_items": 7355.72,
+        "diferencia": 2247
+      },
+      {
+        "_id": 1076,
+        "total_orden": 7826.64,
+        "suma_items": 922.64,
+        "diferencia": 6904
+      },
+      {
+        "_id": 1079,
+        "total_orden": 9965.89,
+        "suma_items": 7545.89,
+        "diferencia": 2420
+      },
+      {
+        "_id": 1081,
+        "total_orden": 5585.66,
+        "suma_items": 5338.66,
+        "diferencia": 247
+      },
+      {
+        "_id": 1082,
+        "total_orden": 8845.72,
+        "suma_items": 5635.72,
+        "diferencia": 3210
+      },
+      {
+        "_id": 1085,
+        "total_orden": 7200.12,
+        "suma_items": 3990.12,
+        "diferencia": 3210
+      },
+      {
+        "_id": 1088,
+        "total_orden": 6483.36,
+        "suma_items": 3343.36,
+        "diferencia": 3140
+      },
+      {
+        "_id": 1090,
+        "total_orden": null,
+        "suma_items": 5759.93,
+        "diferencia": 5759.93
+      },
+      {
+        "_id": 1093,
+        "total_orden": 7644.09,
+        "suma_items": 5103.09,
+        "diferencia": 2541
+      },
+      {
+        "_id": 1097,
+        "total_orden": 3938.92,
+        "suma_items": 3893.92,
+        "diferencia": 45
+      },
+      {
+        "_id": 1098,
+        "total_orden": 479.73,
+        "suma_items": 344.73,
+        "diferencia": 135
+      },
+      {
+        "_id": 1102,
+        "total_orden": 2967.46,
+        "suma_items": 76.46,
+        "diferencia": 2891
+      },
+      {
+        "_id": 1110,
+        "total_orden": 5936.57,
+        "suma_items": 5726.57,
+        "diferencia": 210
+      },
+      {
+        "_id": 1115,
+        "total_orden": 3938.84,
+        "suma_items": 3042.84,
+        "diferencia": 896
+      },
+      {
+        "_id": 1123,
+        "total_orden": 14288.02,
+        "suma_items": 11796.02,
+        "diferencia": 2492
+      },
+      {
+        "_id": 1125,
+        "total_orden": 6315.76,
+        "suma_items": 3111.76,
+        "diferencia": 3204
+      },
+      {
+        "_id": 1136,
+        "total_orden": 8051.54,
+        "suma_items": 3744.54,
+        "diferencia": 4307
+      },
+      {
+        "_id": 1166,
+        "total_orden": 13082.33,
+        "suma_items": 10912.33,
+        "diferencia": 2170
+      },
+      {
+        "_id": 1168,
+        "total_orden": 13766.28,
+        "suma_items": 10866.28,
+        "diferencia": 2900
+      },
+      {
+        "_id": 1183,
+        "total_orden": 2574.46,
+        "suma_items": 1499.46,
+        "diferencia": 1075
+      },
+      {
+        "_id": 1191,
+        "total_orden": 5179.24,
+        "suma_items": 3919.24,
+        "diferencia": 1260
+      },
+      {
+        "_id": 1194,
+        "total_orden": 6379.34,
+        "suma_items": 3739.34,
+        "diferencia": 2640
+      },
+      {
+        "_id": 1199,
+        "total_orden": 10458.16,
+        "suma_items": 7803.16,
+        "diferencia": 2655
+      },
+      {
+        "_id": 1206,
+        "total_orden": 3874.26,
+        "suma_items": 452.26,
+        "diferencia": 3422
+      },
+      {
+        "_id": 1207,
+        "total_orden": 11316.04,
+        "suma_items": 7928.04,
+        "diferencia": 3388
+      },
+      {
+        "_id": 1210,
+        "total_orden": 4034.9,
+        "suma_items": 2602.9,
+        "diferencia": 1432
+      },
+      {
+        "_id": 1216,
+        "total_orden": 4407.32,
+        "suma_items": 3036.32,
+        "diferencia": 1371
+      },
+      {
+        "_id": 1220,
+        "total_orden": 4438.57,
+        "suma_items": 3006.57,
+        "diferencia": 1432
+      },
+      {
+        "_id": 1228,
+        "total_orden": 15312.88,
+        "suma_items": 12281.88,
+        "diferencia": 3031
+      },
+      {
+        "_id": 1229,
+        "total_orden": 7482.53,
+        "suma_items": 6117.53,
+        "diferencia": 1365
+      },
+      {
+        "_id": 1247,
+        "total_orden": 12221.83,
+        "suma_items": 10789.83,
+        "diferencia": 1432
+      },
+      {
+        "_id": 1250,
+        "total_orden": 5733.94,
+        "suma_items": 4583.94,
+        "diferencia": 1150
+      },
+      {
+        "_id": 1252,
+        "total_orden": 6225.93,
+        "suma_items": 5070.93,
+        "diferencia": 1155
+      },
+      {
+        "_id": 1256,
+        "total_orden": 6322.48,
+        "suma_items": 6040.48,
+        "diferencia": 282
+      },
+      {
+        "_id": 1257,
+        "total_orden": 8010.3,
+        "suma_items": 7640.3,
+        "diferencia": 370
+      },
+      {
+        "_id": 1282,
+        "total_orden": null,
+        "suma_items": 5659.94,
+        "diferencia": 5659.94
+      },
+      {
+        "_id": 1292,
+        "total_orden": 5503.56,
+        "suma_items": 5363.56,
+        "diferencia": 140
+      },
+      {
+        "_id": 1296,
+        "total_orden": 7047.12,
+        "suma_items": 4455.12,
+        "diferencia": 2592
+      },
+      {
+        "_id": 1297,
+        "total_orden": null,
+        "suma_items": 3600.84,
+        "diferencia": 3600.84
+      },
+      {
+        "_id": 1302,
+        "total_orden": null,
+        "suma_items": 3814.57,
+        "diferencia": 3814.57
+      },
+      {
+        "_id": 1312,
+        "total_orden": 3969.4,
+        "suma_items": 2154.4,
+        "diferencia": 1815
+      },
+      {
+        "_id": 1314,
+        "total_orden": null,
+        "suma_items": 3502.09,
+        "diferencia": 3502.09
+      },
+      {
+        "_id": 1321,
+        "total_orden": 8274.76,
+        "suma_items": 8118.76,
+        "diferencia": 156
+      },
+      {
+        "_id": 1325,
+        "total_orden": null,
+        "suma_items": 9590.93,
+        "diferencia": 9590.93
+      },
+      {
+        "_id": 1332,
+        "total_orden": 4529.44,
+        "suma_items": 3842.44,
+        "diferencia": 687
+      },
+      {
+        "_id": 1341,
+        "total_orden": 11428.7,
+        "suma_items": 11240.7,
+        "diferencia": 188
+      },
+      {
+        "_id": 1347,
+        "total_orden": 1088.26,
+        "suma_items": 958.26,
+        "diferencia": 130
+      },
+      {
+        "_id": 1348,
+        "total_orden": 4659.86,
+        "suma_items": 2067.86,
+        "diferencia": 2592
+      },
+      {
+        "_id": 1349,
+        "total_orden": 6179.49,
+        "suma_items": 3764.49,
+        "diferencia": 2415
+      },
+      {
+        "_id": 1352,
+        "total_orden": 5068.45,
+        "suma_items": 4335.45,
+        "diferencia": 733
+      },
+      {
+        "_id": 1361,
+        "total_orden": 7958.62,
+        "suma_items": 6884.62,
+        "diferencia": 1074
+      },
+      {
+        "_id": 1364,
+        "total_orden": null,
+        "suma_items": 5105.32,
+        "diferencia": 5105.32
+      },
+      {
+        "_id": 1373,
+        "total_orden": 7840.94,
+        "suma_items": 6950.94,
+        "diferencia": 890
+      },
+      {
+        "_id": 1385,
+        "total_orden": null,
+        "suma_items": 2306.6,
+        "diferencia": 2306.6
+      },
+      {
+        "_id": 1388,
+        "total_orden": 6057.58,
+        "suma_items": 5154.58,
+        "diferencia": 903
+      },
+      {
+        "_id": 1390,
+        "total_orden": 2506.11,
+        "suma_items": 2320.11,
+        "diferencia": 186
+      },
+      {
+        "_id": 1397,
+        "total_orden": 8576.82,
+        "suma_items": 8220.82,
+        "diferencia": 356
+      },
+      {
+        "_id": 1408,
+        "total_orden": 14091.16,
+        "suma_items": 11851.16,
+        "diferencia": 2240
+      },
+      {
+        "_id": 1410,
+        "total_orden": 3241.84,
+        "suma_items": 305.84,
+        "diferencia": 2936
+      },
+      {
+        "_id": 1416,
+        "total_orden": 8694.55,
+        "suma_items": 8271.55,
+        "diferencia": 423
+      },
+      {
+        "_id": 1417,
+        "total_orden": 4789.1,
+        "suma_items": 3064.1,
+        "diferencia": 1725
+      },
+      {
+        "_id": 1421,
+        "total_orden": 4968,
+        "suma_items": 4160,
+        "diferencia": 808
+      },
+      {
+        "_id": 1422,
+        "total_orden": 4378.42,
+        "suma_items": 3798.42,
+        "diferencia": 580
+      },
+      {
+        "_id": 1428,
+        "total_orden": 4371.61,
+        "suma_items": 3735.61,
+        "diferencia": 636
+      },
+      {
+        "_id": 1439,
+        "total_orden": 9267.48,
+        "suma_items": 7197.48,
+        "diferencia": 2070
+      },
+      {
+        "_id": 1449,
+        "total_orden": 7975.3,
+        "suma_items": 7928.3,
+        "diferencia": 47
+      },
+      {
+        "_id": 1453,
+        "total_orden": 9158.01,
+        "suma_items": 8466.01,
+        "diferencia": 692
+      },
+      {
+        "_id": 1464,
+        "total_orden": 4592.35,
+        "suma_items": 3575.35,
+        "diferencia": 1017
+      },
+      {
+        "_id": 1466,
+        "total_orden": 7925.98,
+        "suma_items": 5510.98,
+        "diferencia": 2415
+      },
+      {
+        "_id": 1474,
+        "total_orden": 7938.96,
+        "suma_items": 6300.96,
+        "diferencia": 1638
+      },
+      {
+        "_id": 1475,
+        "total_orden": 6562.6,
+        "suma_items": 6522.6,
+        "diferencia": 40
+      },
+      {
+        "_id": 1486,
+        "total_orden": 4335.58,
+        "suma_items": 3690.58,
+        "diferencia": 645
+      },
+      {
+        "_id": 1487,
+        "total_orden": 9879,
+        "suma_items": 6249,
+        "diferencia": 3630
+      },
+      {
+        "_id": 1490,
+        "total_orden": 11610.4,
+        "suma_items": 7000.4,
+        "diferencia": 4610
+      },
+      {
+        "_id": 1495,
+        "total_orden": null,
+        "suma_items": 2159.27,
+        "diferencia": 2159.27
+      },
+      {
+        "_id": 1497,
+        "total_orden": 3673.72,
+        "suma_items": 1841.72,
+        "diferencia": 1832
+      }
+    ],
+    "clientes_huerfanos": []
+  }
+]

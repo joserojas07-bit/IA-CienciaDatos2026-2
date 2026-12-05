@@ -1,0 +1,1901 @@
+[
+  {
+    "_id": 6,
+    "precio_base_num": 229.59,
+    "id_orden": 6,
+    "id_producto": 77,
+    "nombre_producto": "Everything",
+    "precio_unit": "$229",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 20,
+    "precio_base_num": 250.19,
+    "id_orden": 20,
+    "id_producto": 38,
+    "nombre_producto": "Doctor",
+    "precio_unit": "$250",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 25,
+    "precio_base_num": 182.44,
+    "id_orden": 25,
+    "id_producto": 45,
+    "nombre_producto": "With",
+    "precio_unit": "$182",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 35,
+    "precio_base_num": 42.04,
+    "id_orden": 35,
+    "id_producto": 40,
+    "nombre_producto": "Born",
+    "precio_unit": "$42",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 37,
+    "precio_base_num": 469.83,
+    "id_orden": 37,
+    "id_producto": 65,
+    "nombre_producto": "Find",
+    "precio_unit": "$469",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 47,
+    "precio_base_num": 436.83,
+    "id_orden": 47,
+    "id_producto": 42,
+    "nombre_producto": "Deal",
+    "precio_unit": "$436",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 54,
+    "precio_base_num": 388.97,
+    "id_orden": 54,
+    "id_producto": 13,
+    "nombre_producto": "Yes",
+    "precio_unit": "$388",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 78,
+    "precio_base_num": 363.67,
+    "id_orden": 78,
+    "id_producto": 6,
+    "nombre_producto": "Son",
+    "precio_unit": "$363",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 83,
+    "precio_base_num": 221.87,
+    "id_orden": 83,
+    "id_producto": 29,
+    "nombre_producto": "Machine",
+    "precio_unit": "$221",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 99,
+    "precio_base_num": 324.72,
+    "id_orden": 99,
+    "id_producto": 2,
+    "nombre_producto": "Quickly",
+    "precio_unit": "$324",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 106,
+    "precio_base_num": 215.44,
+    "id_orden": 106,
+    "id_producto": 18,
+    "nombre_producto": "Real",
+    "precio_unit": "$215",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 111,
+    "precio_base_num": 261.89,
+    "id_orden": 111,
+    "id_producto": 23,
+    "nombre_producto": "Image",
+    "precio_unit": "$261",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 128,
+    "precio_base_num": 27.53,
+    "id_orden": 128,
+    "id_producto": 8,
+    "nombre_producto": "Pretty",
+    "precio_unit": "$27",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 141,
+    "precio_base_num": 250.19,
+    "id_orden": 141,
+    "id_producto": 38,
+    "nombre_producto": "Doctor",
+    "precio_unit": "$250",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 143,
+    "precio_base_num": 388.97,
+    "id_orden": 143,
+    "id_producto": 13,
+    "nombre_producto": "Yes",
+    "precio_unit": "$388",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 145,
+    "precio_base_num": 89.14,
+    "id_orden": 145,
+    "id_producto": 46,
+    "nombre_producto": "Little",
+    "precio_unit": "$89",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 162,
+    "precio_base_num": 6.32,
+    "id_orden": 162,
+    "id_producto": 16,
+    "nombre_producto": "Wait",
+    "precio_unit": "$6",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 167,
+    "precio_base_num": 367.52,
+    "id_orden": 167,
+    "id_producto": 55,
+    "nombre_producto": "Officer",
+    "precio_unit": "$367",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 170,
+    "precio_base_num": 340.42,
+    "id_orden": 170,
+    "id_producto": 48,
+    "nombre_producto": "On",
+    "precio_unit": "$340",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 173,
+    "precio_base_num": 156.57,
+    "id_orden": 173,
+    "id_producto": 3,
+    "nombre_producto": "Everything",
+    "precio_unit": "$156",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 184,
+    "precio_base_num": 202.08,
+    "id_orden": 184,
+    "id_producto": 67,
+    "nombre_producto": "Sister",
+    "precio_unit": "$202",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 197,
+    "precio_base_num": 62.75,
+    "id_orden": 197,
+    "id_producto": 62,
+    "nombre_producto": "Necessary",
+    "precio_unit": "$62",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 214,
+    "precio_base_num": 42.04,
+    "id_orden": 214,
+    "id_producto": 40,
+    "nombre_producto": "Born",
+    "precio_unit": "$42",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 218,
+    "precio_base_num": 34.52,
+    "id_orden": 218,
+    "id_producto": 19,
+    "nombre_producto": "Network",
+    "precio_unit": "$34",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 232,
+    "precio_base_num": 67.75,
+    "id_orden": 232,
+    "id_producto": 72,
+    "nombre_producto": "Themselves",
+    "precio_unit": "$67",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 251,
+    "precio_base_num": 70.24,
+    "id_orden": 251,
+    "id_producto": 71,
+    "nombre_producto": "Enter",
+    "precio_unit": "$70",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 254,
+    "precio_base_num": 231.73,
+    "id_orden": 254,
+    "id_producto": 74,
+    "nombre_producto": "Debate",
+    "precio_unit": "$231",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 257,
+    "precio_base_num": 230.4,
+    "id_orden": 257,
+    "id_producto": 36,
+    "nombre_producto": "Opportunity",
+    "precio_unit": "$230",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 259,
+    "precio_base_num": 30.04,
+    "id_orden": 259,
+    "id_producto": 68,
+    "nombre_producto": "Economy",
+    "precio_unit": "$30",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 273,
+    "precio_base_num": 182.44,
+    "id_orden": 273,
+    "id_producto": 45,
+    "nombre_producto": "With",
+    "precio_unit": "$182",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 289,
+    "precio_base_num": 426.62,
+    "id_orden": 289,
+    "id_producto": 41,
+    "nombre_producto": "Challenge",
+    "precio_unit": "$426",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 290,
+    "precio_base_num": 314.63,
+    "id_orden": 290,
+    "id_producto": 15,
+    "nombre_producto": "Her",
+    "precio_unit": "$314",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 301,
+    "precio_base_num": 6.32,
+    "id_orden": 301,
+    "id_producto": 16,
+    "nombre_producto": "Wait",
+    "precio_unit": "$6",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 308,
+    "precio_base_num": 135.91,
+    "id_orden": 308,
+    "id_producto": 59,
+    "nombre_producto": "Rule",
+    "precio_unit": "$135",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 311,
+    "precio_base_num": 458.05,
+    "id_orden": 311,
+    "id_producto": 61,
+    "nombre_producto": "Small",
+    "precio_unit": "$458",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 320,
+    "precio_base_num": 340.42,
+    "id_orden": 320,
+    "id_producto": 48,
+    "nombre_producto": "On",
+    "precio_unit": "$340",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 330,
+    "precio_base_num": 314.63,
+    "id_orden": 330,
+    "id_producto": 15,
+    "nombre_producto": "Her",
+    "precio_unit": "$314",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 333,
+    "precio_base_num": 388.97,
+    "id_orden": 333,
+    "id_producto": 13,
+    "nombre_producto": "Yes",
+    "precio_unit": "$388",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 342,
+    "precio_base_num": 70.24,
+    "id_orden": 342,
+    "id_producto": 71,
+    "nombre_producto": "Enter",
+    "precio_unit": "$70",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 350,
+    "precio_base_num": 426.62,
+    "id_orden": 350,
+    "id_producto": 41,
+    "nombre_producto": "Challenge",
+    "precio_unit": "$426",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 352,
+    "precio_base_num": 224.62,
+    "id_orden": 352,
+    "id_producto": 44,
+    "nombre_producto": "Ground",
+    "precio_unit": "$224",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 356,
+    "precio_base_num": 231.73,
+    "id_orden": 356,
+    "id_producto": 74,
+    "nombre_producto": "Debate",
+    "precio_unit": "$231",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 365,
+    "precio_base_num": 74.67,
+    "id_orden": 365,
+    "id_producto": 58,
+    "nombre_producto": "Cause",
+    "precio_unit": "$74",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 367,
+    "precio_base_num": 217.88,
+    "id_orden": 367,
+    "id_producto": 78,
+    "nombre_producto": "Accept",
+    "precio_unit": "$217",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 369,
+    "precio_base_num": 217.88,
+    "id_orden": 369,
+    "id_producto": 78,
+    "nombre_producto": "Accept",
+    "precio_unit": "$217",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 371,
+    "precio_base_num": 363.67,
+    "id_orden": 371,
+    "id_producto": 6,
+    "nombre_producto": "Son",
+    "precio_unit": "$363",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 413,
+    "precio_base_num": 499.79,
+    "id_orden": 413,
+    "id_producto": 22,
+    "nombre_producto": "Energy",
+    "precio_unit": "$499",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 429,
+    "precio_base_num": 457.45,
+    "id_orden": 429,
+    "id_producto": 57,
+    "nombre_producto": "Send",
+    "precio_unit": "$457",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 431,
+    "precio_base_num": 229.59,
+    "id_orden": 431,
+    "id_producto": 77,
+    "nombre_producto": "Everything",
+    "precio_unit": "$229",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 433,
+    "precio_base_num": 363.67,
+    "id_orden": 433,
+    "id_producto": 6,
+    "nombre_producto": "Son",
+    "precio_unit": "$363",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 442,
+    "precio_base_num": 30.04,
+    "id_orden": 442,
+    "id_producto": 68,
+    "nombre_producto": "Economy",
+    "precio_unit": "$30",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 448,
+    "precio_base_num": 182.44,
+    "id_orden": 448,
+    "id_producto": 45,
+    "nombre_producto": "With",
+    "precio_unit": "$182",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 450,
+    "precio_base_num": 352.98,
+    "id_orden": 450,
+    "id_producto": 17,
+    "nombre_producto": "Budget",
+    "precio_unit": "$352",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 456,
+    "precio_base_num": 330.54,
+    "id_orden": 456,
+    "id_producto": 27,
+    "nombre_producto": "Fall",
+    "precio_unit": "$330",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 464,
+    "precio_base_num": 47.38,
+    "id_orden": 464,
+    "id_producto": 1,
+    "nombre_producto": "State",
+    "precio_unit": "$47",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 487,
+    "precio_base_num": 247.68,
+    "id_orden": 487,
+    "id_producto": 75,
+    "nombre_producto": "Result",
+    "precio_unit": "$247",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 498,
+    "precio_base_num": 314.63,
+    "id_orden": 498,
+    "id_producto": 15,
+    "nombre_producto": "Her",
+    "precio_unit": "$314",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 503,
+    "precio_base_num": 295.73,
+    "id_orden": 503,
+    "id_producto": 64,
+    "nombre_producto": "Few",
+    "precio_unit": "$295",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 514,
+    "precio_base_num": 367.52,
+    "id_orden": 514,
+    "id_producto": 55,
+    "nombre_producto": "Officer",
+    "precio_unit": "$367",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 514,
+    "precio_base_num": 458.05,
+    "id_orden": 514,
+    "id_producto": 61,
+    "nombre_producto": "Small",
+    "precio_unit": "$458",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 520,
+    "precio_base_num": 444.19,
+    "id_orden": 520,
+    "id_producto": 63,
+    "nombre_producto": "Argue",
+    "precio_unit": "$444",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 529,
+    "precio_base_num": 247.68,
+    "id_orden": 529,
+    "id_producto": 75,
+    "nombre_producto": "Result",
+    "precio_unit": "$247",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 529,
+    "precio_base_num": 38.23,
+    "id_orden": 529,
+    "id_producto": 80,
+    "nombre_producto": "Approach",
+    "precio_unit": "$38",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 542,
+    "precio_base_num": 484.68,
+    "id_orden": 542,
+    "id_producto": 24,
+    "nombre_producto": "Wait",
+    "precio_unit": "$484",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 547,
+    "precio_base_num": 231.73,
+    "id_orden": 547,
+    "id_producto": 74,
+    "nombre_producto": "Debate",
+    "precio_unit": "$231",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 547,
+    "precio_base_num": 461.32,
+    "id_orden": 547,
+    "id_producto": 33,
+    "nombre_producto": "Present",
+    "precio_unit": "$461",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 550,
+    "precio_base_num": 173.24,
+    "id_orden": 550,
+    "id_producto": 34,
+    "nombre_producto": "Remain",
+    "precio_unit": "$173",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 552,
+    "precio_base_num": 345.9,
+    "id_orden": 552,
+    "id_producto": 20,
+    "nombre_producto": "Relationship",
+    "precio_unit": "$345",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 559,
+    "precio_base_num": 261.89,
+    "id_orden": 559,
+    "id_producto": 23,
+    "nombre_producto": "Image",
+    "precio_unit": "$261",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 593,
+    "precio_base_num": 455.76,
+    "id_orden": 593,
+    "id_producto": 52,
+    "nombre_producto": "Politics",
+    "precio_unit": "$455",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 595,
+    "precio_base_num": 67.75,
+    "id_orden": 595,
+    "id_producto": 72,
+    "nombre_producto": "Themselves",
+    "precio_unit": "$67",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 600,
+    "precio_base_num": 290.63,
+    "id_orden": 600,
+    "id_producto": 11,
+    "nombre_producto": "Mean",
+    "precio_unit": "$290",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 636,
+    "precio_base_num": 314.58,
+    "id_orden": 636,
+    "id_producto": 28,
+    "nombre_producto": "Question",
+    "precio_unit": "$314",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 638,
+    "precio_base_num": 135.91,
+    "id_orden": 638,
+    "id_producto": 59,
+    "nombre_producto": "Rule",
+    "precio_unit": "$135",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 639,
+    "precio_base_num": 261.89,
+    "id_orden": 639,
+    "id_producto": 23,
+    "nombre_producto": "Image",
+    "precio_unit": "$261",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 641,
+    "precio_base_num": 179.15,
+    "id_orden": 641,
+    "id_producto": 4,
+    "nombre_producto": "Two",
+    "precio_unit": "$179",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 650,
+    "precio_base_num": 215.44,
+    "id_orden": 650,
+    "id_producto": 18,
+    "nombre_producto": "Real",
+    "precio_unit": "$215",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 655,
+    "precio_base_num": 202.08,
+    "id_orden": 655,
+    "id_producto": 67,
+    "nombre_producto": "Sister",
+    "precio_unit": "$202",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 672,
+    "precio_base_num": 168.25,
+    "id_orden": 672,
+    "id_producto": 25,
+    "nombre_producto": "Time",
+    "precio_unit": "$168",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 673,
+    "precio_base_num": 290.63,
+    "id_orden": 673,
+    "id_producto": 11,
+    "nombre_producto": "Mean",
+    "precio_unit": "$290",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 676,
+    "precio_base_num": 231.73,
+    "id_orden": 676,
+    "id_producto": 74,
+    "nombre_producto": "Debate",
+    "precio_unit": "$231",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 683,
+    "precio_base_num": 156.16,
+    "id_orden": 683,
+    "id_producto": 14,
+    "nombre_producto": "Meeting",
+    "precio_unit": "$156",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 689,
+    "precio_base_num": 55.78,
+    "id_orden": 689,
+    "id_producto": 9,
+    "nombre_producto": "Teacher",
+    "precio_unit": "$55",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 695,
+    "precio_base_num": 394.32,
+    "id_orden": 695,
+    "id_producto": 56,
+    "nombre_producto": "Project",
+    "precio_unit": "$394",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 696,
+    "precio_base_num": 321.27,
+    "id_orden": 696,
+    "id_producto": 49,
+    "nombre_producto": "Movie",
+    "precio_unit": "$321",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 706,
+    "precio_base_num": 224.62,
+    "id_orden": 706,
+    "id_producto": 44,
+    "nombre_producto": "Ground",
+    "precio_unit": "$224",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 708,
+    "precio_base_num": 458.05,
+    "id_orden": 708,
+    "id_producto": 61,
+    "nombre_producto": "Small",
+    "precio_unit": "$458",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 716,
+    "precio_base_num": 27.53,
+    "id_orden": 716,
+    "id_producto": 8,
+    "nombre_producto": "Pretty",
+    "precio_unit": "$27",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 716,
+    "precio_base_num": 221.87,
+    "id_orden": 716,
+    "id_producto": 29,
+    "nombre_producto": "Machine",
+    "precio_unit": "$221",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 729,
+    "precio_base_num": 179.15,
+    "id_orden": 729,
+    "id_producto": 4,
+    "nombre_producto": "Two",
+    "precio_unit": "$179",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 733,
+    "precio_base_num": 250.19,
+    "id_orden": 733,
+    "id_producto": 38,
+    "nombre_producto": "Doctor",
+    "precio_unit": "$250",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 733,
+    "precio_base_num": 444.19,
+    "id_orden": 733,
+    "id_producto": 63,
+    "nombre_producto": "Argue",
+    "precio_unit": "$444",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 746,
+    "precio_base_num": 367.52,
+    "id_orden": 746,
+    "id_producto": 55,
+    "nombre_producto": "Officer",
+    "precio_unit": "$367",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 750,
+    "precio_base_num": 159.71,
+    "id_orden": 750,
+    "id_producto": 79,
+    "nombre_producto": "Among",
+    "precio_unit": "$159",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 753,
+    "precio_base_num": 321.27,
+    "id_orden": 753,
+    "id_producto": 49,
+    "nombre_producto": "Movie",
+    "precio_unit": "$321",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 755,
+    "precio_base_num": 499.79,
+    "id_orden": 755,
+    "id_producto": 22,
+    "nombre_producto": "Energy",
+    "precio_unit": "$499",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 764,
+    "precio_base_num": 363.67,
+    "id_orden": 764,
+    "id_producto": 6,
+    "nombre_producto": "Son",
+    "precio_unit": "$363",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 772,
+    "precio_base_num": 221.87,
+    "id_orden": 772,
+    "id_producto": 29,
+    "nombre_producto": "Machine",
+    "precio_unit": "$221",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 773,
+    "precio_base_num": 345.9,
+    "id_orden": 773,
+    "id_producto": 20,
+    "nombre_producto": "Relationship",
+    "precio_unit": "$345",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 775,
+    "precio_base_num": 259.05,
+    "id_orden": 775,
+    "id_producto": 73,
+    "nombre_producto": "Security",
+    "precio_unit": "$259",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 784,
+    "precio_base_num": 230.14,
+    "id_orden": 784,
+    "id_producto": 26,
+    "nombre_producto": "Bad",
+    "precio_unit": "$230",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 788,
+    "precio_base_num": 388.97,
+    "id_orden": 788,
+    "id_producto": 13,
+    "nombre_producto": "Yes",
+    "precio_unit": "$388",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 790,
+    "precio_base_num": 233.42,
+    "id_orden": 790,
+    "id_producto": 31,
+    "nombre_producto": "Modern",
+    "precio_unit": "$233",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 795,
+    "precio_base_num": 457.45,
+    "id_orden": 795,
+    "id_producto": 57,
+    "nombre_producto": "Send",
+    "precio_unit": "$457",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 804,
+    "precio_base_num": 499.79,
+    "id_orden": 804,
+    "id_producto": 22,
+    "nombre_producto": "Energy",
+    "precio_unit": "$499",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 808,
+    "precio_base_num": 215.44,
+    "id_orden": 808,
+    "id_producto": 18,
+    "nombre_producto": "Real",
+    "precio_unit": "$215",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 812,
+    "precio_base_num": 321.27,
+    "id_orden": 812,
+    "id_producto": 49,
+    "nombre_producto": "Movie",
+    "precio_unit": "$321",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 812,
+    "precio_base_num": 394.32,
+    "id_orden": 812,
+    "id_producto": 56,
+    "nombre_producto": "Project",
+    "precio_unit": "$394",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 812,
+    "precio_base_num": 229.59,
+    "id_orden": 812,
+    "id_producto": 77,
+    "nombre_producto": "Everything",
+    "precio_unit": "$229",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 823,
+    "precio_base_num": 30.04,
+    "id_orden": 823,
+    "id_producto": 68,
+    "nombre_producto": "Economy",
+    "precio_unit": "$30",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 844,
+    "precio_base_num": 173.24,
+    "id_orden": 844,
+    "id_producto": 34,
+    "nombre_producto": "Remain",
+    "precio_unit": "$173",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 865,
+    "precio_base_num": 367.52,
+    "id_orden": 865,
+    "id_producto": 55,
+    "nombre_producto": "Officer",
+    "precio_unit": "$367",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 875,
+    "precio_base_num": 247.68,
+    "id_orden": 875,
+    "id_producto": 75,
+    "nombre_producto": "Result",
+    "precio_unit": "$247",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 882,
+    "precio_base_num": 330.54,
+    "id_orden": 882,
+    "id_producto": 27,
+    "nombre_producto": "Fall",
+    "precio_unit": "$330",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 888,
+    "precio_base_num": 428.45,
+    "id_orden": 888,
+    "id_producto": 66,
+    "nombre_producto": "Her",
+    "precio_unit": "$428",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 892,
+    "precio_base_num": 458.05,
+    "id_orden": 892,
+    "id_producto": 61,
+    "nombre_producto": "Small",
+    "precio_unit": "$458",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 903,
+    "precio_base_num": 159.71,
+    "id_orden": 903,
+    "id_producto": 79,
+    "nombre_producto": "Among",
+    "precio_unit": "$159",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 903,
+    "precio_base_num": 55.78,
+    "id_orden": 903,
+    "id_producto": 9,
+    "nombre_producto": "Teacher",
+    "precio_unit": "$55",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 905,
+    "precio_base_num": 55.78,
+    "id_orden": 905,
+    "id_producto": 9,
+    "nombre_producto": "Teacher",
+    "precio_unit": "$55",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 908,
+    "precio_base_num": 250.19,
+    "id_orden": 908,
+    "id_producto": 38,
+    "nombre_producto": "Doctor",
+    "precio_unit": "$250",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 914,
+    "precio_base_num": 469.83,
+    "id_orden": 914,
+    "id_producto": 65,
+    "nombre_producto": "Find",
+    "precio_unit": "$469",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 925,
+    "precio_base_num": 70.24,
+    "id_orden": 925,
+    "id_producto": 71,
+    "nombre_producto": "Enter",
+    "precio_unit": "$70",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 927,
+    "precio_base_num": 70.24,
+    "id_orden": 927,
+    "id_producto": 71,
+    "nombre_producto": "Enter",
+    "precio_unit": "$70",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 931,
+    "precio_base_num": 426.62,
+    "id_orden": 931,
+    "id_producto": 41,
+    "nombre_producto": "Challenge",
+    "precio_unit": "$426",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 931,
+    "precio_base_num": 455.76,
+    "id_orden": 931,
+    "id_producto": 52,
+    "nombre_producto": "Politics",
+    "precio_unit": "$455",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 933,
+    "precio_base_num": 38.23,
+    "id_orden": 933,
+    "id_producto": 80,
+    "nombre_producto": "Approach",
+    "precio_unit": "$38",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 941,
+    "precio_base_num": 429.91,
+    "id_orden": 941,
+    "id_producto": 70,
+    "nombre_producto": "Keep",
+    "precio_unit": "$429",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 951,
+    "precio_base_num": 38.23,
+    "id_orden": 951,
+    "id_producto": 80,
+    "nombre_producto": "Approach",
+    "precio_unit": "$38",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 952,
+    "precio_base_num": 356.34,
+    "id_orden": 952,
+    "id_producto": 30,
+    "nombre_producto": "Tough",
+    "precio_unit": "$356",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 954,
+    "precio_base_num": 224.62,
+    "id_orden": 954,
+    "id_producto": 44,
+    "nombre_producto": "Ground",
+    "precio_unit": "$224",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 964,
+    "precio_base_num": 62.75,
+    "id_orden": 964,
+    "id_producto": 62,
+    "nombre_producto": "Necessary",
+    "precio_unit": "$62",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 966,
+    "precio_base_num": 324.72,
+    "id_orden": 966,
+    "id_producto": 2,
+    "nombre_producto": "Quickly",
+    "precio_unit": "$324",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 981,
+    "precio_base_num": 156.16,
+    "id_orden": 981,
+    "id_producto": 14,
+    "nombre_producto": "Meeting",
+    "precio_unit": "$156",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 983,
+    "precio_base_num": 168.25,
+    "id_orden": 983,
+    "id_producto": 25,
+    "nombre_producto": "Time",
+    "precio_unit": "$168",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 995,
+    "precio_base_num": 47.38,
+    "id_orden": 995,
+    "id_producto": 1,
+    "nombre_producto": "State",
+    "precio_unit": "$47",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1001,
+    "precio_base_num": 458.05,
+    "id_orden": 1001,
+    "id_producto": 61,
+    "nombre_producto": "Small",
+    "precio_unit": "$458",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1002,
+    "precio_base_num": 436.83,
+    "id_orden": 1002,
+    "id_producto": 42,
+    "nombre_producto": "Deal",
+    "precio_unit": "$436",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1025,
+    "precio_base_num": 259.05,
+    "id_orden": 1025,
+    "id_producto": 73,
+    "nombre_producto": "Security",
+    "precio_unit": "$259",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1026,
+    "precio_base_num": 113.41,
+    "id_orden": 1026,
+    "id_producto": 53,
+    "nombre_producto": "Financial",
+    "precio_unit": "$113",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1027,
+    "precio_base_num": 38.23,
+    "id_orden": 1027,
+    "id_producto": 80,
+    "nombre_producto": "Approach",
+    "precio_unit": "$38",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1047,
+    "precio_base_num": 47.38,
+    "id_orden": 1047,
+    "id_producto": 1,
+    "nombre_producto": "State",
+    "precio_unit": "$47",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1071,
+    "precio_base_num": 321.27,
+    "id_orden": 1071,
+    "id_producto": 49,
+    "nombre_producto": "Movie",
+    "precio_unit": "$321",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1076,
+    "precio_base_num": 458.05,
+    "id_orden": 1076,
+    "id_producto": 61,
+    "nombre_producto": "Small",
+    "precio_unit": "$458",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1076,
+    "precio_base_num": 324.72,
+    "id_orden": 1076,
+    "id_producto": 2,
+    "nombre_producto": "Quickly",
+    "precio_unit": "$324",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1079,
+    "precio_base_num": 484.68,
+    "id_orden": 1079,
+    "id_producto": 24,
+    "nombre_producto": "Wait",
+    "precio_unit": "$484",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1081,
+    "precio_base_num": 247.68,
+    "id_orden": 1081,
+    "id_producto": 75,
+    "nombre_producto": "Result",
+    "precio_unit": "$247",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1082,
+    "precio_base_num": 321.27,
+    "id_orden": 1082,
+    "id_producto": 49,
+    "nombre_producto": "Movie",
+    "precio_unit": "$321",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1085,
+    "precio_base_num": 321.27,
+    "id_orden": 1085,
+    "id_producto": 49,
+    "nombre_producto": "Movie",
+    "precio_unit": "$321",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1088,
+    "precio_base_num": 314.63,
+    "id_orden": 1088,
+    "id_producto": 15,
+    "nombre_producto": "Her",
+    "precio_unit": "$314",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1093,
+    "precio_base_num": 363.67,
+    "id_orden": 1093,
+    "id_producto": 6,
+    "nombre_producto": "Son",
+    "precio_unit": "$363",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1097,
+    "precio_base_num": 15.86,
+    "id_orden": 1097,
+    "id_producto": 51,
+    "nombre_producto": "Plan",
+    "precio_unit": "$15",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1098,
+    "precio_base_num": 135.91,
+    "id_orden": 1098,
+    "id_producto": 59,
+    "nombre_producto": "Rule",
+    "precio_unit": "$135",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1110,
+    "precio_base_num": 30.04,
+    "id_orden": 1110,
+    "id_producto": 68,
+    "nombre_producto": "Economy",
+    "precio_unit": "$30",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1115,
+    "precio_base_num": 224.62,
+    "id_orden": 1115,
+    "id_producto": 44,
+    "nombre_producto": "Ground",
+    "precio_unit": "$224",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1123,
+    "precio_base_num": 356.34,
+    "id_orden": 1123,
+    "id_producto": 30,
+    "nombre_producto": "Tough",
+    "precio_unit": "$356",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1125,
+    "precio_base_num": 356.34,
+    "id_orden": 1125,
+    "id_producto": 30,
+    "nombre_producto": "Tough",
+    "precio_unit": "$356",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1136,
+    "precio_base_num": 233.42,
+    "id_orden": 1136,
+    "id_producto": 31,
+    "nombre_producto": "Modern",
+    "precio_unit": "$233",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1136,
+    "precio_base_num": 221.87,
+    "id_orden": 1136,
+    "id_producto": 29,
+    "nombre_producto": "Machine",
+    "precio_unit": "$221",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1166,
+    "precio_base_num": 217.88,
+    "id_orden": 1166,
+    "id_producto": 78,
+    "nombre_producto": "Accept",
+    "precio_unit": "$217",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1168,
+    "precio_base_num": 290.63,
+    "id_orden": 1168,
+    "id_producto": 11,
+    "nombre_producto": "Mean",
+    "precio_unit": "$290",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1183,
+    "precio_base_num": 215.44,
+    "id_orden": 1183,
+    "id_producto": 18,
+    "nombre_producto": "Real",
+    "precio_unit": "$215",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1194,
+    "precio_base_num": 330.54,
+    "id_orden": 1194,
+    "id_producto": 27,
+    "nombre_producto": "Fall",
+    "precio_unit": "$330",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1199,
+    "precio_base_num": 295.26,
+    "id_orden": 1199,
+    "id_producto": 69,
+    "nombre_producto": "Red",
+    "precio_unit": "$295",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1206,
+    "precio_base_num": 141.13,
+    "id_orden": 1206,
+    "id_producto": 76,
+    "nombre_producto": "Simple",
+    "precio_unit": "$141",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1206,
+    "precio_base_num": 314.58,
+    "id_orden": 1206,
+    "id_producto": 28,
+    "nombre_producto": "Question",
+    "precio_unit": "$314",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1207,
+    "precio_base_num": 484.68,
+    "id_orden": 1207,
+    "id_producto": 24,
+    "nombre_producto": "Wait",
+    "precio_unit": "$484",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1210,
+    "precio_base_num": 179.15,
+    "id_orden": 1210,
+    "id_producto": 4,
+    "nombre_producto": "Two",
+    "precio_unit": "$179",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1216,
+    "precio_base_num": 224.62,
+    "id_orden": 1216,
+    "id_producto": 44,
+    "nombre_producto": "Ground",
+    "precio_unit": "$224",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1216,
+    "precio_base_num": 233.42,
+    "id_orden": 1216,
+    "id_producto": 31,
+    "nombre_producto": "Modern",
+    "precio_unit": "$233",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1220,
+    "precio_base_num": 179.15,
+    "id_orden": 1220,
+    "id_producto": 4,
+    "nombre_producto": "Two",
+    "precio_unit": "$179",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1228,
+    "precio_base_num": 433.3,
+    "id_orden": 1228,
+    "id_producto": 35,
+    "nombre_producto": "Arm",
+    "precio_unit": "$433",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1229,
+    "precio_base_num": 455.76,
+    "id_orden": 1229,
+    "id_producto": 52,
+    "nombre_producto": "Politics",
+    "precio_unit": "$455",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1247,
+    "precio_base_num": 179.15,
+    "id_orden": 1247,
+    "id_producto": 4,
+    "nombre_producto": "Two",
+    "precio_unit": "$179",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1250,
+    "precio_base_num": 230.4,
+    "id_orden": 1250,
+    "id_producto": 36,
+    "nombre_producto": "Opportunity",
+    "precio_unit": "$230",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1252,
+    "precio_base_num": 231.73,
+    "id_orden": 1252,
+    "id_producto": 74,
+    "nombre_producto": "Debate",
+    "precio_unit": "$231",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1256,
+    "precio_base_num": 47.38,
+    "id_orden": 1256,
+    "id_producto": 1,
+    "nombre_producto": "State",
+    "precio_unit": "$47",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1257,
+    "precio_base_num": 74.67,
+    "id_orden": 1257,
+    "id_producto": 58,
+    "nombre_producto": "Cause",
+    "precio_unit": "$74",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1292,
+    "precio_base_num": 70.24,
+    "id_orden": 1292,
+    "id_producto": 71,
+    "nombre_producto": "Enter",
+    "precio_unit": "$70",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1296,
+    "precio_base_num": 324.72,
+    "id_orden": 1296,
+    "id_producto": 2,
+    "nombre_producto": "Quickly",
+    "precio_unit": "$324",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1312,
+    "precio_base_num": 363.67,
+    "id_orden": 1312,
+    "id_producto": 6,
+    "nombre_producto": "Son",
+    "precio_unit": "$363",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1321,
+    "precio_base_num": 156.57,
+    "id_orden": 1321,
+    "id_producto": 3,
+    "nombre_producto": "Everything",
+    "precio_unit": "$156",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1332,
+    "precio_base_num": 229.59,
+    "id_orden": 1332,
+    "id_producto": 77,
+    "nombre_producto": "Everything",
+    "precio_unit": "$229",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1341,
+    "precio_base_num": 47.38,
+    "id_orden": 1341,
+    "id_producto": 1,
+    "nombre_producto": "State",
+    "precio_unit": "$47",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1347,
+    "precio_base_num": 26.61,
+    "id_orden": 1347,
+    "id_producto": 37,
+    "nombre_producto": "Local",
+    "precio_unit": "$26",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1348,
+    "precio_base_num": 324.72,
+    "id_orden": 1348,
+    "id_producto": 2,
+    "nombre_producto": "Quickly",
+    "precio_unit": "$324",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1349,
+    "precio_base_num": 345.9,
+    "id_orden": 1349,
+    "id_producto": 20,
+    "nombre_producto": "Relationship",
+    "precio_unit": "$345",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1352,
+    "precio_base_num": 250.19,
+    "id_orden": 1352,
+    "id_producto": 38,
+    "nombre_producto": "Doctor",
+    "precio_unit": "$250",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1352,
+    "precio_base_num": 161.2,
+    "id_orden": 1352,
+    "id_producto": 5,
+    "nombre_producto": "Suddenly",
+    "precio_unit": "$161",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1361,
+    "precio_base_num": 179.15,
+    "id_orden": 1361,
+    "id_producto": 4,
+    "nombre_producto": "Two",
+    "precio_unit": "$179",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1364,
+    "precio_base_num": 6.32,
+    "id_orden": 1364,
+    "id_producto": 16,
+    "nombre_producto": "Wait",
+    "precio_unit": "$6",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1373,
+    "precio_base_num": 89.14,
+    "id_orden": 1373,
+    "id_producto": 46,
+    "nombre_producto": "Little",
+    "precio_unit": "$89",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1388,
+    "precio_base_num": 301.03,
+    "id_orden": 1388,
+    "id_producto": 21,
+    "nombre_producto": "Present",
+    "precio_unit": "$301",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1390,
+    "precio_base_num": 62.75,
+    "id_orden": 1390,
+    "id_producto": 62,
+    "nombre_producto": "Necessary",
+    "precio_unit": "$62",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1397,
+    "precio_base_num": 356.34,
+    "id_orden": 1397,
+    "id_producto": 30,
+    "nombre_producto": "Tough",
+    "precio_unit": "$356",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1408,
+    "precio_base_num": 224.62,
+    "id_orden": 1408,
+    "id_producto": 44,
+    "nombre_producto": "Ground",
+    "precio_unit": "$224",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1410,
+    "precio_base_num": 367.52,
+    "id_orden": 1410,
+    "id_producto": 55,
+    "nombre_producto": "Officer",
+    "precio_unit": "$367",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1416,
+    "precio_base_num": 141.13,
+    "id_orden": 1416,
+    "id_producto": 76,
+    "nombre_producto": "Simple",
+    "precio_unit": "$141",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1417,
+    "precio_base_num": 345.9,
+    "id_orden": 1417,
+    "id_producto": 20,
+    "nombre_producto": "Relationship",
+    "precio_unit": "$345",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1421,
+    "precio_base_num": 202.08,
+    "id_orden": 1421,
+    "id_producto": 67,
+    "nombre_producto": "Sister",
+    "precio_unit": "$202",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1422,
+    "precio_base_num": 290.63,
+    "id_orden": 1422,
+    "id_producto": 11,
+    "nombre_producto": "Mean",
+    "precio_unit": "$290",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1428,
+    "precio_base_num": 159.71,
+    "id_orden": 1428,
+    "id_producto": 79,
+    "nombre_producto": "Among",
+    "precio_unit": "$159",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1449,
+    "precio_base_num": 47.16,
+    "id_orden": 1449,
+    "id_producto": 12,
+    "nombre_producto": "Budget",
+    "precio_unit": "$47",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1453,
+    "precio_base_num": 173.24,
+    "id_orden": 1453,
+    "id_producto": 34,
+    "nombre_producto": "Remain",
+    "precio_unit": "$173",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1464,
+    "precio_base_num": 113.41,
+    "id_orden": 1464,
+    "id_producto": 53,
+    "nombre_producto": "Financial",
+    "precio_unit": "$113",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1466,
+    "precio_base_num": 345.9,
+    "id_orden": 1466,
+    "id_producto": 20,
+    "nombre_producto": "Relationship",
+    "precio_unit": "$345",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1474,
+    "precio_base_num": 182.44,
+    "id_orden": 1474,
+    "id_producto": 45,
+    "nombre_producto": "With",
+    "precio_unit": "$182",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1486,
+    "precio_base_num": 215.44,
+    "id_orden": 1486,
+    "id_producto": 18,
+    "nombre_producto": "Real",
+    "precio_unit": "$215",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1487,
+    "precio_base_num": 363.67,
+    "id_orden": 1487,
+    "id_producto": 6,
+    "nombre_producto": "Son",
+    "precio_unit": "$363",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1490,
+    "precio_base_num": 461.32,
+    "id_orden": 1490,
+    "id_producto": 33,
+    "nombre_producto": "Present",
+    "precio_unit": "$461",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1495,
+    "precio_base_num": 179.15,
+    "id_orden": 1495,
+    "id_producto": 4,
+    "nombre_producto": "Two",
+    "precio_unit": "$179",
+    "diferencia_pct": 100
+  },
+  {
+    "_id": 1497,
+    "precio_base_num": 458.05,
+    "id_orden": 1497,
+    "id_producto": 61,
+    "nombre_producto": "Small",
+    "precio_unit": "$458",
+    "diferencia_pct": 100
+  }
+]

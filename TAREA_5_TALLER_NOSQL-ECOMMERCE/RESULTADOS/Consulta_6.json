@@ -1,0 +1,17 @@
+[
+  {
+    "nombre": "Allison Hill",
+    "email": "donaldgarcia@example.net",
+    "segmento": "Retail"
+  },
+  {
+    "nombre": "Heather Chavez",
+    "email": "john13@example.com",
+    "segmento": "Online"
+  },
+  {
+    "nombre": "Bradley Anthony",
+    "email": "kristen77@example.net",
+    "segmento": "Wholesale"
+  }
+]

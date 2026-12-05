@@ -1,0 +1,1357 @@
+[
+  {
+    "_id": 170,
+    "id_cliente": 248,
+    "fecha_orden": "2026-04-17T15:21:49.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 26,
+    "items": [
+      {
+        "id_producto": 48,
+        "cantidad": 4,
+        "precio_unit": "$340"
+      },
+      {
+        "id_producto": 27,
+        "cantidad": 9,
+        "precio_unit": 330.54
+      },
+      {
+        "id_producto": 47,
+        "cantidad": 7,
+        "precio_unit": 237.49
+      }
+    ],
+    "total_orden": 5997.29,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "At produce production."
+    }
+  },
+  {
+    "_id": 198,
+    "id_cliente": 113,
+    "fecha_orden": "2025-03-31T00:00:16.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 97,
+    "items": [
+      {
+        "id_producto": 69,
+        "cantidad": 5,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 9,
+        "cantidad": 3,
+        "precio_unit": 55.78
+      },
+      {
+        "id_producto": 15,
+        "cantidad": 8,
+        "precio_unit": 314.63
+      }
+    ],
+    "total_orden": 4160.68,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Condition Republican information finally."
+    }
+  },
+  {
+    "_id": 203,
+    "id_cliente": 203,
+    "fecha_orden": "2025-01-02T03:48:12.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 25,
+    "items": [
+      {
+        "id_producto": 12,
+        "cantidad": 4,
+        "precio_unit": 47.16
+      },
+      {
+        "id_producto": 12,
+        "cantidad": 10,
+        "precio_unit": 47.16
+      },
+      {
+        "id_producto": 8,
+        "cantidad": 1,
+        "precio_unit": 27.53
+      }
+    ],
+    "total_orden": 687.77,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Indicate condition public particularly."
+    }
+  },
+  {
+    "_id": 242,
+    "id_cliente": 268,
+    "fecha_orden": "2025-01-24T13:50:57.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": -3,
+    "items": [
+      {
+        "id_producto": 60,
+        "cantidad": 1,
+        "precio_unit": 412.1
+      },
+      {
+        "id_producto": 40,
+        "cantidad": 1,
+        "precio_unit": 42.04
+      },
+      {
+        "id_producto": 40,
+        "cantidad": 4,
+        "precio_unit": 42.04
+      }
+    ],
+    "total_orden": 622.3,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Student boy other foot best knowledge final."
+    }
+  },
+  {
+    "_id": 248,
+    "id_cliente": 66,
+    "fecha_orden": "2026-09-14T10:53:12.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 1,
+    "items": [
+      {
+        "id_producto": 69,
+        "cantidad": 8,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 53,
+        "cantidad": 4,
+        "precio_unit": 113.41
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 3,
+        "precio_unit": 70.24
+      }
+    ],
+    "total_orden": 3026.44,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "System artist too whose."
+    }
+  },
+  {
+    "_id": 259,
+    "id_cliente": 136,
+    "fecha_orden": "2026-06-24T03:49:25.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 82,
+    "items": [
+      {
+        "id_producto": 61,
+        "cantidad": 9,
+        "precio_unit": 458.05
+      },
+      {
+        "id_producto": 50,
+        "cantidad": 8,
+        "precio_unit": 427.4
+      },
+      {
+        "id_producto": 68,
+        "cantidad": 7,
+        "precio_unit": "$30"
+      }
+    ],
+    "total_orden": 7751.65,
+    "resena": null
+  },
+  {
+    "_id": 310,
+    "id_cliente": 175,
+    "fecha_orden": "2026-04-06T01:00:29.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 76,
+    "items": [
+      {
+        "id_producto": 8,
+        "cantidad": 4,
+        "precio_unit": 27.53
+      },
+      {
+        "id_producto": 40,
+        "cantidad": 10,
+        "precio_unit": 42.04
+      },
+      {
+        "id_producto": 9,
+        "cantidad": 5,
+        "precio_unit": 55.78
+      }
+    ],
+    "total_orden": 809.42,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Mission include visit particular also."
+    }
+  },
+  {
+    "_id": 353,
+    "id_cliente": 294,
+    "fecha_orden": "2026-01-23T06:41:02.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 16,
+    "items": [
+      {
+        "id_producto": 39,
+        "cantidad": 5,
+        "precio_unit": 335.13
+      },
+      {
+        "id_producto": 74,
+        "cantidad": 3,
+        "precio_unit": 231.73
+      },
+      {
+        "id_producto": 67,
+        "cantidad": 4,
+        "precio_unit": 202.08
+      }
+    ],
+    "total_orden": 3179.16,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Former relate listen face want wonder off."
+    }
+  },
+  {
+    "_id": 370,
+    "id_cliente": 290,
+    "fecha_orden": "2025-01-05T03:42:08.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 3,
+    "items": [
+      {
+        "id_producto": 73,
+        "cantidad": 4,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 36,
+        "cantidad": 4,
+        "precio_unit": 230.4
+      },
+      {
+        "id_producto": 3,
+        "cantidad": 9,
+        "precio_unit": 156.57
+      }
+    ],
+    "total_orden": null,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Guess player western any factor."
+    }
+  },
+  {
+    "_id": 400,
+    "id_cliente": 123,
+    "fecha_orden": "2026-10-19T05:50:57.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 21,
+    "items": [
+      {
+        "id_producto": 25,
+        "cantidad": 2,
+        "precio_unit": 168.25
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 3,
+        "precio_unit": 388.97
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 7,
+        "precio_unit": 363.67
+      }
+    ],
+    "total_orden": 4049.1,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Ask window full organization."
+    }
+  },
+  {
+    "_id": 444,
+    "id_cliente": 128,
+    "fecha_orden": "2025-03-29T12:38:40.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 92,
+    "items": [
+      {
+        "id_producto": 28,
+        "cantidad": 1,
+        "precio_unit": 314.58
+      },
+      {
+        "id_producto": 73,
+        "cantidad": 7,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 40,
+        "cantidad": 9,
+        "precio_unit": 42.04
+      }
+    ],
+    "total_orden": 2506.29,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Place these short image almost term."
+    }
+  },
+  {
+    "_id": 452,
+    "id_cliente": 127,
+    "fecha_orden": "2026-08-08T02:05:13.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": -3,
+    "items": [
+      {
+        "id_producto": 28,
+        "cantidad": 5,
+        "precio_unit": 314.58
+      },
+      {
+        "id_producto": 78,
+        "cantidad": 2,
+        "precio_unit": 217.88
+      },
+      {
+        "id_producto": 33,
+        "cantidad": 8,
+        "precio_unit": 461.32
+      }
+    ],
+    "total_orden": 5699.22,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Cup increase consider then war."
+    }
+  },
+  {
+    "_id": 476,
+    "id_cliente": 48,
+    "fecha_orden": "2025-06-22T06:15:07.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 13,
+    "items": [
+      {
+        "id_producto": 51,
+        "cantidad": 6,
+        "precio_unit": 15.86
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 6,
+        "precio_unit": 388.97
+      },
+      {
+        "id_producto": 65,
+        "cantidad": 2,
+        "precio_unit": 469.83
+      }
+    ],
+    "total_orden": 3368.64,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Price forget analysis performance laugh water yourself trade."
+    }
+  },
+  {
+    "_id": 525,
+    "id_cliente": 28,
+    "fecha_orden": "2026-05-07T22:08:29.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 1,
+    "items": [
+      {
+        "id_producto": 73,
+        "cantidad": 8,
+        "precio_unit": 259.05
+      },
+      {
+        "id_producto": 8,
+        "cantidad": 2,
+        "precio_unit": 27.53
+      },
+      {
+        "id_producto": 66,
+        "cantidad": 1,
+        "precio_unit": 428.45
+      }
+    ],
+    "total_orden": 2555.91,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Them return finish general still too particular."
+    }
+  },
+  {
+    "_id": 532,
+    "id_cliente": 82,
+    "fecha_orden": "2025-07-25T14:35:57.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 94,
+    "items": [
+      {
+        "id_producto": 30,
+        "cantidad": 4,
+        "precio_unit": 356.34
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 7,
+        "precio_unit": 261.89
+      },
+      {
+        "id_producto": 54,
+        "cantidad": 2,
+        "precio_unit": 315.98
+      }
+    ],
+    "total_orden": 3890.55,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Future player age three music else strategy."
+    }
+  },
+  {
+    "_id": 538,
+    "id_cliente": 205,
+    "fecha_orden": "2025-11-06T14:53:38.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 105,
+    "items": [
+      {
+        "id_producto": 4,
+        "cantidad": 1,
+        "precio_unit": 179.15
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 4,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 8,
+        "cantidad": 3,
+        "precio_unit": 27.53
+      }
+    ],
+    "total_orden": 954.7,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Hard moment open million."
+    }
+  },
+  {
+    "_id": 544,
+    "id_cliente": 249,
+    "fecha_orden": "2026-11-22T17:23:42.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 3,
+    "items": [
+      {
+        "id_producto": 71,
+        "cantidad": 4,
+        "precio_unit": 70.24
+      },
+      {
+        "id_producto": 19,
+        "cantidad": 1,
+        "precio_unit": 34.52
+      },
+      {
+        "id_producto": 57,
+        "cantidad": 8,
+        "precio_unit": 457.45
+      }
+    ],
+    "total_orden": 3975.08,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Threat democratic standard major business."
+    }
+  },
+  {
+    "_id": 604,
+    "id_cliente": 125,
+    "fecha_orden": "2026-03-05T22:10:19.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 58,
+    "items": [
+      {
+        "id_producto": 24,
+        "cantidad": 5,
+        "precio_unit": 484.68
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 10,
+        "precio_unit": 363.67
+      },
+      {
+        "id_producto": 24,
+        "cantidad": 5,
+        "precio_unit": 484.68
+      }
+    ],
+    "total_orden": 8483.5,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "System not friend federal forget bit."
+    }
+  },
+  {
+    "_id": 641,
+    "id_cliente": 57,
+    "fecha_orden": "2025-01-13T18:16:49.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 70,
+    "items": [
+      {
+        "id_producto": 34,
+        "cantidad": 10,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 4,
+        "cantidad": 6,
+        "precio_unit": "$179"
+      },
+      {
+        "id_producto": 61,
+        "cantidad": 1,
+        "precio_unit": 458.05
+      }
+    ],
+    "total_orden": 3264.45,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Painting east forget notice make leg."
+    }
+  },
+  {
+    "_id": 654,
+    "id_cliente": 222,
+    "fecha_orden": "2026-06-02T23:24:09.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 66,
+    "items": [
+      {
+        "id_producto": 66,
+        "cantidad": 6,
+        "precio_unit": 428.45
+      },
+      {
+        "id_producto": 33,
+        "cantidad": 6,
+        "precio_unit": 461.32
+      },
+      {
+        "id_producto": 13,
+        "cantidad": 8,
+        "precio_unit": 388.97
+      }
+    ],
+    "total_orden": 8450.38,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Throughout mother kind."
+    }
+  },
+  {
+    "_id": 675,
+    "id_cliente": 25,
+    "fecha_orden": "2025-03-15T00:08:25.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 14,
+    "items": [
+      {
+        "id_producto": 69,
+        "cantidad": 1,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 56,
+        "cantidad": 9,
+        "precio_unit": 394.32
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 9,
+        "precio_unit": 261.89
+      }
+    ],
+    "total_orden": 6201.15,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "By community nature somebody daughter."
+    }
+  },
+  {
+    "_id": 682,
+    "id_cliente": 150,
+    "fecha_orden": "2025-08-10T21:43:37.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 6,
+    "items": [
+      {
+        "id_producto": 57,
+        "cantidad": 1,
+        "precio_unit": 457.45
+      },
+      {
+        "id_producto": 9,
+        "cantidad": 4,
+        "precio_unit": 55.78
+      },
+      {
+        "id_producto": 37,
+        "cantidad": 9,
+        "precio_unit": 26.61
+      }
+    ],
+    "total_orden": 920.06,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Resource cultural trouble above."
+    }
+  },
+  {
+    "_id": 696,
+    "id_cliente": 171,
+    "fecha_orden": "2025-10-08T14:14:06.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": -5,
+    "items": [
+      {
+        "id_producto": 49,
+        "cantidad": 4,
+        "precio_unit": 321.27
+      },
+      {
+        "id_producto": 49,
+        "cantidad": 7,
+        "precio_unit": "$321"
+      },
+      {
+        "id_producto": 35,
+        "cantidad": 7,
+        "precio_unit": 433.3
+      }
+    ],
+    "total_orden": 6565.18,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Phone person than coach fall help."
+    }
+  },
+  {
+    "_id": 706,
+    "id_cliente": 95,
+    "fecha_orden": "2026-10-04T11:47:29.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 20,
+    "items": [
+      {
+        "id_producto": 44,
+        "cantidad": 4,
+        "precio_unit": "$224"
+      },
+      {
+        "id_producto": 51,
+        "cantidad": 3,
+        "precio_unit": 15.86
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 5,
+        "precio_unit": 70.24
+      }
+    ],
+    "total_orden": 1294.78,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Wide save question."
+    }
+  },
+  {
+    "_id": 819,
+    "id_cliente": 12,
+    "fecha_orden": "2025-06-12T23:03:14.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 70,
+    "items": [
+      {
+        "id_producto": 38,
+        "cantidad": 9,
+        "precio_unit": 250.19
+      },
+      {
+        "id_producto": 68,
+        "cantidad": 9,
+        "precio_unit": 30.04
+      },
+      {
+        "id_producto": 3,
+        "cantidad": 4,
+        "precio_unit": 156.57
+      }
+    ],
+    "total_orden": 3148.35,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Plant nearly stage determine environmental ok space send."
+    }
+  },
+  {
+    "_id": 830,
+    "id_cliente": 156,
+    "fecha_orden": "2026-03-27T10:58:35.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 55,
+    "items": [
+      {
+        "id_producto": 31,
+        "cantidad": 8,
+        "precio_unit": 233.42
+      },
+      {
+        "id_producto": 71,
+        "cantidad": 9,
+        "precio_unit": 70.24
+      },
+      {
+        "id_producto": 6,
+        "cantidad": 4,
+        "precio_unit": 363.67
+      }
+    ],
+    "total_orden": 3954.2,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "But stay bill father memory student center."
+    }
+  },
+  {
+    "_id": 890,
+    "id_cliente": 210,
+    "fecha_orden": "2025-01-24T12:15:07.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": -2,
+    "items": [
+      {
+        "id_producto": 11,
+        "cantidad": 1,
+        "precio_unit": 290.63
+      },
+      {
+        "id_producto": 37,
+        "cantidad": 6,
+        "precio_unit": 26.61
+      },
+      {
+        "id_producto": 36,
+        "cantidad": 8,
+        "precio_unit": 230.4
+      }
+    ],
+    "total_orden": 2293.49,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Pattern food worry voice sea say first character."
+    }
+  },
+  {
+    "_id": 921,
+    "id_cliente": 186,
+    "fecha_orden": "2025-05-14T18:26:11.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 63,
+    "items": [
+      {
+        "id_producto": 37,
+        "cantidad": 8,
+        "precio_unit": 26.61
+      },
+      {
+        "id_producto": 19,
+        "cantidad": 4,
+        "precio_unit": 34.52
+      },
+      {
+        "id_producto": 10,
+        "cantidad": 2,
+        "precio_unit": 482.92
+      }
+    ],
+    "total_orden": 1316.8,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Road vote environment loss."
+    }
+  },
+  {
+    "_id": 958,
+    "id_cliente": 17,
+    "fecha_orden": "2026-08-27T03:32:44.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 21,
+    "items": [
+      {
+        "id_producto": 32,
+        "cantidad": 1,
+        "precio_unit": 210.67
+      },
+      {
+        "id_producto": 70,
+        "cantidad": 9,
+        "precio_unit": 429.91
+      },
+      {
+        "id_producto": 66,
+        "cantidad": 5,
+        "precio_unit": 428.45
+      }
+    ],
+    "total_orden": 6222.11,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Manager commercial data PM relationship."
+    }
+  },
+  {
+    "_id": 1072,
+    "id_cliente": 212,
+    "fecha_orden": "2025-11-08T17:48:29.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 24,
+    "items": [
+      {
+        "id_producto": 69,
+        "cantidad": 5,
+        "precio_unit": 295.26
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 1,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 16,
+        "cantidad": 1,
+        "precio_unit": 6.32
+      }
+    ],
+    "total_orden": 1655.86,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Piece scientist job serious record safe."
+    }
+  },
+  {
+    "_id": 1109,
+    "id_cliente": 215,
+    "fecha_orden": "2026-07-10T05:41:50.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 20,
+    "items": [
+      {
+        "id_producto": 13,
+        "cantidad": 2,
+        "precio_unit": 388.97
+      },
+      {
+        "id_producto": 24,
+        "cantidad": 2,
+        "precio_unit": 484.68
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 5,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 3449.4,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "After sea must try believe open."
+    }
+  },
+  {
+    "_id": 1111,
+    "id_cliente": 26,
+    "fecha_orden": "2025-07-17T18:21:03.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": -3,
+    "items": [
+      {
+        "id_producto": 61,
+        "cantidad": 2,
+        "precio_unit": 458.05
+      },
+      {
+        "id_producto": 64,
+        "cantidad": 2,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 60,
+        "cantidad": 9,
+        "precio_unit": 412.1
+      }
+    ],
+    "total_orden": 5216.46,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Learn between wide office heavy."
+    }
+  },
+  {
+    "_id": 1147,
+    "id_cliente": 118,
+    "fecha_orden": "2025-10-16T23:11:32.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 115,
+    "items": [
+      {
+        "id_producto": 18,
+        "cantidad": 5,
+        "precio_unit": 215.44
+      },
+      {
+        "id_producto": 22,
+        "cantidad": 2,
+        "precio_unit": 499.79
+      },
+      {
+        "id_producto": 30,
+        "cantidad": 6,
+        "precio_unit": 356.34
+      }
+    ],
+    "total_orden": 4214.82,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Argue PM artist best."
+    }
+  },
+  {
+    "_id": 1165,
+    "id_cliente": 109,
+    "fecha_orden": "2026-10-27T10:33:26.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 41,
+    "items": [
+      {
+        "id_producto": 54,
+        "cantidad": 5,
+        "precio_unit": 315.98
+      },
+      {
+        "id_producto": 60,
+        "cantidad": 3,
+        "precio_unit": 412.1
+      },
+      {
+        "id_producto": 50,
+        "cantidad": 4,
+        "precio_unit": 427.4
+      }
+    ],
+    "total_orden": 4525.8,
+    "resena": null
+  },
+  {
+    "_id": 1182,
+    "id_cliente": 42,
+    "fecha_orden": "2025-09-21T12:33:22.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 13,
+    "items": [
+      {
+        "id_producto": 21,
+        "cantidad": 6,
+        "precio_unit": 301.03
+      },
+      {
+        "id_producto": 77,
+        "cantidad": 1,
+        "precio_unit": 229.59
+      },
+      {
+        "id_producto": 20,
+        "cantidad": 4,
+        "precio_unit": 345.9
+      }
+    ],
+    "total_orden": 3419.37,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Alone when instead clear radio strong let."
+    }
+  },
+  {
+    "_id": 1224,
+    "id_cliente": 260,
+    "fecha_orden": "2025-07-10T15:01:11.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 15,
+    "items": [
+      {
+        "id_producto": 77,
+        "cantidad": 4,
+        "precio_unit": 229.59
+      },
+      {
+        "id_producto": 54,
+        "cantidad": 7,
+        "precio_unit": 315.98
+      },
+      {
+        "id_producto": 17,
+        "cantidad": 3,
+        "precio_unit": 352.98
+      }
+    ],
+    "total_orden": 4189.16,
+    "resena": null
+  },
+  {
+    "_id": 1231,
+    "id_cliente": 150,
+    "fecha_orden": "2026-07-02T13:27:19.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 84,
+    "items": [
+      {
+        "id_producto": 33,
+        "cantidad": 6,
+        "precio_unit": 461.32
+      },
+      {
+        "id_producto": 23,
+        "cantidad": 5,
+        "precio_unit": 261.89
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 2,
+        "precio_unit": 173.24
+      }
+    ],
+    "total_orden": 4423.85,
+    "resena": {
+      "calificacion": 4,
+      "comentario": "Serious garden ready former late."
+    }
+  },
+  {
+    "_id": 1254,
+    "id_cliente": 107,
+    "fecha_orden": "2025-11-01T20:48:12.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 73,
+    "items": [
+      {
+        "id_producto": 21,
+        "cantidad": 4,
+        "precio_unit": 301.03
+      },
+      {
+        "id_producto": 39,
+        "cantidad": 2,
+        "precio_unit": 191.08
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 2,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 2267.12,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "With watch maintain five."
+    }
+  },
+  {
+    "_id": 1294,
+    "id_cliente": 95,
+    "fecha_orden": "2025-11-15T00:01:40.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 63,
+    "items": [
+      {
+        "id_producto": 22,
+        "cantidad": 6,
+        "precio_unit": 499.79
+      },
+      {
+        "id_producto": 64,
+        "cantidad": 5,
+        "precio_unit": 295.73
+      },
+      {
+        "id_producto": 1,
+        "cantidad": 3,
+        "precio_unit": 47.38
+      }
+    ],
+    "total_orden": 4619.53,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "Account sound hundred."
+    }
+  },
+  {
+    "_id": 1308,
+    "id_cliente": 228,
+    "fecha_orden": "2025-11-02T03:44:19.000Z",
+    "canal_venta": "Mobile",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 21,
+    "items": [
+      {
+        "id_producto": 76,
+        "cantidad": 9,
+        "precio_unit": 141.13
+      },
+      {
+        "id_producto": 46,
+        "cantidad": 4,
+        "precio_unit": 89.14
+      },
+      {
+        "id_producto": 66,
+        "cantidad": 5,
+        "precio_unit": 428.45
+      }
+    ],
+    "total_orden": 3768.98,
+    "resena": {
+      "calificacion": 5,
+      "comentario": "Tax speak a live."
+    }
+  },
+  {
+    "_id": 1327,
+    "id_cliente": 138,
+    "fecha_orden": "2026-06-08T12:24:55.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 69,
+    "items": [
+      {
+        "id_producto": 1,
+        "cantidad": 3,
+        "precio_unit": 47.38
+      },
+      {
+        "id_producto": 26,
+        "cantidad": 5,
+        "precio_unit": 230.14
+      },
+      {
+        "id_producto": 60,
+        "cantidad": 9,
+        "precio_unit": 412.1
+      }
+    ],
+    "total_orden": 5001.74,
+    "resena": {
+      "calificacion": 1,
+      "comentario": "A edge new find type."
+    }
+  },
+  {
+    "_id": 1429,
+    "id_cliente": 213,
+    "fecha_orden": "2026-08-09T02:28:21.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Entregada",
+    "tiempo_entrega_dias": 58,
+    "items": [
+      {
+        "id_producto": 37,
+        "cantidad": 4,
+        "precio_unit": 26.61
+      },
+      {
+        "id_producto": 34,
+        "cantidad": 7,
+        "precio_unit": 173.24
+      },
+      {
+        "id_producto": 77,
+        "cantidad": 7,
+        "precio_unit": 229.59
+      }
+    ],
+    "total_orden": 2926.25,
+    "resena": {
+      "calificacion": 2,
+      "comentario": "Character first early school several."
+    }
+  },
+  {
+    "_id": 1492,
+    "id_cliente": 293,
+    "fecha_orden": "2025-04-12T07:55:25.000Z",
+    "canal_venta": "Store",
+    "metodo_pago": "Tarjeta",
+    "estado": "Cancelada",
+    "tiempo_entrega_dias": 89,
+    "items": [
+      {
+        "id_producto": 66,
+        "cantidad": 1,
+        "precio_unit": 428.45
+      },
+      {
+        "id_producto": 78,
+        "cantidad": 4,
+        "precio_unit": 217.88
+      },
+      {
+        "id_producto": 48,
+        "cantidad": 9,
+        "precio_unit": 340.42
+      }
+    ],
+    "total_orden": 4363.75,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Party set poor food series always."
+    }
+  },
+  {
+    "_id": 1497,
+    "id_cliente": 224,
+    "fecha_orden": "2026-09-30T18:52:58.000Z",
+    "canal_venta": "Web",
+    "metodo_pago": "Tarjeta",
+    "estado": "Devuelta",
+    "tiempo_entrega_dias": 59,
+    "items": [
+      {
+        "id_producto": 76,
+        "cantidad": 8,
+        "precio_unit": 141.13
+      },
+      {
+        "id_producto": 30,
+        "cantidad": 2,
+        "precio_unit": 356.34
+      },
+      {
+        "id_producto": 61,
+        "cantidad": 4,
+        "precio_unit": "$458"
+      }
+    ],
+    "total_orden": 3673.72,
+    "resena": {
+      "calificacion": 3,
+      "comentario": "Dinner argue raise agency poor."
+    }
+  }
+]

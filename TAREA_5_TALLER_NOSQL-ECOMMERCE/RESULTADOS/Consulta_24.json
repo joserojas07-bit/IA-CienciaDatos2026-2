@@ -1,0 +1,92 @@
+[
+  {
+    "_id": 273,
+    "numero_ordenes": 9,
+    "nombre": "Rhonda Martinez",
+    "email": "rmiller@example.com",
+    "pais": "Nepal",
+    "ticket_promedio": 5200.77,
+    "gasto_total": 46806.97
+  },
+  {
+    "_id": 116,
+    "numero_ordenes": 8,
+    "nombre": "Theresa Osborn",
+    "email": "lucasrodney@example.com",
+    "pais": "Yemen",
+    "ticket_promedio": 5329.79,
+    "gasto_total": 42638.29
+  },
+  {
+    "_id": 23,
+    "numero_ordenes": 8,
+    "nombre": "James Powers",
+    "email": "stephen10@example.com",
+    "pais": "Bulgaria",
+    "ticket_promedio": 5120.12,
+    "gasto_total": 40960.95
+  },
+  {
+    "_id": 211,
+    "numero_ordenes": 6,
+    "nombre": "Katherine Church",
+    "email": "candice96@example.net",
+    "pais": "China",
+    "ticket_promedio": 6707.85,
+    "gasto_total": 40247.09
+  },
+  {
+    "_id": 277,
+    "numero_ordenes": 7,
+    "nombre": "Shawn Vaughn",
+    "email": "reesesamantha@example.com",
+    "pais": "Fiji",
+    "ticket_promedio": 5359.71,
+    "gasto_total": 37518
+  },
+  {
+    "_id": 250,
+    "numero_ordenes": 6,
+    "nombre": "Antonio Norman",
+    "email": "davidcolon@example.com",
+    "pais": "Bahrain",
+    "ticket_promedio": 6051.65,
+    "gasto_total": 36309.9
+  },
+  {
+    "_id": 19,
+    "numero_ordenes": 6,
+    "nombre": "Sarah Martin",
+    "email": "zolson@example.org",
+    "pais": "Estonia",
+    "ticket_promedio": 5822.65,
+    "gasto_total": 34935.88
+  },
+  {
+    "_id": 84,
+    "numero_ordenes": 6,
+    "nombre": "Terry Coffey",
+    "email": "julie51@example.com",
+    "pais": "Philippines",
+    "ticket_promedio": 5697.06,
+    "gasto_total": 34182.33
+  },
+  {
+    "_id": 215,
+    "numero_ordenes": 8,
+    "nombre": "Jennifer Larsen",
+    "email": "kjackson@example.org",
+    "pais": "Mauritania",
+    "ticket_promedio": 4260.23,
+    "gasto_total": 34081.83
+  },
+  {
+    "_id": 168,
+    "numero_ordenes": 6,
+    "nombre": "Kelsey Cox",
+    "email": "brownamy@example.net",
+    "pais": "Greece",
+    "ticket_promedio": 5630.28,
+    "gasto_total": 33781.67
+  }
+]

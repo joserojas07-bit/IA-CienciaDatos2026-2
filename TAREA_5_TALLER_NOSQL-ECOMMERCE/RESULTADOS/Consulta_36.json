@@ -1,0 +1,1297 @@
+[
+  {
+    "pares_compras": 1,
+    "id_cliente": 132,
+    "promedio_dias_entre_compras": 6
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 88,
+    "promedio_dias_entre_compras": 7
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 232,
+    "promedio_dias_entre_compras": 7.5
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 47,
+    "promedio_dias_entre_compras": 16
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 286,
+    "promedio_dias_entre_compras": 16
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 68,
+    "promedio_dias_entre_compras": 17.67
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 181,
+    "promedio_dias_entre_compras": 19
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 270,
+    "promedio_dias_entre_compras": 25
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 171,
+    "promedio_dias_entre_compras": 27
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 298,
+    "promedio_dias_entre_compras": 30
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 157,
+    "promedio_dias_entre_compras": 32
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 85,
+    "promedio_dias_entre_compras": 41
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 275,
+    "promedio_dias_entre_compras": 42.33
+  },
+  {
+    "pares_compras": 8,
+    "id_cliente": 9,
+    "promedio_dias_entre_compras": 44.75
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 138,
+    "promedio_dias_entre_compras": 46
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 248,
+    "promedio_dias_entre_compras": 49
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 223,
+    "promedio_dias_entre_compras": 49
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 59,
+    "promedio_dias_entre_compras": 49
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 153,
+    "promedio_dias_entre_compras": 51
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 187,
+    "promedio_dias_entre_compras": 54
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 28,
+    "promedio_dias_entre_compras": 55
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 226,
+    "promedio_dias_entre_compras": 57.57
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 103,
+    "promedio_dias_entre_compras": 61
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 251,
+    "promedio_dias_entre_compras": 61.75
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 94,
+    "promedio_dias_entre_compras": 63
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 197,
+    "promedio_dias_entre_compras": 65
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 19,
+    "promedio_dias_entre_compras": 66.4
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 32,
+    "promedio_dias_entre_compras": 66.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 169,
+    "promedio_dias_entre_compras": 66.67
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 63,
+    "promedio_dias_entre_compras": 67
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 215,
+    "promedio_dias_entre_compras": 67.29
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 247,
+    "promedio_dias_entre_compras": 67.43
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 58,
+    "promedio_dias_entre_compras": 67.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 190,
+    "promedio_dias_entre_compras": 67.67
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 136,
+    "promedio_dias_entre_compras": 68
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 276,
+    "promedio_dias_entre_compras": 68.5
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 144,
+    "promedio_dias_entre_compras": 71.71
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 76,
+    "promedio_dias_entre_compras": 73
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 175,
+    "promedio_dias_entre_compras": 73.25
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 211,
+    "promedio_dias_entre_compras": 76
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 165,
+    "promedio_dias_entre_compras": 76.43
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 236,
+    "promedio_dias_entre_compras": 77
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 37,
+    "promedio_dias_entre_compras": 77.8
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 72,
+    "promedio_dias_entre_compras": 77.86
+  },
+  {
+    "pares_compras": 8,
+    "id_cliente": 273,
+    "promedio_dias_entre_compras": 79.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 166,
+    "promedio_dias_entre_compras": 82
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 7,
+    "promedio_dias_entre_compras": 82.5
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 241,
+    "promedio_dias_entre_compras": 82.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 252,
+    "promedio_dias_entre_compras": 83
+  },
+  {
+    "pares_compras": 6,
+    "id_cliente": 45,
+    "promedio_dias_entre_compras": 83.17
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 105,
+    "promedio_dias_entre_compras": 84
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 225,
+    "promedio_dias_entre_compras": 85.33
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 174,
+    "promedio_dias_entre_compras": 86.67
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 137,
+    "promedio_dias_entre_compras": 86.8
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 23,
+    "promedio_dias_entre_compras": 88
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 93,
+    "promedio_dias_entre_compras": 88
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 125,
+    "promedio_dias_entre_compras": 89
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 91,
+    "promedio_dias_entre_compras": 89.8
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 115,
+    "promedio_dias_entre_compras": 91
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 148,
+    "promedio_dias_entre_compras": 91
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 57,
+    "promedio_dias_entre_compras": 91.4
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 15,
+    "promedio_dias_entre_compras": 92
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 172,
+    "promedio_dias_entre_compras": 92
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 263,
+    "promedio_dias_entre_compras": 93
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 231,
+    "promedio_dias_entre_compras": 94.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 259,
+    "promedio_dias_entre_compras": 94.67
+  },
+  {
+    "pares_compras": 6,
+    "id_cliente": 143,
+    "promedio_dias_entre_compras": 94.67
+  },
+  {
+    "pares_compras": 7,
+    "id_cliente": 116,
+    "promedio_dias_entre_compras": 94.71
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 48,
+    "promedio_dias_entre_compras": 95
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 17,
+    "promedio_dias_entre_compras": 96.67
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 282,
+    "promedio_dias_entre_compras": 97.33
+  },
+  {
+    "pares_compras": 6,
+    "id_cliente": 280,
+    "promedio_dias_entre_compras": 97.67
+  },
+  {
+    "pares_compras": 6,
+    "id_cliente": 283,
+    "promedio_dias_entre_compras": 97.67
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 20,
+    "promedio_dias_entre_compras": 98.33
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 291,
+    "promedio_dias_entre_compras": 99.33
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 209,
+    "promedio_dias_entre_compras": 99.67
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 268,
+    "promedio_dias_entre_compras": 99.8
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 221,
+    "promedio_dias_entre_compras": 101
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 96,
+    "promedio_dias_entre_compras": 101
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 139,
+    "promedio_dias_entre_compras": 102
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 133,
+    "promedio_dias_entre_compras": 102.75
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 168,
+    "promedio_dias_entre_compras": 104
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 260,
+    "promedio_dias_entre_compras": 104.75
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 84,
+    "promedio_dias_entre_compras": 105.2
+  },
+  {
+    "pares_compras": 6,
+    "id_cliente": 277,
+    "promedio_dias_entre_compras": 107.33
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 70,
+    "promedio_dias_entre_compras": 107.6
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 192,
+    "promedio_dias_entre_compras": 109
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 102,
+    "promedio_dias_entre_compras": 109.33
+  },
+  {
+    "pares_compras": 6,
+    "id_cliente": 294,
+    "promedio_dias_entre_compras": 109.5
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 40,
+    "promedio_dias_entre_compras": 109.6
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 237,
+    "promedio_dias_entre_compras": 109.75
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 250,
+    "promedio_dias_entre_compras": 111
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 206,
+    "promedio_dias_entre_compras": 111.33
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 52,
+    "promedio_dias_entre_compras": 112
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 12,
+    "promedio_dias_entre_compras": 112
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 78,
+    "promedio_dias_entre_compras": 115
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 43,
+    "promedio_dias_entre_compras": 115
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 90,
+    "promedio_dias_entre_compras": 116
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 219,
+    "promedio_dias_entre_compras": 116.75
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 134,
+    "promedio_dias_entre_compras": 118
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 113,
+    "promedio_dias_entre_compras": 119.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 128,
+    "promedio_dias_entre_compras": 120
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 160,
+    "promedio_dias_entre_compras": 120
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 296,
+    "promedio_dias_entre_compras": 120.4
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 233,
+    "promedio_dias_entre_compras": 120.67
+  },
+  {
+    "pares_compras": 6,
+    "id_cliente": 65,
+    "promedio_dias_entre_compras": 121.17
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 25,
+    "promedio_dias_entre_compras": 121.6
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 62,
+    "promedio_dias_entre_compras": 122.33
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 185,
+    "promedio_dias_entre_compras": 122.4
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 46,
+    "promedio_dias_entre_compras": 123.67
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 234,
+    "promedio_dias_entre_compras": 125.4
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 295,
+    "promedio_dias_entre_compras": 126.33
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 217,
+    "promedio_dias_entre_compras": 127
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 34,
+    "promedio_dias_entre_compras": 127
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 124,
+    "promedio_dias_entre_compras": 127.5
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 14,
+    "promedio_dias_entre_compras": 128.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 288,
+    "promedio_dias_entre_compras": 129.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 77,
+    "promedio_dias_entre_compras": 130.5
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 61,
+    "promedio_dias_entre_compras": 130.6
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 264,
+    "promedio_dias_entre_compras": 130.75
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 220,
+    "promedio_dias_entre_compras": 131.5
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 178,
+    "promedio_dias_entre_compras": 134
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 245,
+    "promedio_dias_entre_compras": 134.2
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 238,
+    "promedio_dias_entre_compras": 135.5
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 212,
+    "promedio_dias_entre_compras": 136
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 193,
+    "promedio_dias_entre_compras": 137
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 162,
+    "promedio_dias_entre_compras": 137.67
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 67,
+    "promedio_dias_entre_compras": 139
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 35,
+    "promedio_dias_entre_compras": 140.75
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 246,
+    "promedio_dias_entre_compras": 141
+  },
+  {
+    "pares_compras": 5,
+    "id_cliente": 170,
+    "promedio_dias_entre_compras": 141.6
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 150,
+    "promedio_dias_entre_compras": 142.25
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 227,
+    "promedio_dias_entre_compras": 143.67
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 49,
+    "promedio_dias_entre_compras": 144
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 254,
+    "promedio_dias_entre_compras": 145
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 155,
+    "promedio_dias_entre_compras": 145
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 224,
+    "promedio_dias_entre_compras": 145
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 5,
+    "promedio_dias_entre_compras": 145.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 2,
+    "promedio_dias_entre_compras": 145.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 83,
+    "promedio_dias_entre_compras": 145.67
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 255,
+    "promedio_dias_entre_compras": 148.67
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 156,
+    "promedio_dias_entre_compras": 151.67
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 82,
+    "promedio_dias_entre_compras": 152
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 186,
+    "promedio_dias_entre_compras": 152.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 201,
+    "promedio_dias_entre_compras": 152.67
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 213,
+    "promedio_dias_entre_compras": 152.75
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 24,
+    "promedio_dias_entre_compras": 153
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 119,
+    "promedio_dias_entre_compras": 156.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 53,
+    "promedio_dias_entre_compras": 156.67
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 244,
+    "promedio_dias_entre_compras": 158.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 66,
+    "promedio_dias_entre_compras": 160
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 107,
+    "promedio_dias_entre_compras": 161
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 228,
+    "promedio_dias_entre_compras": 161.33
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 269,
+    "promedio_dias_entre_compras": 161.75
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 142,
+    "promedio_dias_entre_compras": 163
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 177,
+    "promedio_dias_entre_compras": 163.25
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 243,
+    "promedio_dias_entre_compras": 164
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 29,
+    "promedio_dias_entre_compras": 165
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 265,
+    "promedio_dias_entre_compras": 166
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 11,
+    "promedio_dias_entre_compras": 166
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 235,
+    "promedio_dias_entre_compras": 166
+  },
+  {
+    "pares_compras": 4,
+    "id_cliente": 92,
+    "promedio_dias_entre_compras": 166.25
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 3,
+    "promedio_dias_entre_compras": 166.33
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 299,
+    "promedio_dias_entre_compras": 167
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 285,
+    "promedio_dias_entre_compras": 173
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 202,
+    "promedio_dias_entre_compras": 174
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 33,
+    "promedio_dias_entre_compras": 175.33
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 55,
+    "promedio_dias_entre_compras": 176
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 26,
+    "promedio_dias_entre_compras": 177
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 281,
+    "promedio_dias_entre_compras": 178
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 284,
+    "promedio_dias_entre_compras": 179
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 272,
+    "promedio_dias_entre_compras": 180
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 6,
+    "promedio_dias_entre_compras": 181.67
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 297,
+    "promedio_dias_entre_compras": 182
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 151,
+    "promedio_dias_entre_compras": 182
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 240,
+    "promedio_dias_entre_compras": 186.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 111,
+    "promedio_dias_entre_compras": 188
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 173,
+    "promedio_dias_entre_compras": 190.33
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 195,
+    "promedio_dias_entre_compras": 191.33
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 293,
+    "promedio_dias_entre_compras": 191.67
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 112,
+    "promedio_dias_entre_compras": 192
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 203,
+    "promedio_dias_entre_compras": 193.33
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 50,
+    "promedio_dias_entre_compras": 194
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 196,
+    "promedio_dias_entre_compras": 195
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 109,
+    "promedio_dias_entre_compras": 195
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 110,
+    "promedio_dias_entre_compras": 196.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 154,
+    "promedio_dias_entre_compras": 197.67
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 135,
+    "promedio_dias_entre_compras": 198
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 30,
+    "promedio_dias_entre_compras": 198
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 38,
+    "promedio_dias_entre_compras": 198.67
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 106,
+    "promedio_dias_entre_compras": 199
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 95,
+    "promedio_dias_entre_compras": 201
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 159,
+    "promedio_dias_entre_compras": 203.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 179,
+    "promedio_dias_entre_compras": 204
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 183,
+    "promedio_dias_entre_compras": 205.33
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 22,
+    "promedio_dias_entre_compras": 207.5
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 86,
+    "promedio_dias_entre_compras": 208
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 51,
+    "promedio_dias_entre_compras": 210
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 97,
+    "promedio_dias_entre_compras": 210.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 210,
+    "promedio_dias_entre_compras": 213
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 184,
+    "promedio_dias_entre_compras": 213.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 87,
+    "promedio_dias_entre_compras": 214.33
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 208,
+    "promedio_dias_entre_compras": 218
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 8,
+    "promedio_dias_entre_compras": 219.5
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 123,
+    "promedio_dias_entre_compras": 220
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 73,
+    "promedio_dias_entre_compras": 221
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 81,
+    "promedio_dias_entre_compras": 223
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 205,
+    "promedio_dias_entre_compras": 224
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 279,
+    "promedio_dias_entre_compras": 224.5
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 257,
+    "promedio_dias_entre_compras": 225.67
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 121,
+    "promedio_dias_entre_compras": 226
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 118,
+    "promedio_dias_entre_compras": 226.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 191,
+    "promedio_dias_entre_compras": 229
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 292,
+    "promedio_dias_entre_compras": 229
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 194,
+    "promedio_dias_entre_compras": 230
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 176,
+    "promedio_dias_entre_compras": 231
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 204,
+    "promedio_dias_entre_compras": 232.33
+  },
+  {
+    "pares_compras": 3,
+    "id_cliente": 89,
+    "promedio_dias_entre_compras": 232.67
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 152,
+    "promedio_dias_entre_compras": 237
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 101,
+    "promedio_dias_entre_compras": 240
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 39,
+    "promedio_dias_entre_compras": 240.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 117,
+    "promedio_dias_entre_compras": 241
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 300,
+    "promedio_dias_entre_compras": 246
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 141,
+    "promedio_dias_entre_compras": 246
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 266,
+    "promedio_dias_entre_compras": 252.5
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 198,
+    "promedio_dias_entre_compras": 253
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 127,
+    "promedio_dias_entre_compras": 260
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 216,
+    "promedio_dias_entre_compras": 264
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 261,
+    "promedio_dias_entre_compras": 266
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 74,
+    "promedio_dias_entre_compras": 266
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 64,
+    "promedio_dias_entre_compras": 269
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 44,
+    "promedio_dias_entre_compras": 269.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 54,
+    "promedio_dias_entre_compras": 272.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 230,
+    "promedio_dias_entre_compras": 273.5
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 98,
+    "promedio_dias_entre_compras": 277
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 27,
+    "promedio_dias_entre_compras": 292
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 1,
+    "promedio_dias_entre_compras": 294
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 79,
+    "promedio_dias_entre_compras": 296
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 199,
+    "promedio_dias_entre_compras": 299
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 242,
+    "promedio_dias_entre_compras": 308
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 80,
+    "promedio_dias_entre_compras": 312
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 69,
+    "promedio_dias_entre_compras": 315.5
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 131,
+    "promedio_dias_entre_compras": 316
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 287,
+    "promedio_dias_entre_compras": 319
+  },
+  {
+    "pares_compras": 2,
+    "id_cliente": 249,
+    "promedio_dias_entre_compras": 349.5
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 129,
+    "promedio_dias_entre_compras": 352
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 21,
+    "promedio_dias_entre_compras": 369
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 222,
+    "promedio_dias_entre_compras": 398
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 256,
+    "promedio_dias_entre_compras": 413
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 145,
+    "promedio_dias_entre_compras": 418
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 60,
+    "promedio_dias_entre_compras": 463
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 147,
+    "promedio_dias_entre_compras": 489
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 267,
+    "promedio_dias_entre_compras": 515
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 207,
+    "promedio_dias_entre_compras": 560
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 200,
+    "promedio_dias_entre_compras": 572
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 258,
+    "promedio_dias_entre_compras": 583
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 36,
+    "promedio_dias_entre_compras": 633
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 31,
+    "promedio_dias_entre_compras": 643
+  },
+  {
+    "pares_compras": 1,
+    "id_cliente": 16,
+    "promedio_dias_entre_compras": 644
+  }
+]

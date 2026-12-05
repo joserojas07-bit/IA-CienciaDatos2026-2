@@ -1,0 +1,1822 @@
+[
+  {
+    "_id": {
+      "pais": "Martinique",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 5
+  },
+  {
+    "_id": {
+      "pais": "Iraq",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 3
+  },
+  {
+    "_id": {
+      "pais": "Swaziland",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 3
+  },
+  {
+    "_id": {
+      "pais": "Mauritania",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Jordan",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Wallis and Futuna",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Belgium",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Malawi",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Trinidad and Tobago",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Mongolia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Burundi",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Brunei Darussalam",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Kuwait",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Panama",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Estonia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Greece",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Argentina",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Cape Verde",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Fiji",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Rwanda",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Bulgaria",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "South Africa",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "New Caledonia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Tokelau",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "China",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Lebanon",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "British Virgin Islands",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Hong Kong",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Singapore",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Korea",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "New Zealand",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Belarus",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Guyana",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "China",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Norway",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 2
+  },
+  {
+    "_id": {
+      "pais": "Mexico",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Belize",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Panama",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Turkmenistan",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Senegal",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "French Polynesia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Jamaica",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Norfolk Island",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Greece",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Dominican Republic",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Ghana",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Eritrea",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Gambia",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Jamaica",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Ireland",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Marshall Islands",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Micronesia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Rwanda",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Malta",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Russian Federation",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Switzerland",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Pierre and Miquelon",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Liechtenstein",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Andorra",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Lucia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "United Kingdom",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Vincent and the Grenadines",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cuba",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Malawi",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Gibraltar",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Helena",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Morocco",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Maldives",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Lithuania",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Italy",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "French Polynesia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Vanuatu",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "North Macedonia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Lithuania",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Mauritius",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Mauritius",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Brunei Darussalam",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Honduras",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Holy See (Vatican City State)",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Mozambique",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cambodia",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Palau",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Sao Tome and Principe",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Sudan",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Reunion",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Zambia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Portugal",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Kyrgyz Republic",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "North Macedonia",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Antarctica (the territory South of 60 deg S)",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Philippines",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Israel",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Antarctica (the territory South of 60 deg S)",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Indonesia",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "South Africa",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Malta",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "American Samoa",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "North Macedonia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Nicaragua",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Nicaragua",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cayman Islands",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Portugal",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Philippines",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Norway",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Philippines",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Ukraine",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Martinique",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Ukraine",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Palau",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Azerbaijan",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Guinea",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Oman",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Switzerland",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cuba",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Nepal",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Sri Lanka",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Costa Rica",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "San Marino",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Hungary",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Northern Mariana Islands",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Paraguay",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Palau",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Egypt",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Indonesia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Bosnia and Herzegovina",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Liberia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Czech Republic",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Japan",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Antarctica (the territory South of 60 deg S)",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "United Arab Emirates",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Yemen",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Kitts and Nevis",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Vietnam",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Chad",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Andorra",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Sudan",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Czech Republic",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Reunion",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Benin",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Japan",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Uzbekistan",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "French Southern Territories",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Suriname",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cook Islands",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Tonga",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Timor-Leste",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "French Southern Territories",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Gabon",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Colombia",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Venezuela",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Sweden",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "British Virgin Islands",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cote d'Ivoire",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Congo",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "San Marino",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Montserrat",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Libyan Arab Jamahiriya",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Armenia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Suriname",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Denmark",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cape Verde",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Paraguay",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Turkmenistan",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Algeria",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Slovakia (Slovak Republic)",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Namibia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Korea",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Uganda",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Ireland",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Bulgaria",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Gambia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Luxembourg",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "El Salvador",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Burundi",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Papua New Guinea",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "New Caledonia",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "South Georgia and the South Sandwich Islands",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cambodia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Montenegro",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Vincent and the Grenadines",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Ukraine",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "British Indian Ocean Territory (Chagos Archipelago)",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Haiti",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Denmark",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "British Virgin Islands",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cyprus",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Bouvet Island (Bouvetoya)",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Kyrgyz Republic",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Argentina",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Liberia",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Barbados",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Uruguay",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Vietnam",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Guernsey",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Jersey",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Serbia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Serbia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Slovenia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Nepal",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Heard Island and McDonald Islands",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Zambia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Mauritania",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Germany",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Taiwan",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Barthelemy",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Lucia",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Peru",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Bangladesh",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Aruba",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Guatemala",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Mauritania",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Mali",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Romania",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Belgium",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Philippines",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Martinique",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Tanzania",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Oman",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Sao Tome and Principe",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Burkina Faso",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Jordan",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "France",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Isle of Man",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Iran",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "North Macedonia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Kiribati",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Spain",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Albania",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Martin",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Solomon Islands",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Samoa",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Haiti",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Korea",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Eritrea",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Monaco",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Ireland",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Belize",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Lesotho",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Bahrain",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Tuvalu",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Western Sahara",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Central African Republic",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Chile",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Guam",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Hong Kong",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Cambodia",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Belarus",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Malaysia",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Bhutan",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Iraq",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "France",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Samoa",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Northern Mariana Islands",
+      "segmento": "Online"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Comoros",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Brazil",
+      "segmento": "Retail"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Dominica",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Saint Martin",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Anguilla",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Argentina",
+      "segmento": "VIP"
+    },
+    "cantidad_clientes": 1
+  },
+  {
+    "_id": {
+      "pais": "Yemen",
+      "segmento": "Wholesale"
+    },
+    "cantidad_clientes": 1
+  }
+]

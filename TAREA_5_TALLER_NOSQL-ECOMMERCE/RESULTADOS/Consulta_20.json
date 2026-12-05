@@ -1,0 +1,22 @@
+[
+  {
+    "stock_total": 2465,
+    "categoria": "Hogar",
+    "num_skus_distintos": 23
+  },
+  {
+    "stock_total": 2046,
+    "categoria": "Electrónica",
+    "num_skus_distintos": 19
+  },
+  {
+    "stock_total": 1895,
+    "categoria": "Ropa",
+    "num_skus_distintos": 20
+  },
+  {
+    "stock_total": 1827,
+    "categoria": "Deportes",
+    "num_skus_distintos": 18
+  }
+]

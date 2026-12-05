@@ -1,0 +1,218 @@
+[
+  {
+    "_id": 1123,
+    "id_cliente": 40,
+    "total_orden": 14288.02,
+    "etiqueta": "Anomalía",
+    "segmento": "VIP",
+    "media_segmento": 3972.13,
+    "z_score": 3.97
+  },
+  {
+    "_id": 1228,
+    "id_cliente": 131,
+    "total_orden": 15312.88,
+    "etiqueta": "Anomalía",
+    "segmento": "Wholesale",
+    "media_segmento": 4191.48,
+    "z_score": 3.96
+  },
+  {
+    "_id": 1408,
+    "id_cliente": 293,
+    "total_orden": 14091.16,
+    "etiqueta": "Anomalía",
+    "segmento": "VIP",
+    "media_segmento": 3972.13,
+    "z_score": 3.89
+  },
+  {
+    "_id": 1458,
+    "id_cliente": 114,
+    "total_orden": 15456.96,
+    "etiqueta": "Anomalía",
+    "segmento": "Retail",
+    "media_segmento": 4416.42,
+    "z_score": 3.72
+  },
+  {
+    "_id": 1187,
+    "id_cliente": 292,
+    "total_orden": 14864.53,
+    "etiqueta": "Anomalía",
+    "segmento": "Retail",
+    "media_segmento": 4416.42,
+    "z_score": 3.52
+  },
+  {
+    "_id": 1168,
+    "id_cliente": 226,
+    "total_orden": 13766.28,
+    "etiqueta": "Anomalía",
+    "segmento": "Wholesale",
+    "media_segmento": 4191.48,
+    "z_score": 3.41
+  },
+  {
+    "_id": 652,
+    "id_cliente": 142,
+    "total_orden": 13591.16,
+    "etiqueta": "Anomalía",
+    "segmento": "Wholesale",
+    "media_segmento": 4191.48,
+    "z_score": 3.35
+  },
+  {
+    "_id": 133,
+    "id_cliente": 255,
+    "total_orden": 13281.92,
+    "etiqueta": "Anomalía",
+    "segmento": "Online",
+    "media_segmento": 4203.78,
+    "z_score": 3.27
+  },
+  {
+    "_id": 593,
+    "id_cliente": 240,
+    "total_orden": 12340.57,
+    "etiqueta": "Anomalía",
+    "segmento": "VIP",
+    "media_segmento": 3972.13,
+    "z_score": 3.22
+  },
+  {
+    "_id": 1377,
+    "id_cliente": 86,
+    "total_orden": 13965.69,
+    "etiqueta": "Anomalía",
+    "segmento": "Retail",
+    "media_segmento": 4416.42,
+    "z_score": 3.21
+  },
+  {
+    "_id": 807,
+    "id_cliente": 47,
+    "total_orden": 13633.25,
+    "etiqueta": "Anomalía",
+    "segmento": "Retail",
+    "media_segmento": 4416.42,
+    "z_score": 3.1
+  },
+  {
+    "_id": 555,
+    "id_cliente": 41,
+    "total_orden": 11814.44,
+    "etiqueta": "Anomalía",
+    "segmento": "VIP",
+    "media_segmento": 3972.13,
+    "z_score": 3.02
+  },
+  {
+    "_id": 1166,
+    "id_cliente": 35,
+    "total_orden": 13082.33,
+    "etiqueta": "Anomalía",
+    "segmento": "Retail",
+    "media_segmento": 4416.42,
+    "z_score": 2.92
+  },
+  {
+    "_id": 1247,
+    "id_cliente": 171,
+    "total_orden": 12221.83,
+    "etiqueta": "Anomalía",
+    "segmento": "Wholesale",
+    "media_segmento": 4191.48,
+    "z_score": 2.86
+  },
+  {
+    "_id": 1061,
+    "id_cliente": 273,
+    "total_orden": 12119.11,
+    "etiqueta": "Anomalía",
+    "segmento": "Online",
+    "media_segmento": 4203.78,
+    "z_score": 2.85
+  },
+  {
+    "_id": 60,
+    "id_cliente": 246,
+    "total_orden": 12724.44,
+    "etiqueta": "Anomalía",
+    "segmento": "Retail",
+    "media_segmento": 4416.42,
+    "z_score": 2.8
+  },
+  {
+    "_id": 632,
+    "id_cliente": 211,
+    "total_orden": 11942.27,
+    "etiqueta": "Anomalía",
+    "segmento": "Wholesale",
+    "media_segmento": 4191.48,
+    "z_score": 2.76
+  },
+  {
+    "_id": 962,
+    "id_cliente": 268,
+    "total_orden": 11732.7,
+    "etiqueta": "Anomalía",
+    "segmento": "Online",
+    "media_segmento": 4203.78,
+    "z_score": 2.71
+  },
+  {
+    "_id": 1490,
+    "id_cliente": 43,
+    "total_orden": 11610.4,
+    "etiqueta": "Anomalía",
+    "segmento": "Online",
+    "media_segmento": 4203.78,
+    "z_score": 2.67
+  },
+  {
+    "_id": 714,
+    "id_cliente": 283,
+    "total_orden": 10858.85,
+    "etiqueta": "Anomalía",
+    "segmento": "VIP",
+    "media_segmento": 3972.13,
+    "z_score": 2.65
+  },
+  {
+    "_id": 72,
+    "id_cliente": 198,
+    "total_orden": 12209.9,
+    "etiqueta": "Anomalía",
+    "segmento": "Retail",
+    "media_segmento": 4416.42,
+    "z_score": 2.62
+  },
+  {
+    "_id": 352,
+    "id_cliente": 277,
+    "total_orden": 11410.04,
+    "etiqueta": "Anomalía",
+    "segmento": "Online",
+    "media_segmento": 4203.78,
+    "z_score": 2.6
+  },
+  {
+    "_id": 959,
+    "id_cliente": 202,
+    "total_orden": 10615.03,
+    "etiqueta": "Anomalía",
+    "segmento": "VIP",
+    "media_segmento": 3972.13,
+    "z_score": 2.56
+  },
+  {
+    "_id": 1140,
+    "id_cliente": 280,
+    "total_orden": 10525.35,
+    "etiqueta": "Anomalía",
+    "segmento": "VIP",
+    "media_segmento": 3972.13,
+    "z_score": 2.52
+  }
+]

@@ -1,0 +1,79 @@
+=== EJECUCIÓN PLAYGROUND (2026-12-05T00:43:09.503Z) ===
+
+=== CLIENTE ===
+{
+  "_id": 1,
+  "nombre": "Allison Hill",
+  "email": "donaldgarcia@example.net",
+  "ciudad": null,
+  "segmento": "Retail",
+  "fecha_registro": "2000-02-01T00:00:00.000Z",
+  "direccion": {
+    "pais": "Cuba",
+    "depto": "Iowa"
+  }
+}
+=== ORDEN ===
+{
+  "_id": 1,
+  "id_cliente": 67,
+  "fecha_orden": "2026-02-12T21:15:55.000Z",
+  "canal_venta": "Store",
+  "metodo_pago": "Tarjeta",
+  "estado": "Cancelada",
+  "tiempo_entrega_dias": 102,
+  "items": [
+    {
+      "id_producto": 53,
+      "cantidad": 6,
+      "precio_unit": 113.41
+    }
+  ],
+  "total_orden": 680.46,
+  "resena": null
+}
+=== PRODUCTO ===
+--- Consulta 1 (1 doc) -> Consulta_1.json ---
+
+--- Consulta 2 (23 docs) -> Consulta_2.json ---
+--- Consulta 3 (6 docs) -> Consulta_3.json ---
+--- Consulta 4 (995 docs) -> Consulta_4.json ---
+Total clientes sin ciudad: 10
+--- Consulta 5 (5 docs) -> Consulta_5.json ---
+--- Consulta 6 (3 docs) -> Consulta_6.json ---
+--- Consulta 7 (5 docs) -> Consulta_7.json ---
+--- Consulta 8 (51 docs) -> Consulta_8.json ---
+--- Consulta 9 (97 docs) -> Consulta_9.json ---
+--- Consulta 10 (10 docs) -> Consulta_10.json ---
+Total órdenes Q1 2026: 168
+--- Consulta 11 (168 docs) -> Consulta_11.json ---
+--- Consulta 12 (44 docs) -> Consulta_12.json ---
+--- Consulta 13 (1181 docs) -> Consulta_13.json ---
+--- Consulta 14 (9 docs) -> Consulta_14.json ---
+--- Consulta 15 (260 docs) -> Consulta_15.json ---
+--- Consulta 16 (10 docs) -> Consulta_16.json ---
+--- Consulta 17 (6 docs) -> Consulta_17.json ---
+--- Consulta 18 (1 docs) -> Consulta_18.json ---
+--- Consulta 19 (30 docs) -> Consulta_19.json ---
+--- Consulta 20 (4 docs) -> Consulta_20.json ---
+--- Consulta 21 (4 docs) -> Consulta_21.json ---
+--- Consulta 22 (4 docs) -> Consulta_22.json ---
+--- Consulta 23 (80 docs) -> Consulta_23.json ---
+--- Consulta 24 (10 docs) -> Consulta_24.json ---
+--- Consulta 25 (211 docs) -> Consulta_25.json ---
+--- Consulta 26 (0 docs) -> Consulta_26.json ---
+--- Consulta 27 (462 docs) -> Consulta_27.json ---
+--- Consulta 28 (25 docs) -> Consulta_28.json ---
+--- Consulta 29 (4 docs) -> Consulta_29.json ---
+--- Consulta 30 (1 docs) -> Consulta_30.json ---
+--- Consulta 31 (25 docs) -> Consulta_31.json ---
+--- Consulta 32 (80 docs) -> Consulta_32.json ---
+--- Consulta 33 (286 docs) -> Consulta_33.json ---
+--- Consulta 34 (84 docs) -> Consulta_34.json ---
+--- Consulta 35 (10 docs) -> Consulta_35.json ---
+--- Consulta 36 (259 docs) -> Consulta_36.json ---
+--- Consulta 37 (24 docs) -> Consulta_37.json ---
+--- Consulta 38 (1 docs) -> Consulta_38.json ---
+--- Consulta 39 (78 docs) -> Consulta_39.json ---
+--- Consulta 40 (300 docs) -> Consulta_40.json ---
+=== TODAS LAS CONSULTAS GUARDADAS EN RESULTADOS/ ===

@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "Ropa",
+    "valor_inventario": 523011.35,
+    "stock_total": 1895
+  },
+  {
+    "_id": "Electrónica",
+    "valor_inventario": 518517.46,
+    "stock_total": 2046
+  },
+  {
+    "_id": "Deportes",
+    "valor_inventario": 516300.83,
+    "stock_total": 1827
+  },
+  {
+    "_id": "Hogar",
+    "valor_inventario": 493167.23,
+    "stock_total": 2465
+  }
+]
