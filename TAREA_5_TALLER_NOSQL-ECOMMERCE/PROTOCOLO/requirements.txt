@@ -4,6 +4,8 @@ pandas
 numpy
 joblib
 plotly
+pymongo
+dnspython
 sqlalchemy
 psycopg2-binary
 python-dotenv
